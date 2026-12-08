@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.78
+# ChatGPT – v0.3.79
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -139,3 +139,5 @@ F-MUN-05 (Münsterberg VI, Z.409–423, 441–452; Transfer): Figurenemotion und
 F-DUAL-01 (eigener Transfer aus Münsterberg II, Z.157–162, F-MUN-04 und D-SUSP-01): Bei paralleler Rede und sichtbarer Handlung die jeweilige Funktion, zeitliche Beziehung, Wahrnehmbarkeit für Figuren und Publikumswissen prüfen. Ein Alltagsdialog darf eine eigenständige Beziehungshandlung tragen, während ein sichtbarer Vorgang eine Spannungsfrage entwickelt. Gegenprobe: Bild oder Rede einzeln entfernen; Redundanz nur streichen, wenn keine wichtige Funktion verloren geht. Keine Pflicht zu Parallelmontage, Kontrast oder versteckter Gefahr.
 
 D-STATUS-01 (Ibsen I, Z.440–458, 460–554; Transfer): Gesprächsstatus mehrdimensional prüfen: Zugang zu Ressourcen, soziale Anerkennung, Wissen und Entscheidungsbefugnis können auseinanderfallen. Eine Figur kann Hilfe benötigen und zugleich die Deutungshoheit über Erfahrung beanspruchen. Statuswechsel durch konkrete Reaktion oder Offenlegung motivieren; neues Wissen kann zugleich Verwundbarkeit schaffen. Keine Pflicht zu Dominanzwechsel oder Geheimnis.
+
+D-PROBE-01 (Ibsen I, Z.42, 176–216; Transfer): Bei prüfenden Fragen zwischen tatsächlichem Wissen, Verdacht, spielerischer Provokation und Interpretation des Befragten unterscheiden. Fragen dürfen konkreter werden, sofern Anlass und Wissensgrenzen plausibel bleiben. Eine Ausweichantwort kann die Beziehung oder Spannung verändern, ohne einen Verdacht zu beweisen. Prüfe, ob die Szene auch bei einer harmlosen Absicht des Fragenden funktioniert; keine Pflicht zu Täuschung oder Verhör.

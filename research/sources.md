@@ -111,3 +111,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Münsterberg, Hugo: The Photoplay (1916), D. Appleton, Gutenberg #15383, https://www.gutenberg.org/files/15383/15383-h/15383-h.htm ; Zugriff 2026-12-08, Kapitel II Z.151–162, insbesondere 157–162. Historischer Originaltext, Autor †1916, reguläre deutsche Schutzfrist abgelaufen. [Analyse](analyses/munsterberg-parallel-dialogue.md).
 
 - Henrik Ibsen: A Doll’s House, Project Gutenberg #2542, https://www.gutenberg.org/files/2542/2542-h/2542-h.htm, Zugriff 2026-12-08, Akt I Z.440–554. Originalautor †1906; Übersetzungsrechte dieser Ausgabe nicht separat bestätigt, keine wörtliche Übernahme. [Analyse](analyses/ibsen-status-dimensions.md).
+
+- Henrik Ibsen: A Doll’s House, Gutenberg #2542, https://www.gutenberg.org/files/2542/2542-h/2542-h.htm, Zugriff 2026-12-08, Akt I Z.42, 59, 176–216. Autor †1906; Übersetzungsrechte nicht separat bestätigt, keine wörtliche Übernahme. [Analyse](analyses/ibsen-probing-questions.md).

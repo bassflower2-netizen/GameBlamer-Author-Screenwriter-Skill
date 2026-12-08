@@ -244,3 +244,6 @@
 
 ## 0.3.78 — 2026-12-08
 - D-STATUS-01: mehrdimensionaler Gesprächsstatus; Ibsen I, überprüfte Onlinelektüre und Originaltest.
+
+## 0.3.79 — 2026-12-08
+- D-PROBE-01: prüfende Fragen und Wissensgrenzen; Ibsen I, online gelesener Primärtext und Originaltest.
