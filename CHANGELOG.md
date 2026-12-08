@@ -319,3 +319,6 @@
 
 ## 0.3.103 — 2026-12-08
 - Alternative Spannungsrevision E: vorbereitete physische Konsequenz, begrenzter Versuch, emotionaler Dialog und Gegenproben; D als Vergleich erhalten. Keine neue Literaturlektüre.
+
+## 0.3.104 — 2026-12-08
+- D-LOYAL-01: Beziehungskonflikte und Grenzen der Loyalität; eigenständiger Originaltest mit Konsequenzen über acht Szenen. Redaktionelle Synthese, keine neue Quellenlektüre.
