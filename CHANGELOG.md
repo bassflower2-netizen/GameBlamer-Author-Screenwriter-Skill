@@ -352,3 +352,6 @@
 
 ## 0.3.114 — 2026-12-08
 - F-SOUND-01: akustische Normalität, Stille, Offscreen-Quellen, Hörzugang, Dialogmaskierung und Tonbrücken; zwei abgerufene HTML-Fachquellen plus ein indexierter Interviewauszug, Originalszene mit Revision und zwölf Gegenproben. Exporte synchronisiert. Keine Hör-/Modellprüfung.
+
+## 0.3.115 — 2026-12-08
+- QA-INTEGRATED-01: Originalkurzfilm Nacht im Fundbüro (6 Szenen), redaktionelle Revision, Regelkonflikte, Produktionsübergabe und ausgeführter strukturierter Test (6/6 Sollbefunde); keine automatische Drehbuchanalyse, unabhängige Modell- oder Rezeptionsprüfung. Exporte aktualisiert. Keine neue Fachliteraturbehauptung.
