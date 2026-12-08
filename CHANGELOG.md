@@ -121,3 +121,6 @@
 - Archer XXIII Z. 1774–1825: D-ARCH-23, Kontext-/Sprecherwechselprobe für Dialog; originärer Horror-Comedy-Test. Vollständigen LM-Studio-Export um S-ARCH-13 ergänzt und Weiterleitung wieder von Regeltext befreit. Keine unabhängigen Modelltests.
 ## 0.3.37 — 2026-12-08
 - Ibsen, Akt I Z. 449–579 (erneut am Primärtext geprüft): D-IBS-01/02 zu Selbstbild, Offenlegung und Anschlussreaktion; originärer Dialogtest. Parallelentwicklung integriert, Archer-Regeln erhalten. Keine unabhängigen Modelltests.
+
+## 0.3.38 — 2026-12-08
+- Shelley, Frankenstein VII 480–519 und VIII 521–566: H-SHEL-01/02 zu Gewissheit, Geheimhaltung und Folgekosten; originärer Horror-Dialogtest. Keine unabhängigen Modelltests.

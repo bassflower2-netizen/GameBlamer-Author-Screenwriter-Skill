@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.37
+# GameBlamer Author & Screenwriter v0.3.38
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -104,3 +104,5 @@ S-ARCH-13 (historische Fachquelle, vorläufig): Bei einem vorbereiteten Schlüss
 
 D-ARCH-23 (historische Fachquelle, Transferheuristik): Prüfe auffällig pointierte oder pathetische Repliken durch Sprecherwechsel und Kontextentzug: Bleiben sie unverändert passend, prüfe, ob sie bloß Autorenwitz statt Figurenabsicht oder Situationsreaktion tragen. Das ist ein Warnsignal, kein Fehlerbeweis. Überarbeite bei Bedarf Wortwahl, konkreten Anlass und Anschlussreaktion; schlichte Sachauskunft kann unter Druck dramatisch sein. Stilisiert pointierte Rede, gemeinsame Redewendungen und bewusst neutrale Übergänge bleiben erlaubt.
 D-IBS-01 (einzelne Primärtextbeobachtung): Bei emotionalem Druck neben Sachziel auch bedrohtes Selbstbild und Beziehungserwartung beachten. Eine Kränkung kann eine bisher vermiedene Offenlegung motivieren; Reaktionen auf die Offenlegung dürfen von der erhofften Anerkennung abweichen. D-IBS-02 (Transferheuristik): Prüfe bei Wendepunkten Auslöser, subjektive Deutung, neue Gesprächstaktik und sichtbare Folge. Nicht jede Replik muss einen Wendepunkt erzeugen; direkte Aussagen, Schweigen und unveränderte Haltung bleiben möglich.
+
+H-SHEL-01 (einzelne Primärtextanalyse, Anschluss an H-02/H-STOKER): Unterscheide Beobachtung, Schlussfolgerung, subjektive Gewissheit und tatsächlich übermitteltes Wissen. Bei Geheimhaltung Anlass, erwarteten Preis der Offenlegung, mögliche Teilwarnung und Folgen des Schweigens prüfen. H-SHEL-02 (Transferheuristik): Wenn neue Indizien die Gefahr oder den Preis des Schweigens ändern, muss die Figur ihre Taktik nachvollziehbar aktualisieren oder begründet daran festhalten. Publikum darf mehr wissen als einzelne Figuren, aber nicht automatisch mehr als der Erzähler. Keine Pflicht zur Geheimhaltung; eine glaubwürdige sofortige Warnung kann Spannung durch Konsequenzen erzeugen.

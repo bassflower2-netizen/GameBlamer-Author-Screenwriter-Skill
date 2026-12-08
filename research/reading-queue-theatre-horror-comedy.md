@@ -22,7 +22,7 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 | 17 | Saki – Beasts and Super-Beasts | [Quelle](https://www.gutenberg.org/ebooks/269) | schwarzer Humor und überraschende Repliken | The Open Window vollständig ausgewertet; übrige Geschichten offen |
 | 18 | Bram Stoker – Dracula | [Quelle](https://www.gutenberg.org/files/345/345-h/345-h.htm) | Bedrohungsregeln, Informationsverteilung | Kapitel I, Zeilen 89–161 ausgewertet; Rest offen |
 | 19 | Robert Louis Stevenson – Strange Case of Dr Jekyll and Mr Hyde | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Doppelidentität, Enthüllung | Kapitel I–II – Analyse im Repo dokumentiert; weitere Abschnitte und externe Nachprüfung offen |
-| 20 | Mary Shelley – Frankenstein | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Monsterperspektive, Verantwortung | offen |
+| 20 | Mary Shelley – Frankenstein | [Quelle](https://www.gutenberg.org/ebooks/84) | Monsterperspektive, Verantwortung | VII 480–519 und VIII 521–566 gelesen; Monsterperspektive offen |
 | 21 | W. S. Gilbert / Arthur Sullivan – The Pirates of Penzance | [Quelle](https://www.gutenberg.org/ebooks/808) | rhythmische Ensemblekomik und absurde Regeln | Akt II, Teilabschnitte – Analyse im Repo dokumentiert; Partitur/Aufführung und externe Nachprüfung offen |
 | 22 | W. S. Gilbert / Arthur Sullivan – Iolanthe | [Quelle](https://www.gutenberg.org/ebooks/808) | fantastische Weltregeln und soziale Satire | offen |
 | 23 | Aristoteles – Poetik (S. H. Butcher, Übers.) | [Quelle](https://www.gutenberg.org/ebooks/1974) | Kausalität, Erkennen, Umkehr; historische Übersetzung prüfen | Kapitel VII–XI – Analyse im Repo dokumentiert; übrige Kapitel und externe Nachprüfung offen |
