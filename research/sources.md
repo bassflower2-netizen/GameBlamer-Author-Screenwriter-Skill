@@ -101,3 +101,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-IBS-LONG: Henrik Ibsen, A Doll’s House (1879), englischer Gutenberg-Text #2542, https://www.gutenberg.org/files/2542/2542-h/2542-h.htm, Abruf 08.12.2026, II Z.2290–2350, 2575–2584; III Z.3538–3579, 3643–3662. Übersetzungsrechte nicht separat geprüft; keine Zitate. [Analyse](analyses/ibsen-long-dialogue-motifs.md).
 
 - Poe, The Cask of Amontillado (1846), englischer Originaltext, https://www.gutenberg.org/files/1063/1063-h/1063-h.htm, abgerufen 2026-12-08, Z.6–44,64–93. Autor gest. 1849, Originaltext in Deutschland gemeinfrei; keine moderne Übersetzung verwendet. [Vertiefung](analyses/poe-dramatic-irony.md).
+
+- Oscar Wilde, The Importance of Being Earnest, Akt I, Z.195–270 der Webansicht, https://www.gutenberg.org/files/844/844-h/844-h.htm, abgerufen 2026-12-08. Englischer Originaltext (Autor gest. 1900), in Deutschland gemeinfrei; keine moderne Übersetzung. [Analyse](analyses/wilde-verbal-duel.md).

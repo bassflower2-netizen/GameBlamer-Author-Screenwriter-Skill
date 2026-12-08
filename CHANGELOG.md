@@ -205,3 +205,6 @@
 
 ## 0.3.65 — 2026-12-08
 - D-IRON-01: dramatische Ironie in Dialogen, Poe Z.6–44,64–93 erneut gelesen; Originaltest. Vorgänger-CI 48096290583 erfolgreich.
+
+## 0.3.66 — 2026-12-08
+- D-DUEL-01: Wilde I, Z.195–270, tatsächlich abgerufener Originaltext; verbale Konflikte über Belege, Ansprüche und Optionen. Originaltest.

@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.65
+# ChatGPT – v0.3.66
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -115,3 +115,5 @@ F-LONG-06 (interne Synthese aus F-LONG-01–05, F-HITCH-01/02 und HC-TONE-01/02)
 F-NONLIN-01 (interne Synthese aus F-MUN-03/04, F-HITCH-01/02 und F-LINK-01): Bei nichtlinearer Erzählung zwei Register führen: Weltchronologie mit Ursachen und Zuständen sowie Präsentationsfolge mit Informationsfreigabe und Perspektive. Jede zentrale Enthüllung gegen beide Register prüfen: Was ist neu für wen, welcher frühere Befund wird umgedeutet, welche Handlung folgt? F-NONLIN-02: Chronologische Gegenfassung als Revisionsprobe; nichtlineare Anordnung behalten, wenn sie eine beabsichtigte Wirkung auf Wissen, Emotion, Thema oder Rhythmus erzielt. Keine Pflicht zu Rückblenden oder überraschender Auflösung. Subjektive Erinnerung nicht als objektiven Beweis behandeln.
 
 D-IRON-01 (Poe, The Cask of Amontillado, Z.6–44, 64–93; Transfer): Bei dramatischer Ironie dieselbe Replik nach öffentlicher Gesprächsfunktion, Figureninterpretation und zusätzlichem Publikumswissen prüfen. Wiederholte Formulierungen können durch veränderten Kontext neue Bedeutung gewinnen. Nicht jede Replik muss doppeldeutig sein; ohne etablierten Wissensvorsprung entsteht nicht automatisch Ironie.
+
+D-DUEL-01 (Wilde, Earnest I, Z.195–270, Transfer): Verbalen Konflikt über konkrete strittige Ansprüche, Belege und verfügbare Optionen entwickeln. Gegenrede kann den Anspruch bestreiten, Beleg umdeuten, Gesprächsrahmen wechseln oder einen Tausch anbieten. Machtwechsel an tatsächlicher Änderung von Wissen, Zugriff oder Zustimmung prüfen. Schlagfertigkeit ist optional; Schweigen, Eingeständnis und sachliche Antwort können wirksamer sein.

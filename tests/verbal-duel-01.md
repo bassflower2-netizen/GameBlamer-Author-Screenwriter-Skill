@@ -1,0 +1,4 @@
+# Originaltest: verbaler Konflikt
+Prämisse: Theaterleiterin Mara will den Saal öffnen, Techniker Cem hat die Freigabe nicht erteilt. A: MARA: Du bist ein Feigling. CEM: Du bist eine Idiotin. MARA: Mach auf. CEM: Nein.
+B: MARA: Die Leute stehen seit zwanzig Minuten draußen. CEM: Dann stehen sie wenigstens nicht unter dem kaputten Scheinwerfer. MARA: Der hängt über der Bühne. CEM: Über dem ersten Zuschauerblock. [Er zeigt ihr den Lageplan.] MARA: Dann sperren wir den Block. CEM: Wenn der Fluchtweg frei bleibt. MARA: Zeig mir, wo ich die Absperrung hinstellen soll. [Beide gehen zum Saal, Freigabe bleibt offen.]
+Manuelle Teilbewertung: Dialog 0→2, Agency 1→2, Kausalität 1→2. Rest nicht bewertet. B ist länger, keine gemessene Spielzeit. Negativkontrolle: Lageplan ohne relevante Information erzeugt keinen Machtwechsel; direkte Einigung ohne Witz bleibt erlaubt. Keine Modellmessung.
