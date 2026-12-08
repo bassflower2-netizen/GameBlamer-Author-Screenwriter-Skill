@@ -151,3 +151,6 @@
 
 ## 0.3.47 — 2026-12-08
 - REV-04: transitive Revisionsabhängigkeiten und Negativkontrollen; interner Szenentest, keine neue Literatur oder Modellmessung.
+
+## 0.3.48 — 2026-12-08
+- C-ENS-03: unterschiedliche Funktionen gemeinsamer Sprachformen, Wilde I, Z.49–96, 154–173, 340–389; eigener Ensembletest.
