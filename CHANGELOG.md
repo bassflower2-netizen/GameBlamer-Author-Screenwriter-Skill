@@ -47,3 +47,6 @@
 
 ## 0.3.12 — 2026-12-08
 - C-SEQ-01: interne Synthese bestehender Comedy-Regeln; dreiszeniger Vergleich mit Zustandsprotokoll und Gegenprobe. Keine neue externe Quellenanalyse, kein Modelltest.
+
+## 0.3.13 — 2026-12-08
+- Wilde Akt I gezielt erneut gelesen zur offenen Dialog-/Testintegration; D-VOICE-01/02 und originärer deutscher Dialogvergleich. Keine unabhängige Validierung.

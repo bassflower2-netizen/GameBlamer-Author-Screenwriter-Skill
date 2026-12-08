@@ -27,3 +27,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - C-MY-02: Doppeldeutige Repliken aus Figurenabsicht und Kontext entwickeln; Gegenfigur darf sachlich korrigieren oder Grenzen setzen. Keine Pflicht zu sexuellen Anspielungen.
 
 - C-COH-01: Bei Normkonflikten auch Schweigen, sachliche Korrektur, Hilfe, Themenwechsel oder Abbruch zulassen. Reaktionen verändern die nächste Replik; keine erzwungene Zustimmung für eine Pointe.
+
+D-VOICE-01: Pro Figur ein flexibles Sprachprofil aus Register, Satzrhythmus, Gesprächsziel, Beziehung und Stressreaktion führen. D-VOICE-02: Bei heiklen Informationen Ausweichen, Korrektur oder direkte Aussage nach Motiv wählen; neue Belege verändern die Taktik. Nicht jede Replik zuspitzen. Kraftausdrücke, Sarkasmus und Doppeldeutigkeit nur passend zu Figur, Zielgruppe und Situation; keine Pflichtquote. Stilisiert pointierter Bühnendialog ist nicht gleich realistischer Alltagssprache. [Wilde-Vertiefung](../research/analyses/wilde-dialogue-voice.md), [Test](../tests/dialogue-voice-01.md).
