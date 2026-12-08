@@ -247,3 +247,6 @@
 
 ## 0.3.79 — 2026-12-08
 - D-PROBE-01: prüfende Fragen und Wissensgrenzen; Ibsen I, online gelesener Primärtext und Originaltest.
+
+## 0.3.80 — 2026-12-08
+- D-RHYTHM-01: funktionale Gesprächspausen und Unterbrechungen, Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
