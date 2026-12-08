@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.34
+# GameBlamer Author & Screenwriter v0.3.35
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -99,3 +99,5 @@ CTX-01 (interne Arbeitsheuristik): Bei langen Schreibaufträgen verbindliche Pro
 [Kontextübergabe bei Langformaten](workflows/context-handoff.md) und [kompakter Export](exports/lm-studio-compact.txt) sind optionale Arbeitsmittel; die Vollfassung bleibt Referenz.
 
 [Automatische Kontextzusammenstellung](workflows/context-builder.md) ist eine optionale lokale Hilfsfunktion; vollständiger freigegebener Zustand und Pflichtauszüge bleiben ungekürzt, fehlende Belege bleiben offen.
+
+S-ARCH-13 (historische Fachquelle, vorläufig): Bei einem vorbereiteten Schlüsselereignis zwischen direkter Darstellung, indirekter Vermittlung und Auslassung wählen. Erhalte die versprochene dramatische Funktion und mache entscheidende Motivwechsel durch zugängliche Belege plausibel. Routinewege dürfen entfallen, sofern Ort, Zeit, Wissen und Objektzustand anschlussfähig bleiben. Keine Pflicht zur Konfrontation oder zum späten Einstieg; Atmosphäre und bewusstes Vorenthalten sind legitime Funktionen.

@@ -53,3 +53,5 @@ The Open University, OpenLearn, Start writing fiction: characters and stories (K
 
 ## Qualitätssicherung des Forschungsstands
 Die Leseliste wurde mit den vorhandenen Analysedateien abgeglichen. Dieser administrative Abgleich bestätigt deren Existenz, nicht die tatsächliche Lektüre, Zeilenzählung, Rechteklärung oder korrekte Interpretation der externen Quellen. Ältere Quellenbehauptungen sind vor erneuter Berufung auf sie anhand der Originalquelle zu prüfen; bis dahin gelten die abgeleiteten Regeln als vorläufige Arbeitsheuristiken. Keine neue externe Lektüre in V0.3.28. Siehe [QA](../QA.md).
+
+- R-ARCH-XIII: William Archer, Play-Making (1912), Project Gutenberg 10865, HTML der Dover-Ausgabe, [Text](https://www.gutenberg.org/files/10865/10865-h/10865-h.htm), Abruf 08.12.2026; Kapitel XIII, Zeilen 1074–1096, 1119–1125, 1165–1179. Archer (†1924) Original in Deutschland gemeinfrei; spätere Einleitung von John Gassner nicht untersucht, deren Rechte nicht geklärt. [Analyse](analyses/archer-obligatory-scene.md).

@@ -113,3 +113,6 @@
 
 ## 0.3.34 — 2026-12-08
 - CI-Erfolg V0.3.33 bestätigt. Mehrstufiger Autoren-Benchmark mit vorgegebener und selbst generierter Vorgeschichte, Chatwechseln, getrennten Bewertungsdimensionen und dokumentierter Fehlerfortpflanzung. Keine neue Literatur oder echten Modellantworten.
+
+## 0.3.35 — 2026-12-08
+- Archer XIII, ausgewählte Abschnitte: S-ARCH-13, Szenenauswahl und motivierte Ellipse; originärer Vergleichstest. Nur Selbstevaluation.
