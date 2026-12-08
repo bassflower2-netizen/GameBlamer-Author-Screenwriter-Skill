@@ -62,3 +62,6 @@
 
 ## 0.3.17 — 2026-12-08
 - Gilman, The Yellow Wallpaper, ausgewählte Abschnitte: H-GIL-01/02/03 und originärer psychologischer Horrortest; keine unabhängige Validierung.
+
+## 0.3.18 — 2026-12-08
+- Carroll I–II: T-CAR-01/02 und separate Transferheuristik T-LEVEL-01; Ebenenregister und originärer Test falschen Erwachens.
