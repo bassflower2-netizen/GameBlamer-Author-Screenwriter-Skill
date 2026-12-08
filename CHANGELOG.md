@@ -163,3 +163,6 @@
 
 ## 0.3.51 — 2026-12-08
 - F-HITCH-01/02: Informationsverteilung und Spannungsarten; archiviertes Hitchcock-Interview und zwei Bildungsquellen, eigener Dialogtest. Keine Modellmessung.
+
+## 0.3.52 — 2026-12-08
+- D-IBS-03: Subtext, konkrete Fragen und Ressourcenmacht; Ibsen Akt I Z.42–108, 121–216; eigener Dialogtest.
