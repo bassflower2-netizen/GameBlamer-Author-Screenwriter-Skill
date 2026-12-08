@@ -44,3 +44,6 @@
 
 ## 0.3.11 — 2026-12-08
 - Cohen: Interviewabschnitte zu Figurenreaktionen, Satirezielen und Ethik; C-COH-01/02 als vorläufige Transferhypothesen, T-COH-01 mit Gegenprobe. Keine Filmsichtung.
+
+## 0.3.12 — 2026-12-08
+- C-SEQ-01: interne Synthese bestehender Comedy-Regeln; dreiszeniger Vergleich mit Zustandsprotokoll und Gegenprobe. Keine neue externe Quellenanalyse, kein Modelltest.

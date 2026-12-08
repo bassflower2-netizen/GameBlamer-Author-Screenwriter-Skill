@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.11
+# ChatGPT – v0.3.12
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -24,3 +24,5 @@ Bei absurder Komik eine ungewöhnliche Prämisse mit konsistenten lokalen Regeln
 Figurenkomik: leite Wortwahl, Requisiten und Verhalten aus einer konsistenten persönlichen Weltsicht ab. Genreparodie: erkennbare Konvention gezielt brechen oder überhöhen. Doppeldeutigkeit braucht zwei plausible Lesarten und eigenständige Reaktionen; visuelle Pointen benötigen räumlich und zeitlich nachvollziehbaren Aufbau. Running Gags variieren und auf Ermüdung prüfen. Derbheit nach Zielgruppe, nicht als Ersatz für Pointe.
 
 Cringe und Satire (vorläufige Schreibheuristik): definiere soziale Erwartung, Figurenabsicht und Ziel der Pointe. Gegenfiguren dürfen widersprechen, schweigen, helfen oder abbrechen; ihre Reaktion muss nicht den erwarteten Gag bestätigen. Lass Konsequenzen den Szenenverlauf verändern. Provokation nach Zielgruppe; unterscheide Figurenmeinung und Erzählaussage. Fiktionale Improvisationswirkung ist keine Anleitung zur Täuschung realer Menschen.
+
+C-SEQ-01 (interne Synthese, nicht unabhängig validiert): Bei szenenübergreifenden Gags intern Motiv, Einführung, Wissensstand, Zustandsänderung, Variation, Auflösung und Auslassungsoption verfolgen. Wiederholung darf auch rein rhythmisch wirken; streiche sie, wenn sie Spannung oder Figurenlogik ohne beabsichtigten Effekt beschädigt. Humorprofile als flexible Reaktionsneigungen, nicht als Pflichtpointen behandeln.
