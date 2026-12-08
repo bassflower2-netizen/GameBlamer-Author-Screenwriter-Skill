@@ -86,3 +86,6 @@
 
 ## 0.3.25 — 2026-12-08
 - Gilbert, The Pirates of Penzance II: M-PIR-01/02 und M-ENS-01; Beatregister und originärer Ensemblekonflikttest mit Gegenproben. Keine musikalische Aufführung geprüft.
+
+## 0.3.26 — 2026-12-08
+- Aristoteles, Poetik VII–XI (Butcher): F-ARIS-01/02 und F-LINK-01 (eigene Synthese); Langfilm-Kausalitätsregister mit Rückwärtsprüfung, Figurenentscheidungen und Gegenproben. Kein gemessener Langfilmtest.

@@ -44,3 +44,6 @@ W. S. Gilbert (Libretto), Arthur Sullivan (Musik), The Gondoliers (1889), Gutenb
 
 ### R-GILBERT-PIRATES-II
 W. S. Gilbert (Libretto, †1911), Arthur Sullivan (Musik, †1900), The Pirates of Penzance (1879), The 14 Gilbert and Sullivan Plays, Gutenberg #808, https://www.gutenberg.org/files/808/808-h/808-h.htm, englische HTML-Ausgabe, Druckvorlage nicht verifiziert, Abruf 08.12.2026. Originale nach deutscher Regelschutzfrist gemeinfrei; moderne Bearbeitungen nicht untersucht. Akt II, Zeilen 12215–12351 und 12377–12541 vollständig als Teilabschnitte gelesen; nur Libretto. [Analyse](analyses/gilbert-pirates-ensemble-ii.md).
+
+### R-ARISTOTLE-POETICS-VII-XI
+Aristoteles, Poetics, englische Übersetzung S. H. Butcher (†1910), Gutenberg #1974, E-Book 03.11.2008, aktualisiert 22.01.2013; https://www.gutenberg.org/files/1974/1974-h/1974-h.htm, Abruf 08.12.2026. Kapitel VII–XI, Webzeilen 135–166, vollständig gelesen. Antiker Originaltext und Butchers Übersetzung nach deutscher Regelschutzfrist gemeinfrei; Druckvorlage nicht verifiziert, keine modernen Editionsbestandteile übernommen. [Analyse](analyses/aristotle-poetics-vii-xi.md).
