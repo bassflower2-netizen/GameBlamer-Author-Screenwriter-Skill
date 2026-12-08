@@ -217,3 +217,6 @@
 
 ## 0.3.69 — 2026-12-08
 - D-MONO-01: Monolog als adressierte Handlung, Zuhörerreaktion und Kürzungsprobe. Interne Synthese; keine neue Quellenlektüre. Vorgänger-CI 48098755272 erfolgreich.
+
+## 0.3.70 — 2026-12-08
+- D-THREAT-01: implizite Bedrohung, harmlose Gegenlesart und Figurenoptionen. Interne Synthese, Originaltest. Vorgänger-CI 48099370848 erfolgreich.
