@@ -211,3 +211,6 @@
 
 ## 0.3.67 — 2026-12-08
 - D-LATENT-01: motivierte Gesprächsverzögerung und spätere Funktion alltäglicher Themen; Wilde I, Originaltest mit Kürzungsprobe.
+
+## 0.3.68 — 2026-12-08
+- D-LATENT-02: längere Spannungsdialoge als spielbare Phasen; eigener Szenentest mit Kurzfassung. Interne Synthese, keine neue Quellenlektüre.
