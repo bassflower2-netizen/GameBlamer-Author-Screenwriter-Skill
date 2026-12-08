@@ -26,3 +26,6 @@ V0.3.32: CI-Lauf 48073977213 erfolgreich abgeschlossen. Kontext-Builder mit expl
 
 ## V0.3.34
 V0.3.33: CI-Lauf 48074582476 erfolgreich abgeschlossen. Neuer mehrstufiger Benchmark mit vier Szenen, 16 Auftragschecks, /64 Rubrik, getrennten anchored/rolling Designs und synthetischen CLI-Tests. Kein tatsächlicher Langfilm-, Gedächtnis- oder Modelltest. Kein neuer externer Forschungsabschnitt.
+
+## V0.3.47
+Manueller [Regressionstest für transitive Szenenabhängigkeiten](tests/revision-transitive-01.md); keine automatisierte semantische Prüfung, kein unabhängiger Modelllauf.

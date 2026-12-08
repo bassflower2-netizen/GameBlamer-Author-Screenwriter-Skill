@@ -148,3 +148,6 @@
 
 ## 0.3.46 — 2026-12-08
 - F-LONG-04/05: operationalisierte Strang- und Finalprüfung, interne Synthese bestehender Regeln; neuer Sequenztest. Keine neue Primärtextauswertung oder Modellmessung.
+
+## 0.3.47 — 2026-12-08
+- REV-04: transitive Revisionsabhängigkeiten und Negativkontrollen; interner Szenentest, keine neue Literatur oder Modellmessung.
