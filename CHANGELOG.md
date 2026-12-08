@@ -83,3 +83,6 @@
 
 ## 0.3.24 — 2026-12-08
 - Gilbert, The Gondoliers I, Dialog–Song–Abgang: M-GON-01/02 und originärer Musical-Übergangstest.
+
+## 0.3.25 — 2026-12-08
+- Gilbert, The Pirates of Penzance II: M-PIR-01/02 und M-ENS-01; Beatregister und originärer Ensemblekonflikttest mit Gegenproben. Keine musikalische Aufführung geprüft.

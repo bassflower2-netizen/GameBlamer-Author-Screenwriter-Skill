@@ -41,3 +41,6 @@ William Shakespeare, A Midsummer Night’s Dream, Gutenberg #1514, https://www.g
 
 ### R-GILBERT-GONDOLIERS-I
 W. S. Gilbert (Libretto), Arthur Sullivan (Musik), The Gondoliers (1889), Gutenberg #808, https://www.gutenberg.org/files/808/808-h/808-h.htm, englische Sammlung, Druckvorlage nicht verifiziert, Abruf 08.12.2026. Akt I, Webzeilen 588–675. Gilbert †1911, Sullivan †1900; Originale in Deutschland gemeinfrei. Nur Libretto untersucht. [Analyse](analyses/gilbert-gondoliers-song.md).
+
+### R-GILBERT-PIRATES-II
+W. S. Gilbert (Libretto, †1911), Arthur Sullivan (Musik, †1900), The Pirates of Penzance (1879), The 14 Gilbert and Sullivan Plays, Gutenberg #808, https://www.gutenberg.org/files/808/808-h/808-h.htm, englische HTML-Ausgabe, Druckvorlage nicht verifiziert, Abruf 08.12.2026. Originale nach deutscher Regelschutzfrist gemeinfrei; moderne Bearbeitungen nicht untersucht. Akt II, Zeilen 12215–12351 und 12377–12541 vollständig als Teilabschnitte gelesen; nur Libretto. [Analyse](analyses/gilbert-pirates-ensemble-ii.md).
