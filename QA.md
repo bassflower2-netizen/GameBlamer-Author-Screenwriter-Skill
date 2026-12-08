@@ -32,3 +32,6 @@ Manueller [Regressionstest für transitive Szenenabhängigkeiten](tests/revision
 
 ## V0.3.62
 Kompaktexport manuell thematisch konsolidiert. Zeichenlänge 18372 → 7854; keine Tokenmessung oder semantische Gleichwertigkeitsgarantie. Vollständige Exporte bleiben Referenz. Dialogprobe und Grenzen: [Test](tests/compact-consolidation-01.md).
+
+## V0.3.63
+CI 48095101646 (V0.3.62) auf Windows und Ubuntu im CLI-Schritt fehlgeschlagen. README meldete 0.3.34 statt 0.3.62; dies verletzt die Versionsprüfung in audit.mjs. Explizite Regel-ID-Mengen der beiden Volltexte stimmen mit SKILL überein. README und aktive Exporte auf 0.3.63 synchronisiert. Keine vollständige lokale CLI-Ausführung; weitere Fehler nicht ausgeschlossen. Keine neue Literatur oder Modellmessung.
