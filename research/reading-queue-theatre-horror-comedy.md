@@ -20,7 +20,7 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 | 15 | Molière – Tartuffe | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Heuchelei, Status, indirekte Rede; Übersetzung prüfen | offen |
 | 16 | Molière – The Imaginary Invalid | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Überzeugungen, komische Wiederholung; Übersetzung prüfen | offen |
 | 17 | Saki – Beasts and Super-Beasts | [Quelle](https://www.gutenberg.org/ebooks/269) | schwarzer Humor und überraschende Repliken | The Open Window vollständig ausgewertet; übrige Geschichten offen |
-| 18 | Bram Stoker – Dracula | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Bedrohungsregeln, Informationsverteilung | offen |
+| 18 | Bram Stoker – Dracula | [Quelle](https://www.gutenberg.org/files/345/345-h/345-h.htm) | Bedrohungsregeln, Informationsverteilung | Kapitel I, Zeilen 89–161 ausgewertet; Rest offen |
 | 19 | Robert Louis Stevenson – Strange Case of Dr Jekyll and Mr Hyde | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Doppelidentität, Enthüllung | offen |
 | 20 | Mary Shelley – Frankenstein | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Monsterperspektive, Verantwortung | offen |
 | 21 | W. S. Gilbert / Arthur Sullivan – The Pirates of Penzance | [Quelle](https://www.gutenberg.org/ebooks/808) | rhythmische Ensemblekomik und absurde Regeln | offen |

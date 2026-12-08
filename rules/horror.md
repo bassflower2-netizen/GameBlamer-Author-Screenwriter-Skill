@@ -8,3 +8,5 @@ Nicht schematisch anwenden; Horrorformen vergleichen und Gegenbeispiele dokument
 - H-HOF-01: persönliche Vorgeschichte kann einem gewöhnlichen Signal bedrohliche Bedeutung geben; unterscheide Auslöser, Erinnerung und Interpretation. H-LER-01: etabliere normale Ortsfunktion, räumliche Orientierung und durch Gefahr veränderte Nutzung. HC-LER-01: Humor und Angst können koexistieren; Haltung nach Konsequenzen aktualisieren. Siehe [optionales Modul](subjective-horror.md).
 
 - H-01 konkretisiert (Poe und Jacobs III): Geräusche können eine Frist oder Annäherung signalisieren; jede Wiederholung muss nicht lauter sein. Stille kann ebenfalls eine Zustandsänderung markieren. [Analyse](../research/analyses/jacobs-iii.md).
+
+- H-STOKER-01 (einzelne Primärtextanalyse, Anschluss an H-02): Risikoentscheidungen anhand Ziel, Wissen, Alternativen und Kosten prüfen; neue Indizien verändern die Einschätzung. H-STOKER-02: widersprüchliche soziale und physische Signale können Unsicherheit erhalten; keine künstliche Verweigerung einer sicheren Alternative. [Analyse](../research/analyses/stoker-dracula-i.md), [Test](../tests/stoker-01.md).

@@ -1,4 +1,6 @@
 # Änderungen
+## 0.3.8 — 2026-12-08
+- Dracula I, Zeilen 89–161 analysiert; H-STOKER-01 zu motivierter Risikowahl, H-STOKER-02 zu widersprüchlichen Signalen; T-STOKER-01, Exporte synchronisiert. Selbstevaluation.
 ## 0.3.7 — 2026-12-08
 - Academy-Formatleitfaden und Short Term 12 S. 3–9 (ausgewählte Sequenz) analysiert; N-01/N-02 zu Fassungen und handlungsgebundener Exposition; T-NICHOLL-01; Exporte synchronisiert. Selbstevaluation.
 ## 0.3.6 — 2026-12-08
