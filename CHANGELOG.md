@@ -325,3 +325,6 @@
 
 ## 0.3.105 — 2026-12-08
 - F-SCENE-01: Szenenfunktion und Zustandswechsel; zwei tatsächlich abgerufene Primärquellen, Originalprobe und Gegenfassungen. CI-Log v0.3.104: 15/17 CLI-Checks bestanden; Beispielbudget 50000 unterschreitet Pflichtkontext 52279. Beispielbudget auf 80000 angehoben, harte Budgetprüfung unverändert; erneute CI noch offen.
+
+## 0.3.106 — 2026-12-08
+- F-DELAY-01: kausal motivierte Verzögerung, lokale Spannungsfragen und persönlicher Preis; zwei abgerufene Scriptnotes-Transkriptausschnitte und Originalsequenz. CI für 0.3.105 (Run 48121724623) erfolgreich bestätigt.
