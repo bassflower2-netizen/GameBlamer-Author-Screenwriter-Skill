@@ -331,3 +331,6 @@
 
 ## 0.3.107 — 2026-12-08
 - F-INTERCUT-01: motivierter Strangwechsel, Zeitanker, Blockfassung als Gegenprobe; fünf öffentlich sichtbare Scriptnotes-Suchauszüge und Originalprobe. CI 0.3.106 (48122412736) erfolgreich bestätigt.
+
+## 0.3.108 — 2026-12-08
+- D-UPTAKE-01: Wahrnehmung, Verständnis, Publikumswissen und Reaktion; Clark-Kapitelzusammenfassung und Bordwell-Fachbeitrag; Originalprobe mit Revision und Gegenproben. Produktionsübergabe und Exporte synchronisiert. Nur redaktionelle Prüfung.
