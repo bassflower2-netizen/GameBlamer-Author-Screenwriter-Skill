@@ -1,0 +1,25 @@
+{
+  "projectId": "archive-example",
+  "revision": 2,
+  "variant": "compact",
+  "modules": [
+    "dialogue",
+    "continuity",
+    "horror"
+  ],
+  "maxChars": 50000,
+  "task": "Schreibe S03: Ada und Ben beraten im Flur, wie sie Hilfe holen. Stimme bleibt ungeklärt; Ben besitzt den Schlüssel. Keine neue verbindliche Weltregel.",
+  "requiredScenes": [
+    "S02"
+  ],
+  "excerpts": [
+    {
+      "sceneId": "S01",
+      "text": "INT. ARCHIV – NACHT. Ada und Ben stehen am Tisch. Ada hält den Flurtürschlüssel. Ada hört ihren Namen, Ben hört nur ein Geräusch. Die Stimme bleibt ungeklärt."
+    },
+    {
+      "sceneId": "S02",
+      "text": "Ada sagt Ben: Ich hab meinen Namen gehört. Ada reicht Ben den Schlüssel; Ben öffnet die Flurtür. Ada und Ben treten in den Flur. Ben zieht die Tür hinter beiden zu."
+    }
+  ]
+}

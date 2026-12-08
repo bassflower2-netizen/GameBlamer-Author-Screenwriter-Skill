@@ -18,3 +18,5 @@ Prüft Projekt-ID, Revisionsfolge, Szenenpräfix, stabile Record-IDs und Typen, 
 [Ausführlich](../exports/lm-studio.txt) für maximale Regelabdeckung; [kompakt](../exports/lm-studio-compact.txt) für kürzere Systemanweisung, optionale Fachmodule gezielt ergänzen. Kompakt ist eine kuratierte Zusammenfassung, keine wörtliche oder vollständige Regel-ID-Kopie. [Benchmark](../benchmarks/README.md) mit getrennten Varianten durchführen.
 
 **V0.3.31:** Der reguläre Übergangsvalidator lehnt auch neu hinzugefügte `constraint`-Records ab. Änderungen des Projektvertrags benötigen eine ausdrücklich genehmigte, gesondert dokumentierte Vertragsfassung und einen neuen Ausgangsstand. Neue erzählte Weltzustände können als `world`-Records erfasst werden; sie sind keine stillen Änderungen verbindlicher Vorgaben.
+
+Für die lokale Zusammenstellung aus akzeptiertem Zustand und ausgewählten Originalpassagen siehe [Kontext-Builder](context-builder.md). Er schneidet verpflichtende Daten nicht ab und übernimmt keine Entwürfe.

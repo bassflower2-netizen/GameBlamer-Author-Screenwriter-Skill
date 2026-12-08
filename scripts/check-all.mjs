@@ -42,6 +42,8 @@ try {
   run('new contract rejected', ['scripts/check-context.mjs',before,badState], 1, out => JSON.parse(out).errors.some(e => e.includes('constraint added')));
   run('missing context argument rejected', ['scripts/check-context.mjs',before], 1);
   run('local benchmark HTTP mock', ['scripts/run-local-benchmark.mjs','--self-test'], 0, out => out.includes('mock checks passed'));
+  run('context builder self-test', ['scripts/build-context.mjs','--self-test'], 0, out => out.includes('Context builder checks passed'));
+  run('context builder CLI', ['scripts/build-context.mjs','--build','workflows/examples/context-config.json',after], 0, out => {const x=JSON.parse(out);return x.includedScenes.join(',')==='S01,S02'&&x.usedChars<=x.characterBudget&&x.messages.length===2});
 } finally { rmSync(dir,{recursive:true,force:true}); }
-console.log(failed ? failed + ' CLI checks failed' : '11 CLI checks passed');
+console.log(failed ? failed + ' CLI checks failed' : '13 CLI checks passed');
 if (failed) process.exitCode = 1;
