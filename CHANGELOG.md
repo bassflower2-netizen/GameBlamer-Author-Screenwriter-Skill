@@ -256,3 +256,6 @@
 
 ## 0.3.82 — 2026-12-08
 - F-ARC-01: langfristige Figurenentwicklung über Entscheidungen; Originaltest mit stabiler Gegenfigur. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.83 — 2026-12-08
+- F-ENS-01: Ensembleentscheidungen und gegenseitige Abhängigkeiten; Originaltest mit fünf Figuren. Interne Synthese, keine neue Quellenlektüre.
