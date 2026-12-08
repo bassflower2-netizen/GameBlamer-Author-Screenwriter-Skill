@@ -47,3 +47,6 @@ Zehn Ergänzungen thematisch integriert; manuelle Zuordnung in [Test](tests/comp
 
 ### Integrierter Dialogtest 0.3.81
 [Test mit Kontext, Gegenfassungen und Rubrik](tests/integrated-dialogue-01.md). Redaktioneller Test, keine unabhängige Modellmessung oder gemessene Spielzeit.
+
+### Kompaktexport 0.3.91
+[Abdeckungsprüfung](tests/compact-consolidation-03.md); keine semantische Gleichwertigkeit oder Tokenmessung behauptet.

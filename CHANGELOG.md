@@ -280,3 +280,6 @@
 
 ## 0.3.90 — 2026-12-08
 - F-ACT-01: Actiondramaturgie, räumliche Orientierung und bleibende Folgen; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.91 — 2026-12-08
+- Kompaktexport thematisch konsolidiert (10546 → 10139 Zeichen vor Versionswechsel); Vollregeln unverändert. Redaktionelle Abdeckungsprüfung, keine Modellmessung.
