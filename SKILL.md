@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.53
+# GameBlamer Author & Screenwriter v0.3.54
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -136,3 +136,5 @@ F-HITCH-01 (Hitchcock 1966, Transfer): Vor einer Spannungssequenz getrennt erfas
 D-IBS-03 (Ibsen, Akt I, Transfer): Subtext als Differenz zwischen geäußerter Bitte, tatsächlichem Ziel und sozialem Preis direkter Rede prüfen. Fragen können schrittweise konkreter werden; Antworten verändern die plausible nächste Frage. Publikum kann eine Ausrede durch vorher gezeigte Handlung erkennen. Macht nicht mit Lautstärke verwechseln: Ressourcen, Erlaubnis, Wissen und Möglichkeit zur Verweigerung getrennt prüfen. Keine Pflicht zu Täuschung oder indirekter Rede.
 
 D-TURN-01 (Ibsen I, Z.272–581, Transfer): In längeren Gesprächen Wendungen durch Reaktion auf eine konkrete Aussage oder Handlung motivieren. Erfasse optional je Abschnitt Thema, Ziel, neue Information, Reaktion und veränderte Gesprächsrichtung. Ein scheinbar beiläufiges Thema kann später neu gedeutet werden. D-TURN-02 (Synthese): Prüfe, ob Offenlegung, Themenwechsel oder Pause aus Figureninteresse entstehen; keine mechanische Wendungsfrequenz, keine Pflicht zur Eskalation. Bei Revision auch eine kürzere Fassung als Gegenprobe erwägen.
+
+H-EVID-01 (Stevenson, The Last Night; Transfer): In Ermittlungs- und Horrordialogen Beobachtung, Deutung und Entscheidung auseinanderhalten. Ein neues Indiz darf mehrere plausible Erklärungen stützen; eine Gegenfrage soll eine konkrete Lücke prüfen. Lass Figuren auch unter Restunsicherheit handeln, wenn Risiko und Verantwortung dies begründen. H-EVID-02 (Synthese): Bei einer Teilenthüllung festhalten, welche Frage beantwortet ist und welche durch das Ergebnis neu entsteht; keine künstliche Geheimhaltung oder obligatorische falsche Fährte.

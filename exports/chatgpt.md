@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.53
+# ChatGPT – v0.3.54
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -97,3 +97,5 @@ F-HITCH-01 (Hitchcock 1966, Transfer): Vor einer Spannungssequenz getrennt erfas
 D-IBS-03 (Ibsen, Akt I, Transfer): Subtext als Differenz zwischen geäußerter Bitte, tatsächlichem Ziel und sozialem Preis direkter Rede prüfen. Fragen können schrittweise konkreter werden; Antworten verändern die plausible nächste Frage. Publikum kann eine Ausrede durch vorher gezeigte Handlung erkennen. Macht nicht mit Lautstärke verwechseln: Ressourcen, Erlaubnis, Wissen und Möglichkeit zur Verweigerung getrennt prüfen. Keine Pflicht zu Täuschung oder indirekter Rede.
 
 D-TURN-01 (Ibsen I, Z.272–581, Transfer): In längeren Gesprächen Wendungen durch Reaktion auf eine konkrete Aussage oder Handlung motivieren. Erfasse optional je Abschnitt Thema, Ziel, neue Information, Reaktion und veränderte Gesprächsrichtung. Ein scheinbar beiläufiges Thema kann später neu gedeutet werden. D-TURN-02 (Synthese): Prüfe, ob Offenlegung, Themenwechsel oder Pause aus Figureninteresse entstehen; keine mechanische Wendungsfrequenz, keine Pflicht zur Eskalation. Bei Revision auch eine kürzere Fassung als Gegenprobe erwägen.
+
+H-EVID-01 (Stevenson, The Last Night; Transfer): In Ermittlungs- und Horrordialogen Beobachtung, Deutung und Entscheidung auseinanderhalten. Ein neues Indiz darf mehrere plausible Erklärungen stützen; eine Gegenfrage soll eine konkrete Lücke prüfen. Lass Figuren auch unter Restunsicherheit handeln, wenn Risiko und Verantwortung dies begründen. H-EVID-02 (Synthese): Bei einer Teilenthüllung festhalten, welche Frage beantwortet ist und welche durch das Ergebnis neu entsteht; keine künstliche Geheimhaltung oder obligatorische falsche Fährte.
