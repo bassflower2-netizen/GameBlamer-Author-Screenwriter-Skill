@@ -130,3 +130,6 @@
 
 ## 0.3.40 — 2026-12-08
 - Münsterberg, The Photoplay IV, Z. 292–294 und 305–345: F-MUN-01/02 zu visueller Aufmerksamkeit und Informationsfunktion; originärer Horror-Szenentest. Keine unabhängigen Modelltests.
+
+## 0.3.41 — 2026-12-08
+- Münsterberg V Z.349–371, 381–394: F-MUN-03/04, Erzählzeit, subjektive Bilder und Parallelmontage; originaler Horror-Test, keine Modellmessung.
