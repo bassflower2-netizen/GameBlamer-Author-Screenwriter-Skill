@@ -1,4 +1,6 @@
 # Änderungen
+## 0.3.4 — 2026-12-08
+- Baker Kapitel I S. 5–12 ausgewertet; B-01/B-02 zu emotionaler Motivation und Medienwechsel; Originaltest T-BAKER-01; Exporte synchronisiert. Keine unabhängigen Tests.
 ## 0.3.3 — 2026-12-08
 - Archer Kapitel VII vollständig ausgewertet; E-ARCH-01/02 zu Exposition und Einstieg, Vergleichstest T-EXPOSITION-01, Exporte synchronisiert. Keine unabhängigen Modelltests.
 ## 0.3.2 — 2026-12-08

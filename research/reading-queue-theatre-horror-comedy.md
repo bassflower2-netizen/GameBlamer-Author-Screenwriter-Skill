@@ -9,7 +9,7 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 | 04 | E. T. A. Hoffmann – Der Sandmann | [Original](https://de.wikisource.org/wiki/Der_Sandmann), [Antwortbrief](https://www.tha.de/~harsch/germanica/Chronologie/19Jh/Hoffmann/hof_san2.html) | Schlafangst, subjektive Deutungen | erste zwei Briefe ausgewertet |
 | 05 | Gaston Leroux – The Phantom of the Opera | [Quelle](https://www.gutenberg.org/cache/epub/175/pg175-images.html) | Theaterraum, Bedrohung hinter der Bühne, Geheimnisse | Kapitel I Anfang bis Todesnachricht ausgewertet |
 | 06 | William Archer – Play-Making: A Manual of Craftsmanship | [Quelle](https://www.gutenberg.org/files/10865/10865-h/10865-h.htm) | Exposition, Dialog, Spannung; nur Archer | Kapitel VII vollständig ausgewertet |
-| 07 | George Pierce Baker – Dramatic Technique | [Quelle](https://www.gutenberg.org/ebooks/36580) | Handlung, Emotion, Szenenführung | offen |
+| 07 | George Pierce Baker – Dramatic Technique | [Quelle](https://www.gutenberg.org/ebooks/36580) | Handlung, Emotion, Szenenführung | Kap. I S. 5–12 ausgewertet |
 | 08 | Winifred H. Mills / Louise M. Dunn – Marionettes, Masks and Shadows | [Quelle](https://www.gutenberg.org/files/74969/74969-h/74969-h.htm) | Puppenspiel, Handlung und Inszenierung | Kap. III S. 33–36 ausgewertet; Deutschland-Status ungeklärt, keine Textkopie |
 | 09 | Helen Haiman Joseph – A Book of Marionettes | [Quelle](https://www.gutenberg.org/ebooks/66391) | Puppentheaterformen, sichtbare Aktionen; Rechte prüfen | offen |
 | 10 | Dorothy Scarborough (Hrsg.) – Humorous Ghost Stories | [Quelle](https://www.gutenberg.org/ebooks/26950) | Vergleich komischer Geistergeschichten, ohne Wilde-Doppelarbeit; Einzelautoren prüfen | offen |

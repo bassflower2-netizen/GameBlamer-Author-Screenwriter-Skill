@@ -11,3 +11,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - D-HOF-01 / D-LER-01: eine Figur kann Angst anerkennen, ohne die Erklärung zu teilen. Unterscheide eigene Beobachtung, Bericht, Vermutung und Prüfung; Anschlussfragen müssen auf dem jeweiligen Wissensstand beruhen. [Hoffmann](../research/analyses/hoffmann-sandmann-letters.md), [Leroux](../research/analyses/leroux-phantom-chapter1.md), [Test](../tests/subjective-horror-01.md).
 
 - E-ARCH-01 (Archer und Jacobs): Hintergrundinformation an einen glaubwürdigen Gesprächsanlass binden. Kurze direkte Erklärung zulassen, wenn künstlicher Konflikt schlechter wäre. [Analyse](../research/analyses/archer-exposition-vii.md).
+
+- B-01/B-02: Prüfe emotionale Wendungen auf wahrnehmbare Auslöser und motivierte Reaktionen; bei Medienwechsel die Funktion der Information erhalten, nicht bloß Text kürzen. Dialog darf sichtbare Information wiederholen, wenn er eine neue Absicht oder Perspektive vermittelt. [Analyse](../research/analyses/baker-medium-i.md), [Test](../tests/emotional-turn-01.md).

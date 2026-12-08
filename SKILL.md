@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.3
+# GameBlamer Author & Screenwriter v0.3.4
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -33,6 +33,8 @@ Kernregeln auch ohne Module: Figuren handeln nach ihrem Wissen und ihren Zielen;
 Bei Ensemble-Szenen bestimme die notwendige Besetzung pro Handlungsbeat; auch stumme Anwesende und Ein-/Abgänge erfassen. Nicht jede Figur muss sprechen. Wiederholte Gesprächsmuster benötigen neue Information, Einwand oder Folge. Fantastische Regeln durch Forderung, Versuch und Konsequenz konkretisieren. Bei Gesang: Chor hat eine gemeinsame Funktion; einzelne Stimmen differenzieren sie bei Bedarf.
 
 Bei subjektiven Erzählebenen intern Weltzustand, Wahrnehmung, Deutung und Publikumswissen trennen; Übergänge und Wissenstransfer begründen. Bei Gruppenangst eigene Beobachtung, Gerücht und Schlussfolgerung unterscheiden.
+
+Prüfe emotionale Wendungen auf wahrnehmbare Auslöser und motivierte Reaktionen; bei Medienwechsel die Funktion der Information erhalten, nicht bloß Text kürzen. Dialog darf sichtbare Information wiederholen, wenn er eine neue Absicht oder Perspektive vermittelt.
 
 ## Qualitätsgate
 Bewerte Kausalität, Figurenagency, Dialog, Genrewirkung, Tempo, Originalität, Kontinuität und Medienpassung jeweils 0/1/2 (fehlerhaft/teilweise/erfüllt). Begründe an konkreten Textstellen, revidiere 0-Wertungen und kennzeichne absichtliche Ausnahmen. Siehe tests/rubric.md. Selbstbewertung ist kein unabhängiger Modelltest.
