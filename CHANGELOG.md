@@ -262,3 +262,6 @@
 
 ## 0.3.84 — 2026-12-08
 - C-SAT-01: institutionelle Satire über Werte, Anreize und Konsequenzen; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.85 — 2026-12-08
+- C-PAR-01: Genreparodie durch funktionale Konventionsabweichung; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
