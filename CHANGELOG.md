@@ -283,3 +283,6 @@
 
 ## 0.3.91 — 2026-12-08
 - Kompaktexport thematisch konsolidiert (10546 → 10139 Zeichen vor Versionswechsel); Vollregeln unverändert. Redaktionelle Abdeckungsprüfung, keine Modellmessung.
+
+## 0.3.92 — 2026-12-08
+- Nutzerpriorität: Schreibqualität vor technischer Optimierung. D-SOC-01, wissenschaftliche Gesprächsforschung und neue Forschungsagenda King/Scott.

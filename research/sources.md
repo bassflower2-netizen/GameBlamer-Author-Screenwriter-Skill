@@ -113,3 +113,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Henrik Ibsen: A Doll’s House, Project Gutenberg #2542, https://www.gutenberg.org/files/2542/2542-h/2542-h.htm, Zugriff 2026-12-08, Akt I Z.440–554. Originalautor †1906; Übersetzungsrechte dieser Ausgabe nicht separat bestätigt, keine wörtliche Übernahme. [Analyse](analyses/ibsen-status-dimensions.md).
 
 - Henrik Ibsen: A Doll’s House, Gutenberg #2542, https://www.gutenberg.org/files/2542/2542-h/2542-h.htm, Zugriff 2026-12-08, Akt I Z.42, 59, 176–216. Autor †1906; Übersetzungsrechte nicht separat bestätigt, keine wörtliche Übernahme. [Analyse](analyses/ibsen-probing-questions.md).
+
+- OpenStax Psychology, 12.1 Situational and Dispositional Influences on Behavior, https://openstax.org/books/psychology/pages/12-1-what-is-social-psychology; Cooney & Wheatley (2025), Conversation, Turn-taking, https://openpublishing.princeton.edu/read/conversation; öffentlich zugängliche Abschnitte ausgewertet 2026-12-08, keine wörtliche Übernahme. [Analyse](analyses/social-context-dialogue.md).
