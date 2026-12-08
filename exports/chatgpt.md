@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.54
+# ChatGPT – v0.3.55
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -99,3 +99,5 @@ D-IBS-03 (Ibsen, Akt I, Transfer): Subtext als Differenz zwischen geäußerter B
 D-TURN-01 (Ibsen I, Z.272–581, Transfer): In längeren Gesprächen Wendungen durch Reaktion auf eine konkrete Aussage oder Handlung motivieren. Erfasse optional je Abschnitt Thema, Ziel, neue Information, Reaktion und veränderte Gesprächsrichtung. Ein scheinbar beiläufiges Thema kann später neu gedeutet werden. D-TURN-02 (Synthese): Prüfe, ob Offenlegung, Themenwechsel oder Pause aus Figureninteresse entstehen; keine mechanische Wendungsfrequenz, keine Pflicht zur Eskalation. Bei Revision auch eine kürzere Fassung als Gegenprobe erwägen.
 
 H-EVID-01 (Stevenson, The Last Night; Transfer): In Ermittlungs- und Horrordialogen Beobachtung, Deutung und Entscheidung auseinanderhalten. Ein neues Indiz darf mehrere plausible Erklärungen stützen; eine Gegenfrage soll eine konkrete Lücke prüfen. Lass Figuren auch unter Restunsicherheit handeln, wenn Risiko und Verantwortung dies begründen. H-EVID-02 (Synthese): Bei einer Teilenthüllung festhalten, welche Frage beantwortet ist und welche durch das Ergebnis neu entsteht; keine künstliche Geheimhaltung oder obligatorische falsche Fährte.
+
+D-STEV-05 (Stevenson III/V, Transfer, ergänzt H-EVID-01): Höfliche Rede kann Spannung tragen, wenn ein konkreter Befund ihre harmlose Bedeutung verändert. Eine Pause kann eine Entscheidung vorbereiten; keine Pflicht zu ominösen Pausen. Ein scheinbar beruhigendes Gespräch darf mit einer neuen Verpflichtung oder einem ungelösten Verdacht enden. Im Film innere Deutung durch spielbare Handlung oder Kontext vermitteln, nicht automatisch aussprechen.

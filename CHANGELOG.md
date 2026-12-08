@@ -172,3 +172,6 @@
 
 ## 0.3.54 — 2026-12-08
 - H-EVID-01/02: Stevenson, The Last Night, Z.370–527; Indizien, konkurrierende Deutungen und Teilenthüllung. Originärer Horror-Dialogtest, keine Modellmessung.
+
+## 0.3.55 — 2026-12-08
+- D-STEV-05: höfliche Oberfläche und Verpflichtung; Stevenson III Z.180–209 und V Z.278–313; eigener Dialogtest. Keine Modellmessung.
