@@ -265,3 +265,6 @@
 
 ## 0.3.85 — 2026-12-08
 - C-PAR-01: Genreparodie durch funktionale Konventionsabweichung; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.86 — 2026-12-08
+- C-VIS-01: visuelle Komik, Sichtbarkeit und Requisitenzustand; Originaltest mit stummer und dialogischer Gegenfassung. Interne Synthese, keine neue Quellenlektüre.
