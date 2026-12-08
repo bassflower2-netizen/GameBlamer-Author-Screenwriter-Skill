@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.104
+# GameBlamer Author & Screenwriter v0.3.105
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -220,3 +220,5 @@ F-TRUBY-01: Bei tragenden Figuren konkretes Handlungsziel, persönliche Entwickl
 Integrierte Schreibprobe: [Die Rückgabe](tests/integrated-horror-comedy-02.md). Bei längeren Geschichten bestehende Regeln gemeinsam an vollständigen Handlungsfolgen prüfen; konkrete Schwächen durch Revision beheben, nicht bloß neue Regeln ergänzen.
 
 D-LOYAL-01: Bei Konflikten nahestehender Figuren gemeinsame Vorgeschichte, aktuelle Verpflichtungen, Grenzen der Loyalität und konkrete Kosten einer Entscheidung unterscheiden. Hilfe, Widerspruch und Grenzsetzung können gleichzeitig Ausdruck von Verbundenheit sein. Vertrauensänderungen durch beobachtbare Entscheidungen und spätere Konsequenzen zeigen; keine Pflicht zu Verrat, Versöhnung oder erklärendem Geständnis. Gegenprobe: dieselbe Situation mit Fremden; prüfen, welche Reaktionen tatsächlich aus der Beziehung entstehen. Redaktionelle Synthese bestehender Regeln, keine neue empirische Behauptung.
+
+F-SCENE-01 (Transfer aus McKee und August): Bei tragenden Szenen beabsichtigte Funktion, für Figuren bedeutsamen Ausgangszustand, konkrete Handlung oder Erkenntnis und Endzustand vergleichen. Gegenprobe: Szene auslassen, später beginnen oder an einem anderen Ort stattfinden lassen; prüfen, welche kausale, emotionale, atmosphärische oder rhythmische Funktion verloren geht. Eine unveränderte Figurenlage ist zulässig, wenn etwa das Publikumswissen, die Atmosphäre oder die emotionale Verarbeitung eine eigenständige Funktion trägt. Keine Pflicht zu Wertumkehr, Konflikt in jeder Szene oder minimaler Länge. Bei Revision zuerst Szenenfunktion und Besetzung prüfen, danach Dialog und Formulierung.

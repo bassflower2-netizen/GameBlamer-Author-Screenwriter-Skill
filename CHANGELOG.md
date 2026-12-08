@@ -322,3 +322,6 @@
 
 ## 0.3.104 — 2026-12-08
 - D-LOYAL-01: Beziehungskonflikte und Grenzen der Loyalität; eigenständiger Originaltest mit Konsequenzen über acht Szenen. Redaktionelle Synthese, keine neue Quellenlektüre.
+
+## 0.3.105 — 2026-12-08
+- F-SCENE-01: Szenenfunktion und Zustandswechsel; zwei tatsächlich abgerufene Primärquellen, Originalprobe und Gegenfassungen. CI-Log v0.3.104: 15/17 CLI-Checks bestanden; Beispielbudget 50000 unterschreitet Pflichtkontext 52279. Beispielbudget auf 80000 angehoben, harte Budgetprüfung unverändert; erneute CI noch offen.
