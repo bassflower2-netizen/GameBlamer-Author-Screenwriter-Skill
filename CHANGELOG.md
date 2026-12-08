@@ -59,3 +59,6 @@
 
 ## 0.3.16 — 2026-12-08
 - F-LONG-01/02/03: Langformatplanung, Strangregister und Laufzeitprüfung; originärer 100-Minuten-Outline-Test. Interne Synthese, keine neue Literaturauswertung.
+
+## 0.3.17 — 2026-12-08
+- Gilman, The Yellow Wallpaper, ausgewählte Abschnitte: H-GIL-01/02/03 und originärer psychologischer Horrortest; keine unabhängige Validierung.

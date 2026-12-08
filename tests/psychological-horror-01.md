@@ -1,0 +1,8 @@
+# T-GIL-01
+Prämisse: Zwei erwachsene Techniker prüfen nachts eine stillgelegte Telefonanlage; ein Signal lässt eine unbekannte Verbindung vermuten. Keine Diagnose.
+
+Vorher: Ein Telefon klingelt. EVA: Das ist ein Geist! JAN: Du bildest dir das ein. Es klingelt lauter. Beide schreien und laufen weg.
+
+Nachher: INT. TELEFONZENTRALE – NACHT. Eva zieht den Stecker des Prüfgeräts. Aus dem alten Hörer ertönen zwei kurze Töne. JAN: Das kann die Restversorgung sein. EVA: Dann messen wir nach. Jan prüft die Klemmen. JAN: Null. Eva notiert Uhrzeit und Messwert. Im Nebenraum ertönt dieselbe Tonfolge. Jan öffnet die Tür einen Spalt; Eva hält ihn zurück. EVA: Warte. Das Kabel endet hier. JAN: Stimmt. Er schließt die Tür wieder. Eva schlägt vor, die Anlage von außen prüfen zu lassen. Jan stimmt zu. Auf dem Weg zum Ausgang ertönen die zwei Töne aus Evas ausgeschaltetem Prüfgerät; sie bleibt stehen, zeigt Jan das Display. Es bleibt dunkel. JAN: Raus. Beide verlassen den Raum und rufen die Leitstelle.
+
+Zustände: Prüfgerät getrennt, Display dunkel; Messwert null an geprüften Klemmen, keine Aussage über alle Stromquellen; Nebenraum nicht betreten; Ursprung offen. Eva prüft statt voreilig zu erklären, Jan revidiert Hypothese. Gegenprobe: Wenn eine zweite Versorgung gefunden wird, kann die Szene rational enden; keine Pflicht zur paranormalen Enthüllung. Subjektiver Zielwechsel aus Gilman hier nicht getestet, nur Wahrnehmung und Beziehung. Selbstevaluation: Kausalität 1→2, Agency 1→2, Dialog 0→2, Genrewirkung 1→1, Tempo 1→2, Originalität 2→2, Kontinuität 1→2, Medienpassung 2→2. Summe 9→15/16. Keine unabhängige Wirkungsmessung; technische Plausibilität der Anlage vor Produktion prüfen.
