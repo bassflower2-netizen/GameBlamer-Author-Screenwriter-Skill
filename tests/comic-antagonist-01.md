@@ -1,0 +1,8 @@
+# T-HC-ANT-01
+Prämisse: Eine erwachsene Museumsaufseherin (Nora) will einen eingeschlossenen Kollegen befreien. Ein übernatürlicher Kurator betrachtet Menschen als Ausstellungsstücke. Etablierte Regel: Er kann nur im markierten Ausstellungssaal Türen kontrollieren; der Kollege kann den Saal über einen unmarkierten Nebenausgang verlassen, sobald Nora ihm den Weg zeigt.
+
+Vorher: KURATOR: Hahaha! Ich bin böse und lustig! NORA: Du bist ein Idiot! KURATOR: Jetzt sterbt ihr! Nora findet einen magischen Schlüssel und gewinnt.
+
+Nachher: INT. MUSEUMSSAAL – NACHT. Der Kurator stellt neben dem eingeschlossenen Kollegen ein Schild auf: Leihgabe, Rückgabe ungewiss. NORA: Lass ihn raus. KURATOR: Unmöglich. Wir haben gerade erst die Versicherung angepasst. Nora zeigt dem Kollegen den unmarkierten Nebenausgang. Er bewegt sich darauf zu. Der Kurator verstummt, greift nach der markierten Saaltür; sie schlägt zu. Der Kollege erreicht den Nebenausgang und öffnet ihn. KURATOR: Das ist kein Besucherausgang. NORA: Er ist auch kein Besucher. Nora folgt dem Kollegen hinaus. Der Kurator bleibt im Saal; die markierte Tür bleibt geschlossen. Nora ruft Hilfe.
+
+Register: Schild im Saal, Kollege frei, Kurator weiterhin gefährlich im Saal, keine neue Fähigkeit. Humor aus bürokratischer Selbstsicht; Nora priorisiert Rettung. Gegenprobe: Ohne Schild bleibt die Handlung verständlich; bei ernsterem Ton Witz streichen. Regel muss vor Szene etabliert sein, nicht erst beim Payoff. Selbstevaluation: Kausalität 0→2, Agency 1→2, Dialog 0→2, Genrewirkung 1→1, Tempo 1→2, Originalität 1→2, Kontinuität 0→2, Medienpassung 1→2. Summe 5→15/16. Keine unabhängige Bewertung; räumliche Inszenierung und tatsächliche Humorwirkung offen.
