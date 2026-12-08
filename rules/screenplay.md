@@ -47,3 +47,5 @@ F-INTERCUT-01 (Transfer aus Scriptnotes 154/276/395/562/673, Ergänzung F-MUN-04
 Bei produktionsrelevanten Enthüllungen separat den Auslöser, Zeitpunkt relativ zum Handlungsbeat, tatsächlich wahrnehmende Figuren, nicht wahrnehmende Figuren, beabsichtigte Zuschauerinformation und frühestmögliche Reaktion erfassen. Nicht mit technischen Shot- oder Generatorvorgaben vermischen.
 
 Für die Produktionsübergabe nur dramaturgisch relevante Zustände pro Figur am Szenenein- und -ausgang notieren: offene Belastung, Absicht, beobachtbares Verhalten, ggf. bewusst verborgener Zustand, Veränderungsanlass und zeitlicher Abstand. Keine technische Promptanweisung im Drehbuch. Emotionale Kontinuität: Erleben, sichtbaren Ausdruck, offene Absicht und Nachwirkung unterscheiden; Veränderung durch Zeit, Erfahrung oder Bewältigung motivieren, nicht jede Szene emotional zurücksetzen.
+
+Für produktionsrelevante Gesprächswechsel wörtliche gesprochene Fragmente, Sprecher, Adressat, Auslöser des Wechsels, bewusst abgebrochenen Rest, gewünschte akustische Überlappung (nur falls erzählerisch nötig), stumme Reaktion und offene Gesprächsfäden notieren. Keine Generatorparameter im Lesedrehbuch.

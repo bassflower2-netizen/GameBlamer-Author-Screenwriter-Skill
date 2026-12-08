@@ -337,3 +337,6 @@
 
 ## 0.3.109 — 2026-12-08
 - D-EMCONT-01: emotionale Kontinuität, Ausdruck versus Erleben, motivierte Zustandsänderung und Zeitsprünge; acht redaktionell geprüfte Mutationen; Exporte und Übergabe/Qualitätsgates ergänzt. Gross-Abstract-Auszüge und ScreenSkills-Rollenübersicht; keine unabhängige Modell- oder Renderprüfung.
+
+## 0.3.110 — 2026-12-08
+- D-FLOOR-01: motivierte Sprecherwechsel, abgebrochene Gesprächsfäden, funktionale Denkpausen, kontextgebundene Ironie; drei Abstract-/Indexquellen, zehn redaktionelle Gegenproben, Übergabe und Exporte aktualisiert. Keine unabhängige Modellvalidierung.
