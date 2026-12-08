@@ -4,3 +4,5 @@ H-01, H-02, H-03 sind vorläufige Transferhypothesen aus [R0001](../research/ana
 - H-02: Objektiven Zustand, Wahrnehmung und Interpretation separat erfassen. Zuschauerwissen bewusst steuern.
 - H-03: Alltägliche Gespräche können mit zunehmendem subjektivem Druck kontrastieren. Jede Figur behält eigenes Wissen und Gesprächsziel.
 Nicht schematisch anwenden; Horrorformen vergleichen und Gegenbeispiele dokumentieren.
+
+- H-HOF-01: persönliche Vorgeschichte kann einem gewöhnlichen Signal bedrohliche Bedeutung geben; unterscheide Auslöser, Erinnerung und Interpretation. H-LER-01: etabliere normale Ortsfunktion, räumliche Orientierung und durch Gefahr veränderte Nutzung. HC-LER-01: Humor und Angst können koexistieren; Haltung nach Konsequenzen aktualisieren. Siehe [optionales Modul](subjective-horror.md).

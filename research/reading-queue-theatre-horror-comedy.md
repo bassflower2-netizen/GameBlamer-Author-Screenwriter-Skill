@@ -6,8 +6,8 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 | 01 | Oscar Wilde – The Canterville Ghost | [Quelle](https://www.gutenberg.org/ebooks/14522) | Horror-Komik durch Zielkonflikt; Kapitel II–III | Abschnitte gelesen |
 | 02 | Stephen Sondheim – On Writing Theatre Lyrics | [Quelle](https://www.dramatistsguild.com/thedramatist/writing-theatre-lyrics) | verständliche Liedtexte, Subtext | Abschnitte gelesen; geschützt, frei lesbar |
 | 03 | W. S. Gilbert / Arthur Sullivan – Ruddigore | [Quelle](https://www.gutenberg.org/ebooks/808) | Geister, Fluch, Operettenensemble | Akt II, Abschnitt 17401–17550 ausgewertet |
-| 04 | E. T. A. Hoffmann – Der Sandmann | [Quelle](https://www.gutenberg.org/ebooks/31377) | Schlafangst, unheimliche Automaten; englische Übersetzung prüfen | offen |
-| 05 | Gaston Leroux – The Phantom of the Opera | [Quelle](https://www.gutenberg.org/ebooks/subject/1222) | Theaterraum, Bedrohung hinter der Bühne, Geheimnisse; Ausgabe prüfen | offen |
+| 04 | E. T. A. Hoffmann – Der Sandmann | [Original](https://de.wikisource.org/wiki/Der_Sandmann), [Antwortbrief](https://www.tha.de/~harsch/germanica/Chronologie/19Jh/Hoffmann/hof_san2.html) | Schlafangst, subjektive Deutungen | erste zwei Briefe ausgewertet |
+| 05 | Gaston Leroux – The Phantom of the Opera | [Quelle](https://www.gutenberg.org/cache/epub/175/pg175-images.html) | Theaterraum, Bedrohung hinter der Bühne, Geheimnisse | Kapitel I Anfang bis Todesnachricht ausgewertet |
 | 06 | William Archer – Play-Making: A Manual of Craftsmanship | [Quelle](https://www.gutenberg.org/files/10865/10865-h/10865-h.htm) | Exposition, Dialog, Spannung; nur Archer, neuere Einleitung auslassen | offen |
 | 07 | George Pierce Baker – Dramatic Technique | [Quelle](https://www.gutenberg.org/ebooks/36580) | Handlung, Emotion, Szenenführung | offen |
 | 08 | Winifred H. Mills / Louise M. Dunn – Marionettes, Masks and Shadows | [Quelle](https://www.gutenberg.org/files/74969/74969-h/74969-h.htm) | Puppenspiel, Handlung und Inszenierung | Kap. III S. 33–36 ausgewertet; Deutschland-Status ungeklärt, keine Textkopie |

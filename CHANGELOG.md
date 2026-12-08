@@ -1,4 +1,8 @@
 # Änderungen
+## 0.3.2 — 2026-12-08
+- Hoffmann: erste zwei Briefe (Originaltext); Leroux: Kapitel I Anfang bis Todesnachricht (historische englische Übersetzung).
+- H-HOF-01, D-HOF-01, K-HOF-01, D-LER-01, H-LER-01, HC-LER-01; optionales Modul subjektiver Horror; Wissens- und Ebenenprüfung.
+- Originaler Test T-SUBJECTIVE-01, Exporte und Quellenregister synchronisiert. Keine unabhängigen Modell-/Zuschauertests.
 ## 0.3.1 — 2026-12-08
 - Ruddigore Akt II (ausgewählter Abschnitt) und Mills/Dunn Kapitel III (S. 33–36) analysiert; Quellenstatus und Grenzen dokumentiert.
 - M-RUD-01, D-RUD-01, HC-RUD-01, P-MD-01; Ensemblefunktion, Dialogvariation, fantastische Regeln und notwendige Szenenbesetzung.

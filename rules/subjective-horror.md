@@ -1,0 +1,8 @@
+# Traum, Erinnerung und subjektiver Horror (optional)
+Quellen: [Hoffmann](../research/analyses/hoffmann-sandmann-letters.md), [Leroux](../research/analyses/leroux-phantom-chapter1.md), [Poe](../research/analyses/0001-poe-tell-tale-heart.md).
+- H-HOF-01 / H-02: führe getrennt objektiven Weltzustand, subjektive Wahrnehmung, Deutung und Publikumsperspektive. Ein wiederkehrender Reiz kann durch persönliche Vorgeschichte eine neue Bedeutung erhalten.
+- D-HOF-01 / D-LER-01: Figuren dürfen dasselbe Ereignis unterschiedlich erklären. Unterscheide selbst Erlebtes, Berichtetes, Vermutetes und Geprüftes. Eine skeptische Figur kann glaubwürdig fürsorglich bleiben. Gegenargumente aus vorhandenen Informationen entwickeln.
+- H-LER-01: normaler Zweck eines Ortes, verständliche Lage wichtiger Gegenstände, Zugänge und Figuren; zeige, wie Gefahr die Nutzung verändert. Eine erfolglose Suche widerlegt nur, was tatsächlich überprüft wurde.
+- Traumübergang (abgeleitete Heuristik, nicht direkt durch die Werke validiert): vermerke im internen Szenenplan Erzählebene (Realität, Traum, Erinnerung, unklar), Perspektivträger, Eintritts-/Austrittszustand und das für die Handlung relevante Übergangssignal. Das Publikum darf bewusst im Unklaren bleiben; der Autor sollte wissen, welche Zustände real oder nur subjektiv sind. Bei bewusst offener Ontologie alternative konsistente Zustände notieren.
+- Nach dem Erwachen Zustand, Gegenstände, Verletzungen und Wissen nur übertragen, wenn die Weltregeln es begründen. Sonst bleibt der Traum eine Erfahrung, keine reale Zustandsänderung. Traumfolgen können psychologisch sein. Kein Pflicht-Twist oder künstlicher Weckeffekt.
+- Keine Regie-/Generatorparameter. Verwende diese Regeln nur, wenn subjektive Ebenen für den Auftrag relevant sind.

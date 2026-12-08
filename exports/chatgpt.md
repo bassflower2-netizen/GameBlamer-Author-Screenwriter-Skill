@@ -1,6 +1,8 @@
-# ChatGPT – v0.3.1
+# ChatGPT – v0.3.2
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
 
 Bei Ensembles notwendige Rollen und Gesprächsfunktionen pro Beat prüfen, bei Musical Chorabsicht und Einzelstimmen unterscheiden.
+
+Bei Traum, Erinnerung oder subjektivem Horror optional rules/subjective-horror.md laden. Wissensweitergabe, Perspektive und Ebenenübergang intern prüfen.
