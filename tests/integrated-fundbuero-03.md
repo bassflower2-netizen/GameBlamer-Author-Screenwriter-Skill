@@ -4,27 +4,27 @@ Originalkurzfilm, Horror-Komödie, deutsch, Erwachsene, ca. 5–7 Minuten als gr
 ## Prämisse und Figuren
 Ein städtisches Fundbüro in der letzten Nacht vor seinem Umzug. Franka, Aushilfe, will pünktlich zum letzten Bus und fürchtet, ihre Probezeit zu gefährden. Rolf, langjähriger Sachbearbeiter, will die Inventur ohne Beanstandung abschließen; er hat einen Ring eingesteckt, um ihn später zu verkaufen. Bea, Reinigungskraft, kennt die Abläufe und hat keine Geduld für bürokratische Ausreden. Sie hat einen Handschuh von der Ausgabefläche genommen, um sie zu reinigen. Die unerklärliche Erscheinung reagiert in dieser Nacht auf fehlende registrierte Gegenstände. Ihre Herkunft und genaue Reichweite bleiben offen. Alle drei sind erwachsen.
 
-## Revidierte Lesefassung
+## Revidierte Lesefassung – konsolidierte Produktionsfassung C
 ### S01 – INT. FUNDBÜRO – ABEND
-Eine Leuchtstoffröhre summt. Rolf klebt ein Etikett auf einen leeren Umzugskarton. Am Ausgabeschalter steht eine Messingglocke; dahinter ist ein verschlossener Ausgabeschrank mit nummerierten Fächern. Die Tür zum Flur ist rechts, der einzige zweite Durchgang links führt in einen fensterlosen Archivraum. Franka vergleicht Gegenstände mit der Inventurliste. Bea wischt den Schalter. Sie legt einen einzelnen Handschuh aus Fach 12 vorübergehend auf ihren Reinigungswagen. Rolf nimmt währenddessen einen goldenen Ring aus dem geöffneten Fach 19 und steckt ihn in seine rechte Jackentasche. Franka sieht nur, wie er das Fach schließt; Bea ist abgewandt.
+Eine Leuchtstoffröhre summt. Rolf klebt ein Etikett auf einen leeren Umzugskarton. Am Ausgabeschalter steht eine Messingglocke; dahinter steht ein geöffneter Ausgabeschrank mit nummerierten, herausziehbaren Fächern. Die Tür zum Flur ist rechts, der einzige zweite Durchgang links führt in einen fensterlosen Archivraum. Franka vergleicht Gegenstände mit der Inventurliste, die auf dem Schalter liegt. Ein einzelner Handschuh aus Fach 12 liegt zur Kontrolle auf dem Schalter. Bea wischt die Fläche und legt den Handschuh vorübergehend auf ihren Reinigungswagen. Rolf nimmt währenddessen einen goldenen Ring aus dem geöffneten Fach 19 und steckt ihn in seine rechte Jackentasche. Franka sieht nur, wie er das Fach schließt; Bea ist abgewandt.
 FRANKA: Wenn wir um elf fertig sind, krieg ich den Bus noch.
 ROLF: Inventur ist keine Zeitzone.
 BEA: Dann hör auf, Zeit zu inventarisieren.
-Rolf schließt den Schrank mit dem Dienstschlüssel und behält ihn in der Hand. Franka nimmt ihre Jacke vom Stuhl.
+Rolf schließt den Schrank mit dem Dienstschlüssel und behält ihn in der Hand. Franka nimmt ihre Jacke vom Stuhl und hängt sie über den linken Unterarm. Die drei treten vom Schalter zurück.
 
 ### S02 – INT. FUNDBÜRO – FORTSETZUNG
 Die Messingglocke läutet einmal, obwohl keiner am Schalter steht. Die Röhre summt weiter. Bea schaut auf die Glocke, Franka dreht sich um. Rolf winkt ab und drückt den Lichtschalter der Röhre zweimal: aus, an. Der Klang verstummt beim Ausschalten und kehrt beim Einschalten zurück. Die Glocke bleibt still.
 FRANKA: Ist noch jemand draußen?
 Rolf schließt die Flurtür auf. Die Klinke lässt sich bewegen, aber die Tür öffnet sich nicht. Er versucht es erneut. Bea prüft den Griff von innen und schaut zum Archiv.
 BEA: Da ist kein Ausgang. Den Raum hab ich vorhin ausgeräumt.
-Franka holt ihr Telefon heraus. Kein Netz. Sie legt es nicht ab, sondern hält es in der Hand.
+Franka holt ihr Telefon mit der linken Hand heraus. Kein Netz. Sie behält es in der linken Hand; die rechte bleibt frei.
 
 ### S03 – INT. FUNDBÜRO – WENIG SPÄTER
-Ein trockenes Klopfen aus dem geschlossenen Ausgabeschrank. Rolf öffnet ihn mit demselben Dienstschlüssel. Zwei leere Fächer: 12 und 19. Franka prüft die Liste und zeigt auf Fach 12.
+Ein trockenes Klopfen aus dem geschlossenen Ausgabeschrank. Rolf öffnet ihn mit demselben Dienstschlüssel. Zwei leere Fächer: 12 und 19. Franka tritt zum Schalter, prüft die dort liegende Liste und zeigt mit der rechten Hand auf Fach 12.
 FRANKA: Ein Handschuh. Der fehlt.
 Bea nimmt ihn vom Wagen.
 BEA: Der war mir beim Wischen im Weg.
-Sie legt ihn zurück in Fach 12. Das Klopfen hört auf. Franka versucht sofort die Flurtür. Sie bewegt sich einen Spalt und schlägt wieder zu, bevor jemand hindurchgeht. Dann klopft es erneut, diesmal aus Richtung Fach 19. Franka hält das Telefon dicht an sich. Bea schaut Rolf an.
+Sie legt ihn zurück in Fach 12. Das Klopfen hört auf. Franka tritt zur Flurtür und versucht sie mit der rechten Hand. Sie bewegt sich einen Spalt und schlägt wieder zu, bevor jemand hindurchgeht. Dann klopft es erneut, diesmal aus Richtung Fach 19. Franka hält das Telefon dicht an sich und kehrt zum Schalter zurück. Bea schaut Rolf an.
 FRANKA: Was fehlt da?
 ROLF: Das ist erledigt.
 FRANKA: Hier ist kein Haken dran.
@@ -50,7 +50,7 @@ Rolf sieht zur Tür. Er holt den Ring aus der rechten Tasche.
 ROLF: Ich wollte den morgen wieder reinlegen.
 Franka sieht ihn an. Er hält ihrem Blick nicht lange stand.
 ROLF: Okay. Wollte ich nicht.
-Er legt den Ring in Fach 19. Das Klopfen endet. Die Messingglocke läutet einmal. Franka drückt die Klinke. Die Tür öffnet sich zum beleuchteten Flur. Sie hält sie offen.
+Er zieht Fach 19 heraus und legt den Ring hinein. Das Klopfen endet. Die Messingglocke läutet einmal. Franka tritt zur Flurtür und drückt mit der rechten Hand die Klinke. Die Tür öffnet sich zum beleuchteten Flur. Sie hält sie offen.
 BEA: Na bitte. Sogar der Spuk arbeitet mit Belegen.
 Rolf schaut auf die Liste.
 
@@ -59,7 +59,7 @@ Franka steht an der offenen Flurtür. Rolf setzt auf der Liste neben Fach 19 ein
 FRANKA: Und morgen sagst du der Chefin, warum der Haken heute gefehlt hat.
 Rolf sieht zur Tür, dann zur Liste.
 ROLF: Ja.
-Er schiebt das Fach zu, schließt den Schrank mit dem Dienstschlüssel und nimmt die Liste mit. Bea fährt ihren Wagen hinaus. Franka folgt mit Telefon und Jacke. Rolf tritt zuletzt in den Flur. Die Tür bleibt offen. Im leeren Büro summt die Röhre weiter.
+Er schiebt Fach 19 zu, nimmt den Dienstschlüssel vom Schalter, schließt den Schrank und nimmt die Liste mit. Bea fährt ihren Wagen hinaus. Franka folgt mit Telefon und Jacke. Rolf tritt zuletzt in den Flur. Die Tür bleibt offen. Im leeren Büro summt die Röhre weiter.
 ROLF (aus dem Flur): Kriegst du deinen Bus noch?
 FRANKA (aus dem Flur): Wenn du nicht noch ein Formular dafür brauchst.
 Bea lacht kurz. Die Glocke bleibt still.
@@ -137,3 +137,6 @@ S01–S06 gleiche Location; Flur nur am Ende sichtbar. A=Franka, B=Rolf, C=Bea; 
   }
 ]
 Nur die manuell kodierte Zustandsfixture wurde geprüft, nicht der Fließtext automatisch geparst.
+
+## Produktionsrevision C – 08.12.2026
+Die vormals nachgestellten B-Ergänzungen stehen jetzt unmittelbar in der Lesefassung. Zudem wurde der widersprüchlich als verschlossen eingeführte Schrank auf geöffnet korrigiert, der Handschuh auf dem Schalter verortet, die freie Glocke durch Wegtreten vorbereitet, der Aufenthaltsort der Liste und die freie Hand durchgängig festgelegt sowie Fach 19 vor Rückgabe erneut geöffnet. Keine Dialogänderung, kein neuer dramaturgischer Beat. Die alte B-Bewertung ist keine unabhängige Bewertung von C. Das Fixture-Feld frankaRing bedeutet Kenntnis der tatsächlichen Ringentnahme/des Besitzes, nicht Kenntnis des Gegenstandstyps; S04 nennt den Typ, S05 zeigt den Besitz. Die bisherigen strukturierten Tests bilden nur eine Teilmenge dieser Präzisierungen ab.

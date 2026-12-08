@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.115
+# ChatGPT – v0.3.116
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -208,3 +208,5 @@ F-SOUND-01 (kreativer Transfer aus Murch 2005, Chion 2017 und Introduction to Fi
 Für akustisch tragende Beats in der Produktionsübergabe Quelle/Quellstatus, Ort, Kontinuität, erzählte Zeit, Beginn/Ende, hörende Figuren, Publikumswissen, priorisierten Dialog und beabsichtigte Übergangsfunktion festhalten. Akustische Bedeutung von technischen Misch- oder Generatorentscheidungen trennen.
 
 QA-INTEGRATED-01: Bei größeren Skill-Revisionen mindestens eine vollständige Originalsequenz mit konkreten konkurrierenden Regeln prüfen. Zuerst lesbare Geschichte und kausale Revision, dann optionale strukturierte Zustandsdaten und Produktionsübergabe. Harte Widersprüche von beabsichtigten Stilmitteln trennen; kreative Wirkung nicht aus maschinenprüfbaren Zuständen ableiten. Vorher/Nachher nur bei vergleichbaren vollständigen Fassungen numerisch vergleichen, sonst Befunde und N/A dokumentieren. Beispiel: tests/integrated-fundbuero-03.md; ausführbarer, eng begrenzter Zustandsfixture-Test: tests/integrated-fundbuero-03.mjs.
+
+QA-HANDOFF-01: Nach redaktioneller Revision eine einzige konsolidierte Lesefassung liefern. Korrekturen nicht nur als nachgestellte Anweisungen belassen. Vor Produktionsübergabe Anfangszustand, physische Zugänglichkeit, Requisitenbesitz, freie Hände, Wege und bereits ausgeführte Handlungen mit dem konkreten Wortlaut abgleichen. Reine Produktionspräzisierungen von dramaturgischen Änderungen trennen; strukturierte Zustandsdaten sind eine Teilprüfung, kein Beweis der Vollständigkeit des Textes.

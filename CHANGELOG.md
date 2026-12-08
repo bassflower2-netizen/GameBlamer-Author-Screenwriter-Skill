@@ -355,3 +355,6 @@
 
 ## 0.3.115 — 2026-12-08
 - QA-INTEGRATED-01: Originalkurzfilm Nacht im Fundbüro (6 Szenen), redaktionelle Revision, Regelkonflikte, Produktionsübergabe und ausgeführter strukturierter Test (6/6 Sollbefunde); keine automatische Drehbuchanalyse, unabhängige Modell- oder Rezeptionsprüfung. Exporte aktualisiert. Keine neue Fachliteraturbehauptung.
+
+## 0.3.116 — 2026-12-08
+- QA-HANDOFF-01: Fundbüro Produktionsfassung C konsolidiert, elf konkrete Textpräzisierungen zu Raum, Schrank, Requisiten, Händen und Wegen; Dialog unverändert. Keine neue Modell-/Rezeptionsprüfung; bestehende Fixture deckt nur Teilzustände ab.
