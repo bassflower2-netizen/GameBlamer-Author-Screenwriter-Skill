@@ -1,0 +1,5 @@
+# Originaltest – Gesprächsstatus
+Prämisse: Mara leitet ein Kino, Cem benötigt ihre Zustimmung für Ersatzteile; er kennt die Technik, sie das Budget. Publikum weiß, dass Cem einen Defekt dokumentiert hat.
+A: MARA: Ich bin hier die Chefin. CEM: Aber ich weiß mehr als du. MARA: Gut, du gewinnst.
+B: MARA: Für den Projektor gibt es diesen Monat nichts mehr. CEM: Auch nicht für den Lüfter? MARA: Der läuft doch. Cem legt das Messprotokoll hin. CEM: Noch. Gestern hat er zweimal abgeschaltet. Mara liest. MARA: Was kostet der Ersatz? CEM: Weniger als ein neuer Projektor. Ich hole ein Angebot. MARA: Mach das. Bestellen erst nach Freigabe.
+Prüfung: Cem verändert Maras Wissen und ihre Bereitschaft, nicht ihre Budgetbefugnis. Seine Aussage über Kosten ist eine Einschätzung, kein bestätigtes Angebot. A behauptet pauschalen Sieg. B zeigt konkrete nächste Handlung. Alternative: Mara kennt den Defekt bereits; Konflikt verlagert sich auf Priorisierung. Qualitative Selbstevaluation, keine unabhängige Modellmessung oder Laufzeitprüfung.

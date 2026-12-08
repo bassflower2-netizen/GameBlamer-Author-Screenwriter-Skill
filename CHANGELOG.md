@@ -241,3 +241,6 @@
 
 ## 0.3.77 — 2026-12-08
 - F-DUAL-01: parallele Bild- und Dialogfunktion, Quellenlektüre Münsterberg II und Originaltest.
+
+## 0.3.78 — 2026-12-08
+- D-STATUS-01: mehrdimensionaler Gesprächsstatus; Ibsen I, überprüfte Onlinelektüre und Originaltest.
