@@ -35,3 +35,9 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 
 ## Ablauf
 In kommenden Iterationen bevorzugt Nr. 03–09, danach restliche Texte rotierend; pro Lauf tatsächlichen Abschnitt lesen, Register und Status aktualisieren, allgemeine Regel und originalen Test ableiten. Nr. 26–27 nur bei rechtmäßigem Volltext/Probeabschnitt, sonst offen lassen und frei verfügbare Alternativen bearbeiten. Nr. 29 Link und konkretes Skript zuerst prüfen. Bereits analysierte Teile nicht wiederholen. Keine Projektfiguren oder Generatorregeln in den allgemeinen Skill aufnehmen. Primärtexte, moderne Fachmaterialien und Gegenbeispiele vergleichen; keine pauschalen Wirkungsversprechen.
+
+## Priorität: moderne Film- und Sketchkomik (Nutzerwunsch)
+- Monty Python: Flying Circus, Holy Grail, Life of Brian, The Meaning of Life. Absurde Prämissen, konsequente Binnenlogik, Deadpan, Eskalation, Antiklimax, Meta-Humor.
+- Mike Myers: Austin Powers (1997, 1999, 2002). Genreparodie, Doppeldeutigkeit, visuelle Gags, Statuskonflikte, Running Gags und Variation.
+- Sacha Baron Cohen: Borat (2006), Borat Subsequent Moviefilm (2020). Fremdscham, soziale Satire, Figurenperspektive, improvisierte Reaktion, Tabubruch. Inszenierte und dokumentarische Situationen unterscheiden; Ziel der Satire und Einwilligung reflektieren; keine diskriminierenden Stereotype als allgemeine Schreibregel.
+Status: priorisiert, noch nicht ausgewertet. Nur rechtmäßig zugängliche Originalausschnitte, autorisierte Drehbücher oder Interviews tatsächlich prüfen; keine Dialogkopien. Techniken abstrahieren, mit originären Szenen testen, keine Stilkopie oder Figurenübernahme. In den nächsten Comedy-Iterationen rotierend bearbeiten; bestehende Horror- und Dialogprioritäten beibehalten.
