@@ -157,3 +157,6 @@
 
 ## 0.3.49 — 2026-12-08
 - C-BAUM-01/02: absurde Prämisse und institutionelle Begriffe, Baum Z.117, 157–159, 199–237, 295, 337–367; eigener Dialogtest.
+
+## 0.3.50 — 2026-12-08
+- D-SUSP-01/02/03: dialoggetragene Spannung, BAFTA und Fresh Air Interviews; originärer Test und priorisierte Drehbuch-Forschungsagenda. Keine Modellmessung.
