@@ -316,3 +316,6 @@
 
 ## 0.3.102 — 2026-12-08
 - Die Rückgabe Revision D: wirtschaftlicher Nebenstrang, Versuchung, Geschwisterbeziehung und konsistente Kassenbilanz. CI-Fehlerphase festgestellt, Ursache noch offen.
+
+## 0.3.103 — 2026-12-08
+- Alternative Spannungsrevision E: vorbereitete physische Konsequenz, begrenzter Versuch, emotionaler Dialog und Gegenproben; D als Vergleich erhalten. Keine neue Literaturlektüre.

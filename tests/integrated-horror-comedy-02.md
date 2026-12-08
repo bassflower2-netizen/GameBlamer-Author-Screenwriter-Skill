@@ -39,3 +39,7 @@ S2 motiviert Rückkauf und Rückgabe durch konkrete Erinnerung und Schlafverlust
 
 ## Revision D – 0.3.102
 S1 etabliert konkreten Fehlbetrag und Geschwisterkonflikt; S11 verknüpft Ruths Wunsch mit Inas Versuchung, S14 löst den akuten Fehlbetrag durch ein Darlehen statt Wundergewinn. Kassenstand: 140 − 10 + 10 − 5 = 135 Euro; 45 Euro fehlen. Die Schuld bleibt bestehen. Kai bietet Hilfe bereits S1 an. Gegenprobe: ohne Geldangebot in S11 wäre Inas Entscheidung weniger kostspielig; ohne S1 wäre das Angebot dramaturgisch unmotiviert. Schwäche: Ruths Zahlungsangebot braucht glaubwürdige finanzielle Voraussetzungen; die Schattenbedrohung bleibt mild, keine Steigerung der Horrorwertung. Keine unabhängige Bewertung oder neue Literaturlektüre. Die Revision dient F-LONG-04/05, D-STATUS-01 und F-TRUBY-01.
+
+
+## Alternative Revision E
+Siehe [Spannungsgegenfassung](horror-escalation-03.md). D bleibt als Vergleichsfassung erhalten; E verändert bewusst die Weltregel und verlangt eine frühere Vorbereitung.
