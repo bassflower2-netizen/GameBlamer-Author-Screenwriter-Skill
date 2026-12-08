@@ -229,3 +229,6 @@
 
 ## 0.3.73 — 2026-12-08
 - REV-05: funktionale Szenenverdichtung mit Gegenfassung und Dialogregression. Interne Synthese, keine neue Quellenlektüre. Vorgänger-CI 48101196347 erfolgreich.
+
+## 0.3.74 — 2026-12-08
+- F-TWIST-01: faire Wendungen durch getrennte Tatsachen, Erstdeutung und Neudeutung; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
