@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.52
+# GameBlamer Author & Screenwriter v0.3.53
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -134,3 +134,5 @@ D-SUSP-01 (Tarantino, BAFTA/Fresh Air, Transfer): Dialogspannung über erwartete
 F-HITCH-01 (Hitchcock 1966, Transfer): Vor einer Spannungssequenz getrennt erfassen, was Publikum und jede beteiligte Figur wissen, vermuten oder nicht wissen; konkrete erwartete Konsequenz und emotionalen Einsatz bestimmen. F-HITCH-02 (Synthese): Suspense, Surprise und Mystery nach gewünschter Wirkung kombinieren; Informationsfreigabe nach Funktion planen, keine Pflicht zum Wissensvorsprung oder Countdown. Bei Dialogen Machtwechsel durch tatsächlich veränderte Optionen, Wissen oder Abhängigkeit zeigen; bloße Drohungen ersetzen keine Zustandsänderung.
 
 D-IBS-03 (Ibsen, Akt I, Transfer): Subtext als Differenz zwischen geäußerter Bitte, tatsächlichem Ziel und sozialem Preis direkter Rede prüfen. Fragen können schrittweise konkreter werden; Antworten verändern die plausible nächste Frage. Publikum kann eine Ausrede durch vorher gezeigte Handlung erkennen. Macht nicht mit Lautstärke verwechseln: Ressourcen, Erlaubnis, Wissen und Möglichkeit zur Verweigerung getrennt prüfen. Keine Pflicht zu Täuschung oder indirekter Rede.
+
+D-TURN-01 (Ibsen I, Z.272–581, Transfer): In längeren Gesprächen Wendungen durch Reaktion auf eine konkrete Aussage oder Handlung motivieren. Erfasse optional je Abschnitt Thema, Ziel, neue Information, Reaktion und veränderte Gesprächsrichtung. Ein scheinbar beiläufiges Thema kann später neu gedeutet werden. D-TURN-02 (Synthese): Prüfe, ob Offenlegung, Themenwechsel oder Pause aus Figureninteresse entstehen; keine mechanische Wendungsfrequenz, keine Pflicht zur Eskalation. Bei Revision auch eine kürzere Fassung als Gegenprobe erwägen.

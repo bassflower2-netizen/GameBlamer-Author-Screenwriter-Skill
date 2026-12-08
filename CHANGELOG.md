@@ -166,3 +166,6 @@
 
 ## 0.3.52 — 2026-12-08
 - D-IBS-03: Subtext, konkrete Fragen und Ressourcenmacht; Ibsen Akt I Z.42–108, 121–216; eigener Dialogtest.
+
+## 0.3.53 — 2026-12-08
+- D-TURN-01/02: motivierte Gesprächswendungen, Ibsen I Z.272–581 tatsächlich abgerufen; eigener Vergleichstest. Keine Modellmessung.
