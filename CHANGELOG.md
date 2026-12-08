@@ -232,3 +232,6 @@
 
 ## 0.3.74 — 2026-12-08
 - F-TWIST-01: faire Wendungen durch getrennte Tatsachen, Erstdeutung und Neudeutung; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.75 — 2026-12-08
+- Kompaktexport: zehn nachträgliche Ergänzungen in vier bestehende Themenblöcke integriert; Vollregeln unverändert. Vorgänger-CI 48102440844 erfolgreich. Keine Modellmessung.

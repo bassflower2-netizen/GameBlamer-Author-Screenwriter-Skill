@@ -41,3 +41,6 @@ V0.3.63: CI 48095684962 erfolgreich. Neuer Versionssynchronisierer: node scripts
 
 ## V0.3.65
 V0.3.64: CI 48096290583 erfolgreich. Neue Regel manuell geprüft, keine Modellmessung.
+
+### Kompaktexport-Konsolidierung 0.3.75
+Zehn Ergänzungen thematisch integriert; manuelle Zuordnung in [Test](tests/compact-consolidation-02.md). Keine semantische Gleichwertigkeit oder Modellwirkung behauptet.
