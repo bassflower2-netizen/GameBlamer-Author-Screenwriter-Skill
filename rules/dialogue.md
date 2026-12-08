@@ -5,3 +5,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - Jede wichtige Replik hat eine Funktion: fragen, abwehren, überzeugen, warnen, trösten, provozieren oder bewusst schweigen. Alltagssprache darf auch Beziehung und Atmosphäre tragen.
 - Kein Erklären gemeinsamer Fakten ohne Gesprächsanlass. Direkte Rede ist bei Gefahr, Zuneigung oder klarer Information oft sinnvoller als künstlicher Subtext.
 - Lautleseprüfung: Referenten, Anschlussreaktion, Wissen, Emotion, Wortwahl, Rhythmus, Unterbrechungen, Sprechzeit. Deutsche Dialoge nicht wie wörtliche Übersetzungen formulieren. Nicht alle Figuren gleich eloquent.
+
+- D-RUD-01: Wiederholte Gesprächsmuster variieren durch neue Information, Einwand oder Konsequenz. In Gruppendialogen jedem Beitrag eine konkrete Rolle geben; Schweigen und Reaktion sind gültige Beiträge. HC-RUD-01: fantastische Regeln in Forderung, Versuch, Einwand und Konsequenz erfahrbar machen. [Quelle](../research/analyses/ruddigore-act-ii.md), [Test](../tests/ensemble-chorus-01.md).

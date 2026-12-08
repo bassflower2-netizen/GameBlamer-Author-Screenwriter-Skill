@@ -5,12 +5,12 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 |---|---|---|---|---|
 | 01 | Oscar Wilde – The Canterville Ghost | [Quelle](https://www.gutenberg.org/ebooks/14522) | Horror-Komik durch Zielkonflikt; Kapitel II–III | Abschnitte gelesen |
 | 02 | Stephen Sondheim – On Writing Theatre Lyrics | [Quelle](https://www.dramatistsguild.com/thedramatist/writing-theatre-lyrics) | verständliche Liedtexte, Subtext | Abschnitte gelesen; geschützt, frei lesbar |
-| 03 | W. S. Gilbert / Arthur Sullivan – Ruddigore | [Quelle](https://www.gutenberg.org/ebooks/808) | Geister, Fluch, Operettenensemble | offen |
+| 03 | W. S. Gilbert / Arthur Sullivan – Ruddigore | [Quelle](https://www.gutenberg.org/ebooks/808) | Geister, Fluch, Operettenensemble | Akt II, Abschnitt 17401–17550 ausgewertet |
 | 04 | E. T. A. Hoffmann – Der Sandmann | [Quelle](https://www.gutenberg.org/ebooks/31377) | Schlafangst, unheimliche Automaten; englische Übersetzung prüfen | offen |
 | 05 | Gaston Leroux – The Phantom of the Opera | [Quelle](https://www.gutenberg.org/ebooks/subject/1222) | Theaterraum, Bedrohung hinter der Bühne, Geheimnisse; Ausgabe prüfen | offen |
 | 06 | William Archer – Play-Making: A Manual of Craftsmanship | [Quelle](https://www.gutenberg.org/files/10865/10865-h/10865-h.htm) | Exposition, Dialog, Spannung; nur Archer, neuere Einleitung auslassen | offen |
 | 07 | George Pierce Baker – Dramatic Technique | [Quelle](https://www.gutenberg.org/ebooks/36580) | Handlung, Emotion, Szenenführung | offen |
-| 08 | Winifred H. Mills / Louise M. Dunn – Marionettes, Masks and Shadows | [Quelle](https://www.gutenberg.org/files/74969/74969-h/74969-h.htm) | Puppenspiel, Handlung und Inszenierung; Rechte beider Autorinnen prüfen | offen |
+| 08 | Winifred H. Mills / Louise M. Dunn – Marionettes, Masks and Shadows | [Quelle](https://www.gutenberg.org/files/74969/74969-h/74969-h.htm) | Puppenspiel, Handlung und Inszenierung | Kap. III S. 33–36 ausgewertet; Deutschland-Status ungeklärt, keine Textkopie |
 | 09 | Helen Haiman Joseph – A Book of Marionettes | [Quelle](https://www.gutenberg.org/ebooks/66391) | Puppentheaterformen, sichtbare Aktionen; Rechte prüfen | offen |
 | 10 | Dorothy Scarborough (Hrsg.) – Humorous Ghost Stories | [Quelle](https://www.gutenberg.org/ebooks/26950) | Vergleich komischer Geistergeschichten, ohne Wilde-Doppelarbeit; Einzelautoren prüfen | offen |
 | 11 | William Shakespeare – A Midsummer Night's Dream | [Quelle](https://www.gutenberg.org/help/shakespeare.html) | Traumwirklichkeit, Theater im Theater, Ensemble | offen |

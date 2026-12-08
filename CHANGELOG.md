@@ -1,4 +1,8 @@
 # Änderungen
+## 0.3.1 — 2026-12-08
+- Ruddigore Akt II (ausgewählter Abschnitt) und Mills/Dunn Kapitel III (S. 33–36) analysiert; Quellenstatus und Grenzen dokumentiert.
+- M-RUD-01, D-RUD-01, HC-RUD-01, P-MD-01; Ensemblefunktion, Dialogvariation, fantastische Regeln und notwendige Szenenbesetzung.
+- Originaler Test T-ENSEMBLE-01; Exporte aktualisiert. Kein unabhängiger Modell- oder Gesangstest.
 ## 0.3.0 — 2026-12-08
 - 29 zusätzliche Forschungsziele mit Zugangsstatus und Untersuchungsfrage, davon zwei abschnittsweise ausgewertet (Canterville, Sondheim).
 - HC-01/02 und M-01/02 als vorläufige Regeln; optionales Musical-/Theatermodul; originaler Vergleichstest T-THEATRE-01.
