@@ -51,3 +51,5 @@ Für die Produktionsübergabe nur dramaturgisch relevante Zustände pro Figur am
 Für produktionsrelevante Gesprächswechsel wörtliche gesprochene Fragmente, Sprecher, Adressat, Auslöser des Wechsels, bewusst abgebrochenen Rest, gewünschte akustische Überlappung (nur falls erzählerisch nötig), stumme Reaktion und offene Gesprächsfäden notieren. Keine Generatorparameter im Lesedrehbuch.
 
 Für tragende Tonwechsel separat Gefahr vor/nach Beat, komischen Fokus, Betroffenheit je Figur, beabsichtigte Zuschauerinformation und fortbestehende Handlungsabsicht erfassen. Bei visueller Pointe notwendigen Aufbau und sichtbare Auflösung kennzeichnen; Reaktionsbild optional. Keine technischen Generatorvorgaben im Lesedrehbuch.
+
+Für produktionsrelevante Hinweise und Enthüllungen intern Befund-ID, objektive Eigenschaft, Ort/Träger, früheste beabsichtigte Zuschauerinformation, Figurenwissen, lokale Funktion, spätere Auflösung und Folgezustand dokumentieren. Sichtbare Hinweise von Aussagen oder Vermutungen unterscheiden; keine Kamerapflicht oder Generatoranweisung im Lesedrehbuch.

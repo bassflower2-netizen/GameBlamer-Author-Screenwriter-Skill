@@ -343,3 +343,6 @@
 
 ## 0.3.111 — 2026-12-08
 - HC-DIST-01: unterschiedliche Betroffenheit, komischer Fokus, fortbestehende Gefahr, variierte Running Gags; Quellenregister, zehn redaktionelle Gegenproben, Übergabe und Exporte aktualisiert. Keine Zuschauer- oder Modellvalidierung.
+
+## 0.3.112 — 2026-12-08
+- F-TWIST-02: Hinweise mit lokaler Funktion, kausale Rückwärts-/Vorwärtsprüfung und alternative Informationsverteilung. Vier Originalquellenausschnitte, Originalsequenz mit Revision und acht Gegenproben; Exporte synchronisiert. Keine unabhängige Leser-/Modellprüfung.
