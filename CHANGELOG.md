@@ -295,3 +295,6 @@
 
 ## 0.3.95 — 2026-12-08
 - F-SCOTT-01/02: Schauplatz als Handlungsvoraussetzung, visuelle Information und Priorität der Geschichte; zwei öffentlich sichtbare Interviewauszüge, Originalkurzfilm.
+
+## 0.3.96 — 2026-12-08
+- D-APPRAISAL-01: situationsabhängige Stressbewertung und Neubewertung; Quellenanalyse und Originalsequenz.
