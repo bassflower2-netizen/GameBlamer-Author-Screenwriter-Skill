@@ -23,3 +23,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - H-STOKER-02: Warnungen aus konkretem Wissen und Absicht formulieren. Reaktion darf skeptisch bleiben, muss aber auf neue Information eingehen; Höflichkeit kann mit Misstrauen koexistieren. [Test](../tests/stoker-01.md).
 
 - C-PY-02: Auch absurde Dialoge brauchen lokale Gesprächslogik; wiederholte Einwände können ihre Funktion ändern, etwa von Klärung zu Statuskampf. Nicht jede Figur liefert Pointen. [Test](../tests/python-01.md).
+
+- C-MY-02: Doppeldeutige Repliken aus Figurenabsicht und Kontext entwickeln; Gegenfigur darf sachlich korrigieren oder Grenzen setzen. Keine Pflicht zu sexuellen Anspielungen.

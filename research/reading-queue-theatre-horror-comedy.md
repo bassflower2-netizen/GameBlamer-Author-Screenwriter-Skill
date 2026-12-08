@@ -43,3 +43,5 @@ In kommenden Iterationen bevorzugt Nr. 03–09, danach restliche Texte rotierend
 Status: priorisiert, noch nicht ausgewertet. Nur rechtmäßig zugängliche Originalausschnitte, autorisierte Drehbücher oder Interviews tatsächlich prüfen; keine Dialogkopien. Techniken abstrahieren, mit originären Szenen testen, keine Stilkopie oder Figurenübernahme. In den nächsten Comedy-Iterationen rotierend bearbeiten; bestehende Horror- und Dialogprioritäten beibehalten.
 
 Fortschritt moderne Komik: Argument Clinic (Monty Python) anhand akademischen Textauszugs und BFI-Kommentar analysiert; Aufführung nicht geprüft. Austin Powers und Borat weiterhin offen.
+
+Austin Powers: erste Auswertung öffentlich indexierter Interview- und Kritikauszüge abgeschlossen; vollständige Interviews und Filmsichtung offen. Borat als nächste moderne Comedy-Referenz.

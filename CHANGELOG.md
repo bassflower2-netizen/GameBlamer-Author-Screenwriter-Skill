@@ -38,3 +38,6 @@
 - Erste Primärtextanalyse R0001: Poe, The Tell-Tale Heart (1843).
 - Drei vorläufige Horror-Regeln und originaler Vergleichstest T0001.
 - Noch offen: unabhängige Tests auf ChatGPT/Qwen, weitere Quellen, vollständige modulare Exporte.
+
+## 0.3.10 — 2026-12-08
+- Myers/Roach: Interviewauszüge und zeitgenössische Kritik; C-MY-01/02/03, T-MY-01. Keine vollständige Filmsichtung.
