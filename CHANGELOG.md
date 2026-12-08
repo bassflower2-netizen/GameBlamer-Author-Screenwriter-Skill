@@ -65,3 +65,6 @@
 
 ## 0.3.18 — 2026-12-08
 - Carroll I–II: T-CAR-01/02 und separate Transferheuristik T-LEVEL-01; Ebenenregister und originärer Test falschen Erwachens.
+
+## 0.3.19 — 2026-12-08
+- Stevenson Kapitel I–II: indirekte Antagonisteneinführung, Wissenskonflikte und Grenzen; A-STEV-01/02/03 und originärer Dialogtest.
