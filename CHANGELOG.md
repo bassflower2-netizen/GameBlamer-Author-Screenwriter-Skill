@@ -340,3 +340,6 @@
 
 ## 0.3.110 — 2026-12-08
 - D-FLOOR-01: motivierte Sprecherwechsel, abgebrochene Gesprächsfäden, funktionale Denkpausen, kontextgebundene Ironie; drei Abstract-/Indexquellen, zehn redaktionelle Gegenproben, Übergabe und Exporte aktualisiert. Keine unabhängige Modellvalidierung.
+
+## 0.3.111 — 2026-12-08
+- HC-DIST-01: unterschiedliche Betroffenheit, komischer Fokus, fortbestehende Gefahr, variierte Running Gags; Quellenregister, zehn redaktionelle Gegenproben, Übergabe und Exporte aktualisiert. Keine Zuschauer- oder Modellvalidierung.
