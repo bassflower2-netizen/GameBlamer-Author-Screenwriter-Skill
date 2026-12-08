@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.13
+# ChatGPT – v0.3.14
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -28,3 +28,5 @@ Cringe und Satire (vorläufige Schreibheuristik): definiere soziale Erwartung, F
 C-SEQ-01 (interne Synthese, nicht unabhängig validiert): Bei szenenübergreifenden Gags intern Motiv, Einführung, Wissensstand, Zustandsänderung, Variation, Auflösung und Auslassungsoption verfolgen. Wiederholung darf auch rein rhythmisch wirken; streiche sie, wenn sie Spannung oder Figurenlogik ohne beabsichtigten Effekt beschädigt. Humorprofile als flexible Reaktionsneigungen, nicht als Pflichtpointen behandeln.
 
 D-VOICE-01: Pro Figur ein flexibles Sprachprofil aus Register, Satzrhythmus, Gesprächsziel, Beziehung und Stressreaktion führen. D-VOICE-02: Bei heiklen Informationen Ausweichen, Korrektur oder direkte Aussage nach Motiv wählen; neue Belege verändern die Taktik. Nicht jede Replik zuspitzen. Kraftausdrücke, Sarkasmus und Doppeldeutigkeit nur passend zu Figur, Zielgruppe und Situation; keine Pflichtquote. Stilisiert pointierter Bühnendialog ist nicht gleich realistischer Alltagssprache.
+
+HC-WILDE-01: Bei Horror-Comedy Bedrohungszustand und Status der Figuren getrennt verfolgen. Eine komische Niederlage kann die Bedrohung lokal entschärfen oder umkehren; spätere Gefahr braucht etablierte oder neu motivierte Ursachen. HC-WILDE-02: Antiklimax und Rollenumkehr durch vorherige Erwartung, konkrete Enthüllung und verändertes Folgeverhalten tragen. Keine Pflicht, nach jeder Pointe erneut Angst zu erzeugen; Ton nach Szenenziel wählen.

@@ -50,3 +50,6 @@
 
 ## 0.3.13 — 2026-12-08
 - Wilde Akt I gezielt erneut gelesen zur offenen Dialog-/Testintegration; D-VOICE-01/02 und originärer deutscher Dialogvergleich. Keine unabhängige Validierung.
+
+## 0.3.14 — 2026-12-08
+- Canterville III–IV, neuer Abschnitt: HC-WILDE-01/02, Rollenumkehr und Konsequenzhumor; originärer Tonwechseltest. Keine unabhängige Validierung.

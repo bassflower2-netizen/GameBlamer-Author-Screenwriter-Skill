@@ -1,0 +1,8 @@
+# T-HC-TONE-01
+Prämisse: Zwei erwachsene Nachtwachen in einer Werkstatt entdecken eine scheinbare Gestalt; eine reale unbekannte Gefahr bleibt. Ton: Horror-Comedy.
+
+Vorher: Eine Gestalt steht im Dunkeln. OLE: Ein Monster! NORA: Haha, nur ein Mantel. Beide lachen. Plötzlich ist ein Monster da. Sie rennen.
+
+Nachher: INT. WERKSTATT – NACHT. Nora zeigt auf frische Kratzspuren an der verriegelten Hintertür. Ole hebt einen Besen. Im Licht seiner Lampe steht eine reglose Gestalt. OLE: Bleib hinter mir. Er stößt mit dem Besen dagegen. Ein leerer Overall fällt vom Kleiderständer und legt sich über seinen Kopf. NORA: Soll ich hinter dir bleiben oder dich aufhängen? Ole zieht den Overall herunter. OLE: Kein Wort davon. Ein Kratzen ertönt erneut hinter der Hintertür. Nora zeigt auf den sich bewegenden Riegel. Ole legt den Besen quer vor die Tür, ohne sie zu öffnen. NORA: Lass das. Wir gehen vorne raus. Ole folgt ihr zum freien Vorderausgang; Nora ruft Hilfe. Die Hintertür bleibt geschlossen, der Riegel bewegt sich weiter.
+
+Zustände: Overall am Ständer → über Ole → abgenommen; Hintertür geschlossen, Riegel bewegt sich; Vorderausgang frei; Gefahr nicht identifiziert. Ole wechselt von demonstrativem Mut zu Kooperation. Nora reagiert trocken, dann sachlich. Gegenprobe: Wenn die Kratzspuren fehlen, wirkt erneute Gefahr eher wie ein unmotivierter Sprung. Wenn beide Türen sicher sind, kann die Szene auch rein komisch enden. Selbstevaluation: Kausalität 1→2, Agency 1→2, Dialog 0→2, Genrewirkung 1→1 (Wirkung ungetestet), Tempo 1→2, Originalität 2→2, Kontinuität 1→2, Medienpassung 2→2. Summe 9→15/16. Besen ist kein verlässliches Sicherungsmittel; Handlung zeigt Oles improvisierten Versuch, nicht erfolgreiche Verriegelung. Keine unabhängigen Tests.
