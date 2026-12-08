@@ -1,0 +1,4 @@
+# Originaltest: dramatische Ironie
+Publikum sieht zuvor, wie eine Theaterleiterin einen abgesagten Gastauftritt auf dem Programm stehen lässt, weil die Ersatzbesetzung noch nicht zugesagt hat. Mitarbeiter kennt Absage nicht.
+A: LEITERIN: Der Auftritt ist abgesagt, aber ich sage es dir nicht. MITARBEITER: Was? (Widerspricht Informationsziel.)
+B: MITARBEITER: Soll ich das Programm schon auslegen? LEITERIN: Warte noch auf den Rückruf. MITARBEITER: Wegen der Technik? LEITERIN: Nein. Wegen der Besetzung. [Sie legt das Telefon neben die Programme.] Der Mitarbeiter kann die Unsicherheit erkennen, kennt aber die Absage noch nicht. Publikum versteht den Rückruf anders. Folge: Programme bleiben liegen. Gegenprobe ohne vorherige Szene: Rätsel statt Ironie. A/B absichtlich konstruierte Beispiele, keine Modelloutputs. Dialog 0→2, Kontinuität 0→2, übrige Dimensionen nicht bewertet; keine gemessene Spielzeit.

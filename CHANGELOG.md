@@ -202,3 +202,6 @@
 
 ## 0.3.64 — 2026-12-08
 - Zentraler Versionssynchronisierer mit Vorschau und explizitem Schreibmodus; CLI-Selbsttest in CI. Vorgänger-CI 48095684962 erfolgreich.
+
+## 0.3.65 — 2026-12-08
+- D-IRON-01: dramatische Ironie in Dialogen, Poe Z.6–44,64–93 erneut gelesen; Originaltest. Vorgänger-CI 48096290583 erfolgreich.

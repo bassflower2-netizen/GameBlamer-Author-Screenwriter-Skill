@@ -38,3 +38,6 @@ CI 48095101646 (V0.3.62) auf Windows und Ubuntu im CLI-Schritt fehlgeschlagen. R
 
 ## V0.3.64
 V0.3.63: CI 48095684962 erfolgreich. Neuer Versionssynchronisierer: node scripts/sync-version.mjs (Vorschau), --write (Schreiben), --self-test (synthetische Kontrollen). SKILL ist maßgeblich; Changelog bleibt manuell. Neue CI noch nicht bestätigt.
+
+## V0.3.65
+V0.3.64: CI 48096290583 erfolgreich. Neue Regel manuell geprüft, keine Modellmessung.
