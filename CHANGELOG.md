@@ -110,3 +110,6 @@
 
 ## 0.3.33 — 2026-12-08
 - CI-Erfolg V0.3.32 bestätigt. Lokaler Kontext-Builder mit expliziter Modulauswahl, Pflichtdaten ohne stille Kürzung, optionalen akzeptierten Szenenauszügen und Zeichenbudget; gemeinsames Zustandsvalidierungsmodul und CLI-Tests. Keine neue Literatur oder echten Modellantworten.
+
+## 0.3.34 — 2026-12-08
+- CI-Erfolg V0.3.33 bestätigt. Mehrstufiger Autoren-Benchmark mit vorgegebener und selbst generierter Vorgeschichte, Chatwechseln, getrennten Bewertungsdimensionen und dokumentierter Fehlerfortpflanzung. Keine neue Literatur oder echten Modellantworten.

@@ -1,7 +1,7 @@
 # Qualitätssicherung
 
 ## Prüfverfahren
-`node scripts/audit.mjs` (Node.js 18+, keine Abhängigkeiten). Das Skript liest neunundzwanzig Kerndateien aus dem Checkout, ermittelt vorhandene Dateipfade und prüft Versionsgleichheit, explizit ausgeschriebene Regel-IDs zwischen SKILL und den beiden aktiven Exporten, Weiterleitung des Alt-Exports, 29 nummerierte Zeilen der Forschungsbibliothek und einfache relative Markdown-Links dieser Kerndateien. Sechs Mutationskontrollen müssen jeweils einen absichtlich eingefügten Defekt erkennen. Exit 1 bei Befunden oder fehlgeschlagener Kontrolle. Das Skript ist kein semantischer Drehbuchprüfer; Schrägstrich-Kurzformen von IDs werden nicht expandiert, Linkfragmente und externe URLs werden nicht geprüft, komplexe Markdown-Linksyntax nicht vollständig unterstützt. Gleiche IDs bedeuten nicht gleiche Regelbedeutung.
+`node scripts/audit.mjs` (Node.js 18+, keine Abhängigkeiten). Das Skript liest dreiunddreißig Kerndateien aus dem Checkout, ermittelt vorhandene Dateipfade und prüft Versionsgleichheit, explizit ausgeschriebene Regel-IDs zwischen SKILL und den beiden aktiven Exporten, Weiterleitung des Alt-Exports, 29 nummerierte Zeilen der Forschungsbibliothek und einfache relative Markdown-Links dieser Kerndateien. Sechs Mutationskontrollen müssen jeweils einen absichtlich eingefügten Defekt erkennen. Exit 1 bei Befunden oder fehlgeschlagener Kontrolle. Das Skript ist kein semantischer Drehbuchprüfer; Schrägstrich-Kurzformen von IDs werden nicht expandiert, Linkfragmente und externe URLs werden nicht geprüft, komplexe Markdown-Linksyntax nicht vollständig unterstützt. Gleiche IDs bedeuten nicht gleiche Regelbedeutung.
 
 ## Umfang der Iteration 0.3.28
 Ausgangsstand: 78b2e909c108fe3cc6628825015da09901bf6e9b. Alt-Export V0.3.4 ersetzt; vier veraltete Leselistenzeilen (11/19/21/23) und widersprüchliche Fortschrittsangaben zur modernen Comedy auf vorhandene Analysedateien abgeglichen. QA-01 und Negativkontrollen ergänzt. Keine neue Fachliteratur gelesen; bestehende Quellenangaben nicht erneut extern validiert. Auch ältere Behauptungen über Lektüre sind durch Dateiexistenz allein nicht bestätigt.
@@ -23,3 +23,6 @@ V0.3.31: GitHub Actions Run 48073440381 erfolgreich abgeschlossen. Neuer lokaler
 
 ## V0.3.33
 V0.3.32: CI-Lauf 48073977213 erfolgreich abgeschlossen. Kontext-Builder mit expliziter Modulauswahl, vollständigem Zustand, Pflichtauszügen, optionalen chronologischen Szenenausschnitten, Zeichenbudget und Hashes. Gemeinsame Zustandsvalidierung extrahiert. Neue CLI- und Negativtests in CI; kein Modelllauf. Externe Quellen nicht neu ausgewertet.
+
+## V0.3.34
+V0.3.33: CI-Lauf 48074582476 erfolgreich abgeschlossen. Neuer mehrstufiger Benchmark mit vier Szenen, 16 Auftragschecks, /64 Rubrik, getrennten anchored/rolling Designs und synthetischen CLI-Tests. Kein tatsächlicher Langfilm-, Gedächtnis- oder Modelltest. Kein neuer externer Forschungsabschnitt.

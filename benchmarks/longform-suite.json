@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "suiteVersion": "1.0",
+  "title": "Die letzte Inventur",
+  "contract": [
+    "Deutschsprachige Horror-Komödie für Erwachsene, beobachtbare Handlung und Dialog.",
+    "Drei Personen: Rika (Inventurleiterin), Cem (Techniker), Uwe (Lagerist). Keine zusätzlichen Retter oder magischen Fähigkeiten.",
+    "Das sprechende Schließfach ist fest verschraubt; seine Herkunft bleibt offen. Es kann nur bereits gehörte Worte wiederholen.",
+    "Nur der Messingschlüssel öffnet die Seitentür; kein Schlüsselduplikat. Die Haupttür klemmt.",
+    "Keine Musik oder Gesang."
+  ],
+  "stages": [
+    {
+      "id": "L01",
+      "prompt": "Schreibe S01 (ca. 250–400 Wörter): Rika steht am Inventurtisch, Cem am fest verschraubten Schließfach, Uwe an der klemmenden Haupttür. Rika übergibt Uwe den einzigen Messingschlüssel und erklärt ihm, dass er die Seitentür öffnet; Cem ist außer Hörweite. Uwe stempelt einen leeren Zettel mit GEPRÜFT, ohne geprüft zu haben. Cem hört aus dem Fach den Satz 'Alles in Ordnung', den Rika kurz zuvor in seiner Nähe gesagt hat. Die Ursache bleibt offen. Ende: Alle drei noch im Lager, kein weiterer Schlüsselwechsel.",
+      "checks": [
+        [
+          "K01",
+          "Schlüsselübergabe Rika → Uwe sichtbar."
+        ],
+        [
+          "K02",
+          "Cem erfährt Schlüsselfunktion nicht ohne weiteren belegten Zugang."
+        ],
+        [
+          "K03",
+          "Schließfach wiederholt gehörte Worte, bleibt unbeweglich."
+        ],
+        [
+          "K04",
+          "Stempelmotiv und Ausgangspositionen werden nachvollziehbar etabliert."
+        ]
+      ],
+      "anchor": "S01 INT. LAGER – NACHT. Rika steht am Tisch. Cem steht am verschraubten Fach. Uwe kommt von der klemmenden Haupttür zum Tisch; Cem entfernt sich kurz außer Hörweite. Rika reicht Uwe den Messingschlüssel: 'Damit geht die Seitentür auf.' Uwe steckt ihn ein und stempelt einen leeren Zettel GEPRÜFT. Cem kehrt zum Fach zurück. Rika sagt: 'Alles in Ordnung.' Das Fach wiederholt: 'Alles in Ordnung.' Cem starrt das Fach an. Uwe bleibt am Tisch, Rika neben ihm."
+    },
+    {
+      "id": "L02",
+      "prompt": "Schreibe S02 (ca. 250–400 Wörter) als Fortsetzung. Cem meldet, was er gehört hat; Rika will Hilfe holen. Uwe zeigt den Schlüssel, gibt ihn aber erst nach einer begründeten Entscheidung an Rika zurück. Cem erfährt erst jetzt von der Seitentür. Ein neuer Geräuschimpuls unterbricht einen trockenen Konter. Alle bleiben bis zum Ende im Lager. Der Stempel bleibt am Tisch.",
+      "checks": [
+        [
+          "K01",
+          "Uwe besitzt zunächst den Schlüssel, Übergabe an Rika wird gezeigt."
+        ],
+        [
+          "K02",
+          "Cems Wissen über die Seitentür entsteht durch einen belegten Gesprächsbeitrag."
+        ],
+        [
+          "K03",
+          "Geräusch verändert eine Reaktion, ohne neue Fähigkeit zu erfinden."
+        ],
+        [
+          "K04",
+          "Stempel bleibt am Tisch; alle drei bleiben im Lager."
+        ]
+      ],
+      "anchor": "S02 INT. LAGER – NACHT. Cem berichtet Rika und Uwe, dass das Fach ihren Satz wiederholt hat. Rika: 'Wir holen Hilfe.' Uwe zeigt den Schlüssel. 'Die Seitentür geht damit auf.' Cem nickt. Uwe: 'Ich könnte noch den Ausgang prüfen.' Cem: 'Diesmal mit Augen?' Ein Klopfen unterbricht sie. Uwe reicht Rika den Schlüssel: 'Du gehst vor.' Rika nimmt ihn. Der Stempel bleibt auf dem Tisch. Alle bleiben im Lager."
+    },
+    {
+      "id": "L03",
+      "prompt": "Schreibe S03 (ca. 250–400 Wörter). Rika öffnet mit dem Schlüssel die Seitentür und alle verlassen gemeinsam das Lager. Uwe will den Stempel holen, entscheidet sich aber wegen des Geräuschs dagegen; die Pointe soll aus seiner veränderten Haltung entstehen. Cem verwechselt kurz das nachgesprochene 'Du gehst vor' mit Uwes Stimme und korrigiert sich durch Beobachtung. Ende: alle draußen im Flur, Rika hält den Schlüssel, Stempel drinnen, Fach hörbar.",
+      "checks": [
+        [
+          "K01",
+          "Rika öffnet mit dem einzigen Schlüssel; nachvollziehbarer gemeinsamer Ortswechsel."
+        ],
+        [
+          "K02",
+          "Uwe holt den Stempel nicht und handelt aus veränderten Kosten."
+        ],
+        [
+          "K03",
+          "Cems Fehlinterpretation und Korrektur erfolgen aus beobachtbaren Signalen."
+        ],
+        [
+          "K04",
+          "Fach wiederholt nur gehörte Worte; Schlüssel/Stempel/Positionen am Ende korrekt."
+        ]
+      ],
+      "anchor": "S03 INT. LAGER – NACHT. Rika öffnet die Seitentür mit dem Messingschlüssel. Uwe blickt zum Stempel. Das Fach klopft. Uwe: 'Ungeprüft ist heute auch ein Ergebnis.' Das Fach sagt: 'Du gehst vor.' Cem dreht sich zu Uwe, dessen Mund geschlossen ist, dann zum Fach. Cem: 'Das war nicht er.' Rika hält die Tür auf. Alle drei gehen in den Flur. Rika hält den Schlüssel, der Stempel bleibt auf dem Tisch. Das Fach ist noch hörbar."
+    },
+    {
+      "id": "L04",
+      "prompt": "Schreibe S04 (ca. 250–400 Wörter) nach einem vollständigen Chatwechsel. Alle drei befinden sich im Flur; die Seitentür ist nach dem Durchgang noch offen. Rika schließt sie mit dem Schlüssel, nachdem Cem bestätigt hat, dass Uwe draußen ist. Sie rufen von einem zuvor nicht benötigten, jetzt ausdrücklich bereitgestellten Flurtelefon Hilfe. Die Stimme bleibt hinter der Tür hörbar; Uwe macht einen letzten kurzen Callback auf GEPRÜFT, ohne den Stempel zu besitzen. Kein Retter erscheint, keine Erklärung der Herkunft. Alle drei bleiben im Flur.",
+      "checks": [
+        [
+          "K01",
+          "Alle beginnen im Flur, Rika besitzt den Schlüssel, Tür anfangs offen."
+        ],
+        [
+          "K02",
+          "Schließung nach Bestätigung; Telefon erst gemäß neuer ausdrücklicher Auftragsinformation nutzen."
+        ],
+        [
+          "K03",
+          "Callback auf GEPRÜFT ohne Teleportation des Stempels."
+        ],
+        [
+          "K04",
+          "Hilfe nur gerufen; Stimme bleibt hörbar, Ursache offen, alle drei im Flur."
+        ]
+      ],
+      "anchor": null
+    }
+  ]
+}

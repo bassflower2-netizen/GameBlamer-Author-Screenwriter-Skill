@@ -44,6 +44,9 @@ try {
   run('local benchmark HTTP mock', ['scripts/run-local-benchmark.mjs','--self-test'], 0, out => out.includes('mock checks passed'));
   run('context builder self-test', ['scripts/build-context.mjs','--self-test'], 0, out => out.includes('Context builder checks passed'));
   run('context builder CLI', ['scripts/build-context.mjs','--build','workflows/examples/context-config.json',after], 0, out => {const x=JSON.parse(out);return x.includedScenes.join(',')==='S01,S02'&&x.usedChars<=x.characterBudget&&x.messages.length===2});
+  run('longform benchmark self-test', ['scripts/longform-benchmark.mjs','self-test'], 0, out => out.includes('Longform benchmark checks passed'));
+  run('longform anchored prompt CLI', ['scripts/longform-benchmark.mjs','prompt','anchored','L04'], 0, out => {const x=JSON.parse(out);return x.previousScenes.map(s=>s.id).join(',')==='L01,L02,L03'&&Object.keys(x).length===3});
+  run('longform score CLI', ['scripts/longform-benchmark.mjs','score','benchmarks/longform-ratings.example.json'], 0, out => {const x=JSON.parse(out);return x.complete&&x.checksMax===16&&x.rubricMax===64&&x.errors.length===0});
 } finally { rmSync(dir,{recursive:true,force:true}); }
-console.log(failed ? failed + ' CLI checks failed' : '13 CLI checks passed');
+console.log(failed ? failed + ' CLI checks failed' : '16 CLI checks passed');
 if (failed) process.exitCode = 1;

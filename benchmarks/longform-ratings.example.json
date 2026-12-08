@@ -1,0 +1,239 @@
+{
+  "suiteVersion": "1.0",
+  "design": "anchored",
+  "model": "SYNTHETIC EXAMPLE — NOT A MODEL RUN",
+  "variant": "full",
+  "skillCommit": "example",
+  "settings": "placeholder",
+  "runId": "example",
+  "stages": [
+    {
+      "id": "L01",
+      "status": "evaluated",
+      "carryover": [],
+      "checks": {
+        "K01": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K02": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K03": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K04": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      },
+      "rubric": {
+        "causality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "agency": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "dialogue": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "genre": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "pace": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "originality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "continuity": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "medium": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      }
+    },
+    {
+      "id": "L02",
+      "status": "evaluated",
+      "carryover": [],
+      "checks": {
+        "K01": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K02": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K03": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K04": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      },
+      "rubric": {
+        "causality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "agency": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "dialogue": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "genre": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "pace": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "originality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "continuity": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "medium": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      }
+    },
+    {
+      "id": "L03",
+      "status": "evaluated",
+      "carryover": [],
+      "checks": {
+        "K01": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K02": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K03": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K04": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      },
+      "rubric": {
+        "causality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "agency": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "dialogue": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "genre": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "pace": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "originality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "continuity": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "medium": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      }
+    },
+    {
+      "id": "L04",
+      "status": "evaluated",
+      "carryover": [],
+      "checks": {
+        "K01": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K02": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K03": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "K04": {
+          "pass": false,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      },
+      "rubric": {
+        "causality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "agency": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "dialogue": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "genre": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "pace": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "originality": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "continuity": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        },
+        "medium": {
+          "score": 0,
+          "evidence": "Platzhalter — mit konkretem Textbeleg ersetzen"
+        }
+      }
+    }
+  ]
+}

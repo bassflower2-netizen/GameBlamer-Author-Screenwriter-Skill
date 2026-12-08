@@ -12,3 +12,5 @@ Nicht nur schwache absichtlich fehlerhafte Texte als Baseline verwenden. Modello
 
 ## Vergleich der Exportvarianten
 Vollfassung und [Kompaktfassung](../exports/lm-studio-compact.txt) als getrennte Versuchsgruppen führen; `condition` bleibt `skill`, `settings` muss Exportpfad, Commit und tatsächliche Promptvariante enthalten. Beide Varianten nicht zusammen laden. Kontextübergabe nur in einer zusätzlichen Mehrschritt-Testreihe prüfen, nicht still in Benchmark 1.0 einführen. Zeichenreduktion allein belegt keine Token- oder Qualitätsverbesserung.
+
+Ergänzend: [Mehrstufiger Langfilm-Benchmark](longform-protocol.md). Nicht mit den Ergebnissen des Einzelaufgaben-Benchmarks vermischen.
