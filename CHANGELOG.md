@@ -349,3 +349,6 @@
 
 ## 0.3.113 — 2026-12-08
 - F-VISBEAT-01: primäre/sekundäre Handlung, Aufmerksamkeitswechsel, visuelle Exposition und eigenständige Dialogfunktion. Drei abgerufene Original-Webabschnitte; Originalszene mit Revision und zehn Gegenvarianten. Übergabe und Exporte aktualisiert. Keine Spiel-/Publikums- oder Modellprüfung.
+
+## 0.3.114 — 2026-12-08
+- F-SOUND-01: akustische Normalität, Stille, Offscreen-Quellen, Hörzugang, Dialogmaskierung und Tonbrücken; zwei abgerufene HTML-Fachquellen plus ein indexierter Interviewauszug, Originalszene mit Revision und zwölf Gegenproben. Exporte synchronisiert. Keine Hör-/Modellprüfung.
