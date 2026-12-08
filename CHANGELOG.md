@@ -92,3 +92,6 @@
 
 ## 0.3.27 — 2026-12-08
 - Open University, Start writing fiction: characters and stories, Woche 3.2.1/3.2.4 und 7.1.3: REV-OU-01; REV-02/03 als interne Operationalisierung. Mehrstufiges Lektorat, Fehlerpriorisierung, konkrete Regressionstests und Negativkontrollen. Leseliste Nr. 28 aktualisiert. Keine unabhängige Modellvalidierung.
+
+## 0.3.28 — 2026-12-08
+- QA-01: Regelprioritäten, rhythmische Wiederholung und Negativkontrollen vereinheitlicht; veralteten LM-Studio-Export durch Weiterleitung ersetzt; vier Forschungsbibliotheksstände und moderne Comedy-Zusammenfassung abgeglichen. Reproduzierbare Strukturprüfung mit Mutationskontrollen; keine neue externe Lektüre oder Modellvalidierung.

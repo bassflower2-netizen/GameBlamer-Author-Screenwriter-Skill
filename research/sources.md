@@ -50,3 +50,6 @@ Aristoteles, Poetics, englische Übersetzung S. H. Butcher (†1910), Gutenberg 
 
 ### R-OU-EDITING
 The Open University, OpenLearn, Start writing fiction: characters and stories (Kursautor laut Kursübersicht Derek Neale), HTML-Fassung, Abruf 08.12.2026; [3.2.1](https://www.open.edu/openlearn/mod/oucontent/view.php?id=20423&section=2.1), Text Zeilen 309–317; [3.2.4](https://www.open.edu/openlearn/mod/oucontent/view.php?id=20423&section=2.4), Zeilen 309–324; [7.1.3](https://www.open.edu/openlearn/mod/oucontent/view.php?id=20448&section=1.3), Zeilen 311–318. Jeweils vollständiger Haupttext der genannten Unterseite gelesen, nicht gesamter Kurs. Kostenlos zugänglich, urheberrechtlich geschützt (Footer ©1999–2026, All rights reserved); spezifische Nachnutzungslizenz nicht geprüft, keine Textübernahme. [Analyse](analyses/open-university-editing.md).
+
+## Qualitätssicherung des Forschungsstands
+Die Leseliste wurde mit den vorhandenen Analysedateien abgeglichen. Dieser administrative Abgleich bestätigt deren Existenz, nicht die tatsächliche Lektüre, Zeilenzählung, Rechteklärung oder korrekte Interpretation der externen Quellen. Ältere Quellenbehauptungen sind vor erneuter Berufung auf sie anhand der Originalquelle zu prüfen; bis dahin gelten die abgeleiteten Regeln als vorläufige Arbeitsheuristiken. Keine neue externe Lektüre in V0.3.28. Siehe [QA](../QA.md).
