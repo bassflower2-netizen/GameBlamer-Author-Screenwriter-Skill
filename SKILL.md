@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.66
+# GameBlamer Author & Screenwriter v0.3.67
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -156,3 +156,5 @@ F-NONLIN-01 (interne Synthese aus F-MUN-03/04, F-HITCH-01/02 und F-LINK-01): Bei
 D-IRON-01 (Poe, The Cask of Amontillado, Z.6–44, 64–93; Transfer): Bei dramatischer Ironie dieselbe Replik nach öffentlicher Gesprächsfunktion, Figureninterpretation und zusätzlichem Publikumswissen prüfen. Wiederholte Formulierungen können durch veränderten Kontext neue Bedeutung gewinnen. Nicht jede Replik muss doppeldeutig sein; ohne etablierten Wissensvorsprung entsteht nicht automatisch Ironie.
 
 D-DUEL-01 (Wilde, Earnest I, Z.195–270, Transfer): Verbalen Konflikt über konkrete strittige Ansprüche, Belege und verfügbare Optionen entwickeln. Gegenrede kann den Anspruch bestreiten, Beleg umdeuten, Gesprächsrahmen wechseln oder einen Tausch anbieten. Machtwechsel an tatsächlicher Änderung von Wissen, Zugriff oder Zustimmung prüfen. Schlagfertigkeit ist optional; Schweigen, Eingeständnis und sachliche Antwort können wirksamer sein.
+
+D-LATENT-01 (Wilde I, Z.106–195, 295–331, 359–420; Transfer): Längere Gespräche können ein zunächst nebensächliches Thema als Beziehungssignal, Ablenkung oder Vorbereitung einer späteren Verhandlung nutzen. Verfolge Anlass, lokale Gesprächsfunktion und spätere Konsequenz getrennt; ein späterer Rückbezug muss aus etabliertem Wissen oder Handlung entstehen. Prüfe, ob die Verzögerung für die Figuren plausibel ist und ob Kürzung die beabsichtigte Wirkung erhält. Keine Pflicht zu verstecktem Payoff, Eskalation oder Mindestdauer.

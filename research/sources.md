@@ -103,3 +103,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Poe, The Cask of Amontillado (1846), englischer Originaltext, https://www.gutenberg.org/files/1063/1063-h/1063-h.htm, abgerufen 2026-12-08, Z.6–44,64–93. Autor gest. 1849, Originaltext in Deutschland gemeinfrei; keine moderne Übersetzung verwendet. [Vertiefung](analyses/poe-dramatic-irony.md).
 
 - Oscar Wilde, The Importance of Being Earnest, Akt I, Z.195–270 der Webansicht, https://www.gutenberg.org/files/844/844-h/844-h.htm, abgerufen 2026-12-08. Englischer Originaltext (Autor gest. 1900), in Deutschland gemeinfrei; keine moderne Übersetzung. [Analyse](analyses/wilde-verbal-duel.md).
+
+- Oscar Wilde, The Importance of Being Earnest, Akt I, Z.106–195, 295–331, 359–420 der Webansicht, https://www.gutenberg.org/files/844/844-h/844-h.htm, abgerufen 2026-12-08. Englischer Originaltext, Autor gest. 1900, in Deutschland gemeinfrei; keine moderne Übersetzung. [Analyse](analyses/wilde-latent-dialogue.md).

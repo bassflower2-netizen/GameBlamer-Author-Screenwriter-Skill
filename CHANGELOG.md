@@ -208,3 +208,6 @@
 
 ## 0.3.66 — 2026-12-08
 - D-DUEL-01: Wilde I, Z.195–270, tatsächlich abgerufener Originaltext; verbale Konflikte über Belege, Ansprüche und Optionen. Originaltest.
+
+## 0.3.67 — 2026-12-08
+- D-LATENT-01: motivierte Gesprächsverzögerung und spätere Funktion alltäglicher Themen; Wilde I, Originaltest mit Kürzungsprobe.
