@@ -1,0 +1,37 @@
+# Forschungsbibliothek: Horror-Comedy, Theater, Musical, Dialog
+Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Poe-, Jacobs- und Wilde-Analysen. Projektanlass Elmstreet-Theater; Regeln nur allgemein und bedingt übernehmen. Keine Behauptung vollständiger Lektüre. Links zu Sammlungen/Katalogen sind Einstiegspunkte; konkrete Ausgabe, Autor-/Übersetzerrechte in Deutschland und zugängliche Abschnitte vor Analyse dokumentieren. Geschützte Werke nicht kopieren, keine Bezahlschranke umgehen. Einige historische Puppenspielquellen betreffen Marionetten statt Handpuppen: nicht mechanisch auf andere Figuren übertragen.
+
+| Nr. | Titel | Quelle | Untersuchungsfrage | Stand |
+|---|---|---|---|---|
+| 01 | Oscar Wilde – The Canterville Ghost | [Quelle](https://www.gutenberg.org/ebooks/14522) | Horror-Komik durch Zielkonflikt; Kapitel II–III | Abschnitte gelesen |
+| 02 | Stephen Sondheim – On Writing Theatre Lyrics | [Quelle](https://www.dramatistsguild.com/thedramatist/writing-theatre-lyrics) | verständliche Liedtexte, Subtext | Abschnitte gelesen; geschützt, frei lesbar |
+| 03 | W. S. Gilbert / Arthur Sullivan – Ruddigore | [Quelle](https://www.gutenberg.org/ebooks/808) | Geister, Fluch, Operettenensemble | offen |
+| 04 | E. T. A. Hoffmann – Der Sandmann | [Quelle](https://www.gutenberg.org/ebooks/31377) | Schlafangst, unheimliche Automaten; englische Übersetzung prüfen | offen |
+| 05 | Gaston Leroux – The Phantom of the Opera | [Quelle](https://www.gutenberg.org/ebooks/subject/1222) | Theaterraum, Bedrohung hinter der Bühne, Geheimnisse; Ausgabe prüfen | offen |
+| 06 | William Archer – Play-Making: A Manual of Craftsmanship | [Quelle](https://www.gutenberg.org/files/10865/10865-h/10865-h.htm) | Exposition, Dialog, Spannung; nur Archer, neuere Einleitung auslassen | offen |
+| 07 | George Pierce Baker – Dramatic Technique | [Quelle](https://www.gutenberg.org/ebooks/36580) | Handlung, Emotion, Szenenführung | offen |
+| 08 | Winifred H. Mills / Louise M. Dunn – Marionettes, Masks and Shadows | [Quelle](https://www.gutenberg.org/files/74969/74969-h/74969-h.htm) | Puppenspiel, Handlung und Inszenierung; Rechte beider Autorinnen prüfen | offen |
+| 09 | Helen Haiman Joseph – A Book of Marionettes | [Quelle](https://www.gutenberg.org/ebooks/66391) | Puppentheaterformen, sichtbare Aktionen; Rechte prüfen | offen |
+| 10 | Dorothy Scarborough (Hrsg.) – Humorous Ghost Stories | [Quelle](https://www.gutenberg.org/ebooks/26950) | Vergleich komischer Geistergeschichten, ohne Wilde-Doppelarbeit; Einzelautoren prüfen | offen |
+| 11 | William Shakespeare – A Midsummer Night's Dream | [Quelle](https://www.gutenberg.org/help/shakespeare.html) | Traumwirklichkeit, Theater im Theater, Ensemble | offen |
+| 12 | William Shakespeare – Macbeth | [Quelle](https://www.gutenberg.org/help/shakespeare.html) | Schlaf, Schuld, Prophezeiung und Folgen | offen |
+| 13 | William Shakespeare – The Tempest | [Quelle](https://www.gutenberg.org/ebooks/23042) | Illusion, Macht, Bühnenzauber | offen |
+| 14 | Nikolai Gogol – The Inspector-General | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Missverständnisse und Ensemblefarce; Übersetzung prüfen | offen |
+| 15 | Molière – Tartuffe | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Heuchelei, Status, indirekte Rede; Übersetzung prüfen | offen |
+| 16 | Molière – The Imaginary Invalid | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Überzeugungen, komische Wiederholung; Übersetzung prüfen | offen |
+| 17 | Saki – Beasts and Super-Beasts | [Quelle](https://www.gutenberg.org/ebooks/269) | schwarzer Humor und überraschende Repliken | offen; konkreten Einzeltext auswählen |
+| 18 | Bram Stoker – Dracula | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Bedrohungsregeln, Informationsverteilung | offen |
+| 19 | Robert Louis Stevenson – Strange Case of Dr Jekyll and Mr Hyde | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Doppelidentität, Enthüllung | offen |
+| 20 | Mary Shelley – Frankenstein | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Monsterperspektive, Verantwortung | offen |
+| 21 | W. S. Gilbert / Arthur Sullivan – The Pirates of Penzance | [Quelle](https://www.gutenberg.org/ebooks/808) | rhythmische Ensemblekomik und absurde Regeln | offen |
+| 22 | W. S. Gilbert / Arthur Sullivan – Iolanthe | [Quelle](https://www.gutenberg.org/ebooks/808) | fantastische Weltregeln und soziale Satire | offen |
+| 23 | Aristoteles – Poetik (S. H. Butcher, Übers.) | [Quelle](https://www.gutenberg.org/ebooks/1974) | Kausalität, Erkennen, Umkehr; historische Übersetzung prüfen | offen |
+| 24 | Henri Bergson – Laughter: An Essay on the Meaning of the Comic | [Quelle](https://www.gutenberg.org/ebooks/4352) | Mechanisierung, Wiederholung, Komik; Übersetzungsrechte prüfen | offen |
+| 25 | Hugo Münsterberg – The Photoplay: A Psychological Study | [Quelle](https://www.gutenberg.org/ebooks/15383) | Aufmerksamkeit, Filmzeit, subjektive Wahrnehmung | offen |
+| 26 | Neal Bell – How To Write A Horror Movie | [Quelle](https://www.routledge.com/How-To-Write-A-Horror-Movie/Bell/p/book/9780367151652) | modernes Horror-Drehbuchhandwerk | nur Verlagsbeschreibung verifiziert; Volltext nicht frei bestätigt |
+| 27 | Allen Cohen / Steven L. Rosenhaus – Writing Musical Theater | [Quelle](https://link.springer.com/book/10.1007/978-1-137-04810-3) | Libretto, Songspotting, musikalische Dramaturgie | nur Buchseite verifiziert; Volltext nicht frei bestätigt |
+| 28 | Open University – Start writing fiction | [Quelle](https://www.open.edu/openlearn/mod/oucontent/view.php?id=1622) | Figuren, Ort, Überarbeitung | offen; freier Kurs, geschützt/jeweilige Lizenz prüfen |
+| 29 | Academy of Motion Picture Arts and Sciences – Screenwriting Resources | [Quelle](https://www.oscars.org/nicholl/screenwriting-resources) | professionelle Drehbuchbeispiele, Format und Szenenökonomie | offen; konkreten legal verfügbaren Text und Link prüfen |
+
+## Ablauf
+In kommenden Iterationen bevorzugt Nr. 03–09, danach restliche Texte rotierend; pro Lauf tatsächlichen Abschnitt lesen, Register und Status aktualisieren, allgemeine Regel und originalen Test ableiten. Nr. 26–27 nur bei rechtmäßigem Volltext/Probeabschnitt, sonst offen lassen und frei verfügbare Alternativen bearbeiten. Nr. 29 Link und konkretes Skript zuerst prüfen. Bereits analysierte Teile nicht wiederholen. Keine Projektfiguren oder Generatorregeln in den allgemeinen Skill aufnehmen. Primärtexte, moderne Fachmaterialien und Gegenbeispiele vergleichen; keine pauschalen Wirkungsversprechen.

@@ -1,4 +1,8 @@
 # Änderungen
+## 0.3.0 — 2026-12-08
+- 29 zusätzliche Forschungsziele mit Zugangsstatus und Untersuchungsfrage, davon zwei abschnittsweise ausgewertet (Canterville, Sondheim).
+- HC-01/02 und M-01/02 als vorläufige Regeln; optionales Musical-/Theatermodul; originaler Vergleichstest T-THEATRE-01.
+- Exporte synchronisiert, keine Modell- oder Gesangsproben durchgeführt. Puppenspiel-Fachliteratur bleibt offen.
 ## 0.2.1 — 2026-12-08
 - Parallel entstandene Wilde-Analyse R0002 im Register aufgenommen; Jacobs-IDs auf sprechende, kollisionsarme IDs umgestellt; beide Analysen erhalten.
 - Wilde-Test und vollständige Exportintegration noch prüfen.
