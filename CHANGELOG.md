@@ -133,3 +133,6 @@
 
 ## 0.3.41 — 2026-12-08
 - Münsterberg V Z.349–371, 381–394: F-MUN-03/04, Erzählzeit, subjektive Bilder und Parallelmontage; originaler Horror-Test, keine Modellmessung.
+
+## 0.3.42 — 2026-12-08
+- Bergson I.II und II: C-BERG-01–03, Routinen und Varianten; eigener Dialogtest, keine Modellmessung.
