@@ -184,3 +184,6 @@
 
 ## 0.3.58 — 2026-12-08
 - D-ENS-04: Adressatenwechsel, Nebeninteressen und offene Gesprächsfäden; Tschechow, On the High Road Z.173–238, 297–327; eigener Ensembletest.
+
+## 0.3.59 — 2026-12-08
+- D-LONG-01/02: langfristige Gesprächsmotive und widerlegte Erwartungen; Ibsen II/III, eigener Drei-Szenen-Test. Keine Modellmessung.

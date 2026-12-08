@@ -97,3 +97,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-WILDE-VOICE: Oscar Wilde (1854–1900), The Importance of Being Earnest (1895), englischer Originaltext, https://www.gutenberg.org/files/844/844-h/844-h.htm, Abruf 08.12.2026, Akt I Z.272–331, 439–477. Original nach deutscher Regelschutzfrist gemeinfrei; Edition nicht separat geprüft. [Analyse](analyses/wilde-argument-voice.md).
 
 - R-CHE-ENS: Anton Tschechow (1860–1904), On the High Road, englische Übersetzung Julius West, Gutenberg #7986, https://www.gutenberg.org/files/7986/7986-h/7986-h.htm, Abruf 08.12.2026, Z.173–238, 297–327. Original gemeinfrei nach deutscher Regelschutzfrist; Übersetzungsrechte nicht separat geprüft, keine Zitate. [Analyse](analyses/chekhov-ensemble-threads.md).
+
+- R-IBS-LONG: Henrik Ibsen, A Doll’s House (1879), englischer Gutenberg-Text #2542, https://www.gutenberg.org/files/2542/2542-h/2542-h.htm, Abruf 08.12.2026, II Z.2290–2350, 2575–2584; III Z.3538–3579, 3643–3662. Übersetzungsrechte nicht separat geprüft; keine Zitate. [Analyse](analyses/ibsen-long-dialogue-motifs.md).
