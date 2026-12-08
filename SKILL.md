@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.38
+# GameBlamer Author & Screenwriter v0.3.39
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -106,3 +106,5 @@ D-ARCH-23 (historische Fachquelle, Transferheuristik): Prüfe auffällig pointie
 D-IBS-01 (einzelne Primärtextbeobachtung): Bei emotionalem Druck neben Sachziel auch bedrohtes Selbstbild und Beziehungserwartung beachten. Eine Kränkung kann eine bisher vermiedene Offenlegung motivieren; Reaktionen auf die Offenlegung dürfen von der erhofften Anerkennung abweichen. D-IBS-02 (Transferheuristik): Prüfe bei Wendepunkten Auslöser, subjektive Deutung, neue Gesprächstaktik und sichtbare Folge. Nicht jede Replik muss einen Wendepunkt erzeugen; direkte Aussagen, Schweigen und unveränderte Haltung bleiben möglich.
 
 H-SHEL-01 (einzelne Primärtextanalyse, Anschluss an H-02/H-STOKER): Unterscheide Beobachtung, Schlussfolgerung, subjektive Gewissheit und tatsächlich übermitteltes Wissen. Bei Geheimhaltung Anlass, erwarteten Preis der Offenlegung, mögliche Teilwarnung und Folgen des Schweigens prüfen. H-SHEL-02 (Transferheuristik): Wenn neue Indizien die Gefahr oder den Preis des Schweigens ändern, muss die Figur ihre Taktik nachvollziehbar aktualisieren oder begründet daran festhalten. Publikum darf mehr wissen als einzelne Figuren, aber nicht automatisch mehr als der Erzähler. Keine Pflicht zur Geheimhaltung; eine glaubwürdige sofortige Warnung kann Spannung durch Konsequenzen erzeugen.
+
+C-GOG-01 (Primärtextbeobachtung, Anschluss C-SAKI/H-02): Fehlinterpretationen durch konkrete Indizien und persönliche Interessen motivieren; alternative Erklärung und Anlass zur Neubewertung prüfen. C-GOG-02 (Transferheuristik, Anschluss C-PY/C-SEQ): Eskalation aus den Folgen vorheriger Lösungsversuche entwickeln; bei konkurrierenden Gesprächszielen Informationsbedarf, Selbstdarstellung und Unterbrechungen unterscheiden. Komische Verzögerung endet, sobald Dringlichkeit oder Wissen eine andere Reaktion verlangen. Keine Pflicht zur Eskalation; Bedrohungszustand in Horror-Comedy erhalten.

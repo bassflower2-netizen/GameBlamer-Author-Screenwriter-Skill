@@ -124,3 +124,6 @@
 
 ## 0.3.38 — 2026-12-08
 - Shelley, Frankenstein VII 480–519 und VIII 521–566: H-SHEL-01/02 zu Gewissheit, Geheimhaltung und Folgekosten; originärer Horror-Dialogtest. Keine unabhängigen Modelltests.
+
+## 0.3.39 — 2026-12-08
+- Gogol, Revisor I.1 und I.3–5 (Z. 143–201, 250–378): C-GOG-01/02 zu motivierter Fehlinterpretation und kausaler Eskalation; originärer Horror-Comedy-Test. Keine unabhängigen Modelltests.

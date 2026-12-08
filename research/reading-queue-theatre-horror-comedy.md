@@ -16,7 +16,7 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 | 11 | William Shakespeare – A Midsummer Night's Dream | [Quelle](https://www.gutenberg.org/help/shakespeare.html) | Traumwirklichkeit, Theater im Theater, Ensemble | Akt I Szene 2 – Analyse im Repo dokumentiert; weitere Abschnitte und externe Nachprüfung offen |
 | 12 | William Shakespeare – Macbeth | [Quelle](https://www.gutenberg.org/help/shakespeare.html) | Schlaf, Schuld, Prophezeiung und Folgen | offen |
 | 13 | William Shakespeare – The Tempest | [Quelle](https://www.gutenberg.org/ebooks/23042) | Illusion, Macht, Bühnenzauber | offen |
-| 14 | Nikolai Gogol – The Inspector-General | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Missverständnisse und Ensemblefarce; Übersetzung prüfen | offen |
+| 14 | Nikolai Gogol – The Inspector-General | [Quelle](https://www.gutenberg.org/files/3735/3735-h/3735-h.htm) | Missverständnisse und Ensemblefarce | I.1, I.3–5 ausgewählte Zeilen gelesen; übrige Szenen offen |
 | 15 | Molière – Tartuffe | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Heuchelei, Status, indirekte Rede; Übersetzung prüfen | offen |
 | 16 | Molière – The Imaginary Invalid | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Überzeugungen, komische Wiederholung; Übersetzung prüfen | offen |
 | 17 | Saki – Beasts and Super-Beasts | [Quelle](https://www.gutenberg.org/ebooks/269) | schwarzer Humor und überraschende Repliken | The Open Window vollständig ausgewertet; übrige Geschichten offen |
