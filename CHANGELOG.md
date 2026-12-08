@@ -298,3 +298,6 @@
 
 ## 0.3.96 — 2026-12-08
 - D-APPRAISAL-01: situationsabhängige Stressbewertung und Neubewertung; Quellenanalyse und Originalsequenz.
+
+## 0.3.97 — 2026-12-08
+- D-FACE-01: soziale Gesichtswahrung, öffentliche und private Konflikte; Goffman-Primärtextanalyse und überarbeitete Originalsequenz.
