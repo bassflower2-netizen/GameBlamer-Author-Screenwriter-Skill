@@ -277,3 +277,6 @@
 
 ## 0.3.89 — 2026-12-08
 - A-PERSONA-01: antagonistische Selbstdarstellung, Charisma und beobachtbare Entscheidungen; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.90 — 2026-12-08
+- F-ACT-01: Actiondramaturgie, räumliche Orientierung und bleibende Folgen; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
