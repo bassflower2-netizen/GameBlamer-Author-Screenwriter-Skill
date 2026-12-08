@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.36
+# GameBlamer Author & Screenwriter v0.3.37
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -103,3 +103,4 @@ CTX-01 (interne Arbeitsheuristik): Bei langen Schreibaufträgen verbindliche Pro
 S-ARCH-13 (historische Fachquelle, vorläufig): Bei einem vorbereiteten Schlüsselereignis zwischen direkter Darstellung, indirekter Vermittlung und Auslassung wählen. Erhalte die versprochene dramatische Funktion und mache entscheidende Motivwechsel durch zugängliche Belege plausibel. Routinewege dürfen entfallen, sofern Ort, Zeit, Wissen und Objektzustand anschlussfähig bleiben. Keine Pflicht zur Konfrontation oder zum späten Einstieg; Atmosphäre und bewusstes Vorenthalten sind legitime Funktionen.
 
 D-ARCH-23 (historische Fachquelle, Transferheuristik): Prüfe auffällig pointierte oder pathetische Repliken durch Sprecherwechsel und Kontextentzug: Bleiben sie unverändert passend, prüfe, ob sie bloß Autorenwitz statt Figurenabsicht oder Situationsreaktion tragen. Das ist ein Warnsignal, kein Fehlerbeweis. Überarbeite bei Bedarf Wortwahl, konkreten Anlass und Anschlussreaktion; schlichte Sachauskunft kann unter Druck dramatisch sein. Stilisiert pointierte Rede, gemeinsame Redewendungen und bewusst neutrale Übergänge bleiben erlaubt.
+D-IBS-01 (einzelne Primärtextbeobachtung): Bei emotionalem Druck neben Sachziel auch bedrohtes Selbstbild und Beziehungserwartung beachten. Eine Kränkung kann eine bisher vermiedene Offenlegung motivieren; Reaktionen auf die Offenlegung dürfen von der erhofften Anerkennung abweichen. D-IBS-02 (Transferheuristik): Prüfe bei Wendepunkten Auslöser, subjektive Deutung, neue Gesprächstaktik und sichtbare Folge. Nicht jede Replik muss einen Wendepunkt erzeugen; direkte Aussagen, Schweigen und unveränderte Haltung bleiben möglich.
