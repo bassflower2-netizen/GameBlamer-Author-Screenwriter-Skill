@@ -47,3 +47,6 @@ W. S. Gilbert (Libretto, †1911), Arthur Sullivan (Musik, †1900), The Pirates
 
 ### R-ARISTOTLE-POETICS-VII-XI
 Aristoteles, Poetics, englische Übersetzung S. H. Butcher (†1910), Gutenberg #1974, E-Book 03.11.2008, aktualisiert 22.01.2013; https://www.gutenberg.org/files/1974/1974-h/1974-h.htm, Abruf 08.12.2026. Kapitel VII–XI, Webzeilen 135–166, vollständig gelesen. Antiker Originaltext und Butchers Übersetzung nach deutscher Regelschutzfrist gemeinfrei; Druckvorlage nicht verifiziert, keine modernen Editionsbestandteile übernommen. [Analyse](analyses/aristotle-poetics-vii-xi.md).
+
+### R-OU-EDITING
+The Open University, OpenLearn, Start writing fiction: characters and stories (Kursautor laut Kursübersicht Derek Neale), HTML-Fassung, Abruf 08.12.2026; [3.2.1](https://www.open.edu/openlearn/mod/oucontent/view.php?id=20423&section=2.1), Text Zeilen 309–317; [3.2.4](https://www.open.edu/openlearn/mod/oucontent/view.php?id=20423&section=2.4), Zeilen 309–324; [7.1.3](https://www.open.edu/openlearn/mod/oucontent/view.php?id=20448&section=1.3), Zeilen 311–318. Jeweils vollständiger Haupttext der genannten Unterseite gelesen, nicht gesamter Kurs. Kostenlos zugänglich, urheberrechtlich geschützt (Footer ©1999–2026, All rights reserved); spezifische Nachnutzungslizenz nicht geprüft, keine Textübernahme. [Analyse](analyses/open-university-editing.md).

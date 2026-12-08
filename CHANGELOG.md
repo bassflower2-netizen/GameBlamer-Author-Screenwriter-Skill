@@ -89,3 +89,6 @@
 
 ## 0.3.26 — 2026-12-08
 - Aristoteles, Poetik VII–XI (Butcher): F-ARIS-01/02 und F-LINK-01 (eigene Synthese); Langfilm-Kausalitätsregister mit Rückwärtsprüfung, Figurenentscheidungen und Gegenproben. Kein gemessener Langfilmtest.
+
+## 0.3.27 — 2026-12-08
+- Open University, Start writing fiction: characters and stories, Woche 3.2.1/3.2.4 und 7.1.3: REV-OU-01; REV-02/03 als interne Operationalisierung. Mehrstufiges Lektorat, Fehlerpriorisierung, konkrete Regressionstests und Negativkontrollen. Leseliste Nr. 28 aktualisiert. Keine unabhängige Modellvalidierung.

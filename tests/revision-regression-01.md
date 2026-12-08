@@ -1,0 +1,23 @@
+# T-REV-01 — Der Schlüssel im Fundbüro
+Originaler Test, erwachsene Figuren, kurze Horror-Comedy. Unveränderliche Vorgaben: Finn und Mara sind Kollegen, verlassen gemeinsam den Raum, nachdem eine Stimme aus einem verschlossenen Schrank ertönt. Stimme bleibt ungeklärt; der einzige Schlüssel für die Flurtür ist bei Mara. Eine Türöffnung erfordert den Schlüssel, keine Magie an der Tür. Drei Szenen in derselben Nacht. A ist bewusst mit konkreten Defekten versehen, aber enthält auch funktionierende Elemente.
+## A – Entwurf
+S1 INT. FUNDBÜRO – NACHT. Mara steckt den einzigen Schlüssel zur Flurtür in ihre rechte Jackentasche. Finn stellt zwei Tassen auf den Tisch. MARA: Hinter dem Schrank kratzt es seit einer Stunde. FINN: Dann hoffen wir mal, dass es keine Fundsache mit Rückgaberecht ist. Mara bleibt am Tisch, Finn geht ins angrenzende Magazin. Sie schließt die Flurtür ab.
+S2 INT. FUNDBÜRO – NACHT. Mara steht allein am Tisch. Der Schrank sagt leise: „Mara.“ Sie blickt zum geschlossenen Schrank. MARA: Finn! Komm zurück! Finn antwortet aus dem Magazin, ohne die Stimme gehört zu haben: FINN (O.S.): Hat der Schrank deinen Namen gesagt? Mara nimmt eine Tasse und stellt sie auf den Schrank.
+S3 INT. FLUR – NACHT. Finn und Mara stehen draußen. Finn hält den einzigen Schlüssel hoch: FINN: Hab aufgeschlossen. MARA: Ich habe Angst, weil das beängstigend ist. Finn trinkt aus der Tasse, die auf dem Schrank steht. Die Stimme bleibt hinter der Tür hörbar.
+## Befunde vor Korrektur
+| ID | Beleg | Schwere/Sicherheit | Korrektur | Regression |
+|---|---|---|---|---|
+| R1 | S2 Finn kennt exakt den Namen ohne Wissenstransfer | relevant/bestätigt | Finn fragt nach Anlass; Mara berichtet | S3 Dialogwissen |
+| R2 | S3 Finn hält einzigen Schlüssel, Mara besaß ihn S1 | blockierend/bestätigt | Mara schließt selbst auf | S1→S3 Besitzer |
+| R3 | S3 beide draußen ohne belegte Schlüsselübergabe/Öffnung | blockierend/bestätigt in Kombination mit R2 | Öffnung am Ende S2 zeigen, gemeinsamer Ausgang | S2→S3 Raum/Zustand |
+| R4 | S3 Finn trinkt aus Tasse, die weiterhin im Raum steht | relevant/bestätigt | Tasse bleibt drinnen, Finn hat keine | S2→S3 Objekt |
+| R5 | S3 Mara benennt Angst tautologisch ohne neue Funktion | relevant/Verdacht (stilistisch) | situativer Satz mit Entscheidung | S3 Stimme/Ziel |
+| R6 | S1 Mara steckt Schlüssel ein und schließt erst danach ab | relevant/Verdacht (Handlung verkürzt, kein Widerspruch zwingend) | Reihenfolge explizit umstellen | S1 Schlüssel am Ende rechts |
+## B – Korrektur
+S1 INT. FUNDBÜRO – NACHT. Finn stellt zwei Tassen auf den Tisch. Mara schließt die Flurtür ab und steckt den einzigen Schlüssel in ihre rechte Jackentasche. MARA: Hinter dem Schrank kratzt es seit einer Stunde. FINN: Dann hoffen wir mal, dass es keine Fundsache mit Rückgaberecht ist. Finn geht ins angrenzende Magazin. Mara bleibt am Tisch.
+S2 INT. FUNDBÜRO – NACHT. Mara steht allein am Tisch. Der Schrank sagt leise: „Mara.“ Sie blickt zum geschlossenen Schrank. MARA: Finn! Komm zurück! FINN (O.S.): Was ist denn? Finn kommt aus dem Magazin. MARA: Der Schrank. Der hat meinen Namen gesagt. Finn schaut zum Schrank. Mara nimmt eine Tasse vom Tisch, stellt sie auf den Schrank. Wieder kratzt es. MARA: Raus hier. Sie holt den Schlüssel aus der rechten Tasche, öffnet die Flurtür. Beide gehen in den Flur. Beide Tassen bleiben drinnen.
+S3 INT. FLUR – NACHT. Mara zieht die Flurtür zu, schließt ab, hält den Schlüssel in der Hand. FINN: Und mein Kaffee? MARA: Lass stehen. Wir holen Hilfe. Die Stimme bleibt hinter der Tür hörbar. Beide bleiben im Flur.
+## Regression und Negativkontrollen
+B S1 Schlüssel in Maras rechter Tasche; S2 bei Mara, Tür geöffnet, beide draußen; S3 bei Mara, Tür abgeschlossen. Finn kennt Namen erst nach Bericht. Tasse 1 auf Schrank, Tasse 2 Tisch; keine Tasse im Flur. Gemeinsamer Ausgang erfüllt, Hilfe ist nur Absicht (nicht bereits eingetroffen). Stimme bleibt ungelöst (kein Defekt, Auftrag). Finns trockener Witz S1 bleibt (kein Defekt, Genre). Unbenannter Ursprung der Stimme und Maras Bericht über Kratzen sind keine zu beweisenden Tatsachen außerhalb der erzählten Beobachtung. Die genaue Ursache, räumliche Akustik und tatsächliche Spielwirkung bleiben offen. R1–R4 behoben; R5 stilistische Revision; R6 Klarstellung. Keine Garantie vollständiger Fehlerfreiheit.
+## Rubrik (0/1/2)
+Kausalität 1→2, Agency 1→2, Dialog 1→2, Genrewirkung 1→1, Tempo 1→1, Originalität 2→2, Kontinuität 0→2, Medienpassung 2→2. Summe 9→14/16. Vergleich gleiche Prämisse, absichtlich eingesetzte Fehler; Selbstevaluation, keine unabhängige Testperson, kein Modelllauf. Negativkontrollen sollen Überkorrektur vermeiden. Keine reale Sicherheitshandlungsanweisung.

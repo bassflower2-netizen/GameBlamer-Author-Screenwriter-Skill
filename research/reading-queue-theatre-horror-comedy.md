@@ -30,7 +30,7 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 | 25 | Hugo Münsterberg – The Photoplay: A Psychological Study | [Quelle](https://www.gutenberg.org/ebooks/15383) | Aufmerksamkeit, Filmzeit, subjektive Wahrnehmung | offen |
 | 26 | Neal Bell – How To Write A Horror Movie | [Quelle](https://www.routledge.com/How-To-Write-A-Horror-Movie/Bell/p/book/9780367151652) | modernes Horror-Drehbuchhandwerk | nur Verlagsbeschreibung verifiziert; Volltext nicht frei bestätigt |
 | 27 | Allen Cohen / Steven L. Rosenhaus – Writing Musical Theater | [Quelle](https://link.springer.com/book/10.1007/978-1-137-04810-3) | Libretto, Songspotting, musikalische Dramaturgie | nur Buchseite verifiziert; Volltext nicht frei bestätigt |
-| 28 | Open University – Start writing fiction | [Quelle](https://www.open.edu/openlearn/mod/oucontent/view.php?id=1622) | Figuren, Ort, Überarbeitung | offen; freier Kurs, geschützt/jeweilige Lizenz prüfen |
+| 28 | Open University – Start writing fiction: characters and stories | [Kurs](https://www.open.edu/openlearn/history-the-arts/start-writing-fiction-characters-and-stories) | Figuren, Ort, Überarbeitung | Woche 3.2.1/3.2.4 und 7.1.3 gelesen; geschützt, weitere Abschnitte offen |
 | 29 | Academy of Motion Picture Arts and Sciences – Screenwriting Resources | [Quelle](https://www.oscars.org/nicholl/screenwriting-resources) | professionelle Drehbuchbeispiele, Format und Szenenökonomie | Formatleitfaden und Cretton Short Term 12 S. 3–9 ausgewertet |
 
 ## Ablauf
