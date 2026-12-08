@@ -56,3 +56,6 @@
 
 ## 0.3.15 — 2026-12-08
 - C-ENS-01/02: interne Synthese bestehender Regeln, dreiszeniger Ensemble- und Beziehungstest; keine neue Quellenlektüre oder unabhängige Validierung.
+
+## 0.3.16 — 2026-12-08
+- F-LONG-01/02/03: Langformatplanung, Strangregister und Laufzeitprüfung; originärer 100-Minuten-Outline-Test. Interne Synthese, keine neue Literaturauswertung.
