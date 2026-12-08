@@ -310,3 +310,6 @@
 
 ## 0.3.100 — 2026-12-08
 - Integrierter Originaltest: 15 Szenen Horror-Komödie, Kausalitätsrevision, Dialog- und Kontinuitätsprüfung. Keine neue Literaturbehauptung.
+
+## 0.3.101 — 2026-12-08
+- Die Rückgabe, Revision C: Weltregel konsistent, Rückgabemotivation, bewusster Versuch, längerer emotionaler Dialog. Selbstbewertung 13/16, keine unabhängige Prüfung.
