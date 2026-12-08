@@ -253,3 +253,6 @@
 
 ## 0.3.81 — 2026-12-08
 - Integrierter Dialogbenchmark mit 32 Sprecherbeiträgen, Gegenfassungen und qualitativer Prüfung mehrerer bestehender Regeln; keine neue Regel oder Quellenlektüre.
+
+## 0.3.82 — 2026-12-08
+- F-ARC-01: langfristige Figurenentwicklung über Entscheidungen; Originaltest mit stabiler Gegenfigur. Interne Synthese, keine neue Quellenlektüre.

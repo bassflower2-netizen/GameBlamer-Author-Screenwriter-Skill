@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.81
+# ChatGPT – v0.3.82
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -143,3 +143,5 @@ D-STATUS-01 (Ibsen I, Z.440–458, 460–554; Transfer): Gesprächsstatus mehrdi
 D-PROBE-01 (Ibsen I, Z.42, 176–216; Transfer): Bei prüfenden Fragen zwischen tatsächlichem Wissen, Verdacht, spielerischer Provokation und Interpretation des Befragten unterscheiden. Fragen dürfen konkreter werden, sofern Anlass und Wissensgrenzen plausibel bleiben. Eine Ausweichantwort kann die Beziehung oder Spannung verändern, ohne einen Verdacht zu beweisen. Prüfe, ob die Szene auch bei einer harmlosen Absicht des Fragenden funktioniert; keine Pflicht zu Täuschung oder Verhör.
 
 D-RHYTHM-01 (interne Synthese aus D-TURN-01, D-MONO-01 und D-PROBE-01): Pausen, Unterbrechungen und ausbleibende Antworten nach Anlass, beobachtbarer Reaktion und Gesprächsfolge prüfen. Schweigen kann Nachdenken, Verweigerung, Ablenkung oder Unsicherheit bedeuten; keine eindeutige Innenabsicht ohne Kontext behaupten. Bei Komik und Spannung eine Fassung ohne Pause oder mit veränderter Reihenfolge vergleichen. Keine Pflicht zu Pausenmarkierungen, Satzfragmenten oder exakten Sekundenangaben; Timing erst durch Lese- oder Spielprobe bestätigen.
+
+F-ARC-01 (interne Synthese): Langfristige Figurenentwicklung anhand konkreter Entscheidungen unter vergleichbarem oder verändertem Druck prüfen. Ausgangshaltung, Erfahrung, subjektive Deutung, neue Handlungsoption und spätere Entscheidung unterscheiden. Veränderung kann partiell, widersprüchlich oder rückläufig sein; stabile Figuren dürfen stattdessen Beziehungen oder Umwelt verändern. Keine Pflicht zu Läuterung, Trauma oder erklärendem Schlussmonolog. Gegenprobe: spätere Entscheidung ohne vorbereitende Erfahrung auf Plausibilität prüfen.
