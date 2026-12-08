@@ -145,3 +145,6 @@
 
 ## 0.3.45 — 2026-12-08
 - A-STEV-04: Antagonistenkontinuität über Begegnungen, Stevenson I–II vertieft; eigener Test.
+
+## 0.3.46 — 2026-12-08
+- F-LONG-04/05: operationalisierte Strang- und Finalprüfung, interne Synthese bestehender Regeln; neuer Sequenztest. Keine neue Primärtextauswertung oder Modellmessung.

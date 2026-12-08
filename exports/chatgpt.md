@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.45
+# ChatGPT – v0.3.46
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -81,3 +81,5 @@ D-CHE-01 (Primärtextbeobachtung, On the High Road): In Ensemblegesprächen unte
 HC-TONE-01 (Shakespeare I.1–2, Transfer): Tonwechsel zwischen ernster Gefahr und Komik über wechselnde Ziele, Perspektiven oder Handlungsstränge motivieren; den offenen Gefahrenzustand beim Wechsel erhalten. HC-TONE-02 (eigene Synthese): Vor und nach einer Pointe Bedrohung, Handlungsspielraum und Figurenwissen vergleichen. Humor darf Gefahr relativieren, wenn die Handlung dies begründet; andernfalls bleiben Kosten und Reaktionen plausibel. Keine Pflicht zu Entlastung, Pointe oder regelmäßigem Wechsel.
 
 A-STEV-04 (Vertiefung I–II, eigene Transferheuristik): Antagonisten über mehrere Begegnungen anhand Ziel, tatsächlicher Ressource, Grenze, Wissensstand, Reaktion auf Widerstand und bleibender Folge verfolgen. Höflichkeit, Spott oder Rückzug können Taktikwechsel markieren, sind aber kein Beweis für verborgene Absichten. Bei Eskalation neue Mittel oder Fähigkeiten vorbereiten; Widerstand darf erfolgreich sein. Keine Pflicht zur stetigen Steigerung oder zur Entlarvung.
+
+F-LONG-04 (eigene Synthese aus F-LINK-01, F-LONG-02, C-BERG-02): Für jeden relevanten Nebenstrang Einführung, eigenständiges Ziel, Zustandsänderung und Schnittpunkt mit einem anderen Strang oder eigenständige thematische Funktion dokumentieren. Wiederkehrende Motive nach Kontext, Variation und Folge prüfen; nicht jeder Gag braucht einen finalen Payoff. F-LONG-05: Finale rückwärts auf notwendige Entscheidungen, verfügbare Ressourcen und Wissen prüfen; bei Überarbeitung betroffene Sequenzen vorwärts erneut prüfen. Ruhige, episodische und bewusst offene Stränge zulassen. Laufzeit nach Dialog, Handlung und Pausen schätzen, keine festen Aktminuten.
