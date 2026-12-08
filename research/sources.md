@@ -95,3 +95,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-POE-ANE: Edgar Allan Poe (1809–1849), The Cask of Amontillado (1846), englischer Originaltext, Gutenberg #1063, https://www.gutenberg.org/files/1063/1063-h/1063-h.htm, Abruf 08.12.2026, Webtext Z.6–10, 76–93, 102–122, 141–161. Original in Deutschland gemeinfrei nach Regelschutzfrist; Druckvorlage nicht separat geprüft. [Analyse](analyses/poe-delayed-meaning.md).
 
 - R-WILDE-VOICE: Oscar Wilde (1854–1900), The Importance of Being Earnest (1895), englischer Originaltext, https://www.gutenberg.org/files/844/844-h/844-h.htm, Abruf 08.12.2026, Akt I Z.272–331, 439–477. Original nach deutscher Regelschutzfrist gemeinfrei; Edition nicht separat geprüft. [Analyse](analyses/wilde-argument-voice.md).
+
+- R-CHE-ENS: Anton Tschechow (1860–1904), On the High Road, englische Übersetzung Julius West, Gutenberg #7986, https://www.gutenberg.org/files/7986/7986-h/7986-h.htm, Abruf 08.12.2026, Z.173–238, 297–327. Original gemeinfrei nach deutscher Regelschutzfrist; Übersetzungsrechte nicht separat geprüft, keine Zitate. [Analyse](analyses/chekhov-ensemble-threads.md).

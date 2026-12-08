@@ -181,3 +181,6 @@
 
 ## 0.3.57 — 2026-12-08
 - D-VOICE-04: individuelle Argumentationsweisen in längeren Redebeiträgen; Wilde I, Z.272–331 und 439–477; eigener Kontrasttest. Keine Modellmessung.
+
+## 0.3.58 — 2026-12-08
+- D-ENS-04: Adressatenwechsel, Nebeninteressen und offene Gesprächsfäden; Tschechow, On the High Road Z.173–238, 297–327; eigener Ensembletest.
