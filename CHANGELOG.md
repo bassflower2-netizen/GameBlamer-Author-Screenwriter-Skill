@@ -250,3 +250,6 @@
 
 ## 0.3.80 — 2026-12-08
 - D-RHYTHM-01: funktionale Gesprächspausen und Unterbrechungen, Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.81 — 2026-12-08
+- Integrierter Dialogbenchmark mit 32 Sprecherbeiträgen, Gegenfassungen und qualitativer Prüfung mehrerer bestehender Regeln; keine neue Regel oder Quellenlektüre.

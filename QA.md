@@ -44,3 +44,6 @@ V0.3.64: CI 48096290583 erfolgreich. Neue Regel manuell geprüft, keine Modellme
 
 ### Kompaktexport-Konsolidierung 0.3.75
 Zehn Ergänzungen thematisch integriert; manuelle Zuordnung in [Test](tests/compact-consolidation-02.md). Keine semantische Gleichwertigkeit oder Modellwirkung behauptet.
+
+### Integrierter Dialogtest 0.3.81
+[Test mit Kontext, Gegenfassungen und Rubrik](tests/integrated-dialogue-01.md). Redaktioneller Test, keine unabhängige Modellmessung oder gemessene Spielzeit.
