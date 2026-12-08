@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.56
+# ChatGPT – v0.3.57
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -103,3 +103,5 @@ H-EVID-01 (Stevenson, The Last Night; Transfer): In Ermittlungs- und Horrordialo
 D-STEV-05 (Stevenson III/V, Transfer, ergänzt H-EVID-01): Höfliche Rede kann Spannung tragen, wenn ein konkreter Befund ihre harmlose Bedeutung verändert. Eine Pause kann eine Entscheidung vorbereiten; keine Pflicht zu ominösen Pausen. Ein scheinbar beruhigendes Gespräch darf mit einer neuen Verpflichtung oder einem ungelösten Verdacht enden. Im Film innere Deutung durch spielbare Handlung oder Kontext vermitteln, nicht automatisch aussprechen.
 
 D-ANE-01 (Poe, The Cask of Amontillado, Z.76–93, 102–122; Transfer): Eine Anekdote, ein Scherz oder eine beiläufige Erklärung kann für Sprecher, Zuhörer und Publikum unterschiedliche Bedeutungen haben. Bei längeren Redebeiträgen Anlass, Zuhörerreaktion und spätere Neubedeutung prüfen; eine Pointe darf zunächst nur als Detail erscheinen. D-ANE-02 (eigene Hypothese): Monologe durch konkrete Adressaten, situativen Anlass und Folgen motivieren; Kürzung oder sichtbare Handlung als Gegenprobe. Keine Pflicht zu Monologen, versteckten Hinweisen oder späterer Auflösung jeder beiläufigen Bemerkung.
+
+D-VOICE-04 (Wilde I, Transfer): Längere Redebeiträge durch individuelle Argumentationsweise, Wertmaßstäbe und Reaktion auf den Adressaten unterscheiden. Eine Figur kann erklären, eine andere umdeuten oder verhandeln; gemeinsame Sprachregister sind erlaubt. Prüfe bei Revision Sprecherwechsel ohne Namensetiketten und ob die Rede eine konkrete Folge hat. Keine Pflicht zu Catchphrases, Dialekt oder pointierter Rede in jeder Zeile.

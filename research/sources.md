@@ -93,3 +93,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-STEV-POL: Robert Louis Stevenson (1850–1894), The Strange Case of Dr. Jekyll and Mr. Hyde (1886), englischer Originaltext, Gutenberg #43, https://www.gutenberg.org/files/43/43-h/43-h.htm, Abruf 08.12.2026, Kapitel III Z.180–209 und V Z.278–313. Original nach deutscher Regelschutzfrist gemeinfrei; Druckvorlage nicht separat geprüft. [Analyse](analyses/stevenson-polite-suspense.md).
 
 - R-POE-ANE: Edgar Allan Poe (1809–1849), The Cask of Amontillado (1846), englischer Originaltext, Gutenberg #1063, https://www.gutenberg.org/files/1063/1063-h/1063-h.htm, Abruf 08.12.2026, Webtext Z.6–10, 76–93, 102–122, 141–161. Original in Deutschland gemeinfrei nach Regelschutzfrist; Druckvorlage nicht separat geprüft. [Analyse](analyses/poe-delayed-meaning.md).
+
+- R-WILDE-VOICE: Oscar Wilde (1854–1900), The Importance of Being Earnest (1895), englischer Originaltext, https://www.gutenberg.org/files/844/844-h/844-h.htm, Abruf 08.12.2026, Akt I Z.272–331, 439–477. Original nach deutscher Regelschutzfrist gemeinfrei; Edition nicht separat geprüft. [Analyse](analyses/wilde-argument-voice.md).

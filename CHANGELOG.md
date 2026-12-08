@@ -178,3 +178,6 @@
 
 ## 0.3.56 — 2026-12-08
 - D-ANE-01/02: doppelte Bedeutung, verzögerte Pointe und motivierte Redebeiträge; Poe-Primärtext und eigener Test. Monologtransfer als Hypothese.
+
+## 0.3.57 — 2026-12-08
+- D-VOICE-04: individuelle Argumentationsweisen in längeren Redebeiträgen; Wilde I, Z.272–331 und 439–477; eigener Kontrasttest. Keine Modellmessung.

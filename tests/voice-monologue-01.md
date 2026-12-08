@@ -1,0 +1,5 @@
+# Originaltest: Figurenstimme
+Zwei Nachtwächter hören eine Stimme aus einem abgeschalteten Lautsprecher. Ada will prüfen, Ben will Abstand.
+A: ADA: Das ist seltsam. Wir sollten nachsehen. BEN: Das ist gefährlich. Wir sollten gehen.
+B: ADA: Gestern hat das Ding noch gebrummt, obwohl der Verstärker aus war. Wenn wir jetzt die Sicherung prüfen, wissen wir wenigstens, ob es derselbe Fehler ist. BEN: Du hast gestern auch gesagt, das sei nur ein Brummen. Heute hat es meinen Namen gesagt. Ich warte draußen. ADA: Gut. Ruf mich an, wenn du noch etwas hörst.
+Prüfung: Ada argumentiert aus technischen Beobachtungen, Ben aus persönlicher Erfahrung und Risikogrenze. Ben verweigert Teilnahme, Ada passt Plan an. Sprecherwechsel schwächt Motivationslogik, nicht allein Wortwahl. Keine Garantie eindeutiger Zuordnung ohne Kontext. Selbstevaluation Kausalität 1→2, Agency 1→2, Dialog 1→2, Genre 1→2, Tempo 2→1, Originalität 1→1, Kontinuität 1→2, Medienpassung 1→2: 9→14/16. Längere Fassung, keine unabhängige Messung.
