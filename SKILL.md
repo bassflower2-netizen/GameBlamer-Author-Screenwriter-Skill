@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.14
+# GameBlamer Author & Screenwriter v0.3.15
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -62,3 +62,5 @@ C-SEQ-01 (interne Synthese, nicht unabhängig validiert): Bei szenenübergreifen
 D-VOICE-01: Pro Figur ein flexibles Sprachprofil aus Register, Satzrhythmus, Gesprächsziel, Beziehung und Stressreaktion führen. D-VOICE-02: Bei heiklen Informationen Ausweichen, Korrektur oder direkte Aussage nach Motiv wählen; neue Belege verändern die Taktik. Nicht jede Replik zuspitzen. Kraftausdrücke, Sarkasmus und Doppeldeutigkeit nur passend zu Figur, Zielgruppe und Situation; keine Pflichtquote. Stilisiert pointierter Bühnendialog ist nicht gleich realistischer Alltagssprache.
 
 HC-WILDE-01: Bei Horror-Comedy Bedrohungszustand und Status der Figuren getrennt verfolgen. Eine komische Niederlage kann die Bedrohung lokal entschärfen oder umkehren; spätere Gefahr braucht etablierte oder neu motivierte Ursachen. HC-WILDE-02: Antiklimax und Rollenumkehr durch vorherige Erwartung, konkrete Enthüllung und verändertes Folgeverhalten tragen. Keine Pflicht, nach jeder Pointe erneut Angst zu erzeugen; Ton nach Szenenziel wählen.
+
+C-ENS-01 (interne Synthese aus D-VOICE, C-02, C-COH und HC-WILDE): Ensemblefiguren über Ziel, Kompetenz, blinden Fleck, Beziehung, Humorreaktion und Verhalten unter Druck unterscheiden. Rollen sind situativ, nicht feste Schablonen. C-ENS-02: Verfolge paarweise Konflikte und Vertrauensänderungen über Szenen; eine komische Niederlage darf eine spätere kompetente Entscheidung motivieren. Beleidigungen nach Beziehung, Anlass und Konsequenz dosieren; nicht jede Figur muss kontern. Prüfe, ob jede notwendige Figur eine eigenständige Entscheidung oder funktionale Reaktion hat; keine künstlich gleichmäßige Redezeit.

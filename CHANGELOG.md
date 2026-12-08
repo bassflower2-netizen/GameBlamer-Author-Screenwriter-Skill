@@ -53,3 +53,6 @@
 
 ## 0.3.14 — 2026-12-08
 - Canterville III–IV, neuer Abschnitt: HC-WILDE-01/02, Rollenumkehr und Konsequenzhumor; originärer Tonwechseltest. Keine unabhängige Validierung.
+
+## 0.3.15 — 2026-12-08
+- C-ENS-01/02: interne Synthese bestehender Regeln, dreiszeniger Ensemble- und Beziehungstest; keine neue Quellenlektüre oder unabhängige Validierung.
