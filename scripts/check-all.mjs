@@ -14,6 +14,7 @@ function run(name, args, expected, verify = () => true) {
   if (!ok) { failed++; console.error(result.error || '', 'status:', result.status, result.stdout, result.stderr); }
 }
 try {
+  run('version sync self-test', ['scripts/sync-version.mjs','--self-test'], 0, out => out.includes('version sync checks passed'));
   run('audit CLI', ['scripts/audit.mjs'], 0, out => {
     const x = JSON.parse(out);
     return x.report.errors.length === 0 && x.controls.length >= 6 && x.controls.every(c => c.passed);
@@ -48,5 +49,5 @@ try {
   run('longform anchored prompt CLI', ['scripts/longform-benchmark.mjs','prompt','anchored','L04'], 0, out => {const x=JSON.parse(out);return x.previousScenes.map(s=>s.id).join(',')==='L01,L02,L03'&&Object.keys(x).length===3});
   run('longform score CLI', ['scripts/longform-benchmark.mjs','score','benchmarks/longform-ratings.example.json'], 0, out => {const x=JSON.parse(out);return x.complete&&x.checksMax===16&&x.rubricMax===64&&x.errors.length===0});
 } finally { rmSync(dir,{recursive:true,force:true}); }
-console.log(failed ? failed + ' CLI checks failed' : '16 CLI checks passed');
+console.log(failed ? failed + ' CLI checks failed' : '17 CLI checks passed');
 if (failed) process.exitCode = 1;

@@ -199,3 +199,6 @@
 
 ## 0.3.63 — 2026-12-08
 - README-Versionsdrift behoben; CI-Läufe der drei Vorgänger fehlgeschlagen. Regel-ID-Parität der Volltexte geprüft; vollständige CI erneut erforderlich.
+
+## 0.3.64 — 2026-12-08
+- Zentraler Versionssynchronisierer mit Vorschau und explizitem Schreibmodus; CLI-Selbsttest in CI. Vorgänger-CI 48095684962 erfolgreich.
