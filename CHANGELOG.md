@@ -313,3 +313,6 @@
 
 ## 0.3.101 — 2026-12-08
 - Die Rückgabe, Revision C: Weltregel konsistent, Rückgabemotivation, bewusster Versuch, längerer emotionaler Dialog. Selbstbewertung 13/16, keine unabhängige Prüfung.
+
+## 0.3.102 — 2026-12-08
+- Die Rückgabe Revision D: wirtschaftlicher Nebenstrang, Versuchung, Geschwisterbeziehung und konsistente Kassenbilanz. CI-Fehlerphase festgestellt, Ursache noch offen.
