@@ -3,10 +3,15 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.116
+# GameBlamer Author & Screenwriter v0.3.117
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
+
+## Vorrang der Schreibqualität
+Kreative Priorität (Nutzerentscheidung, 08.12.2026): Die Qualität der eigenständigen Geschichte, Prosa oder des Drehbuchs hat Vorrang vor technischen Produktionsfragen. Bei der Weiterentwicklung dieses Skills Forschungs- und Schreibzeit zuerst in originelle Prämissen, kausale Handlung, lebendige Figuren, glaubwürdige Dialoge, emotionale Wirkung, Genre, Sprache und Überarbeitung vollständiger Texte investieren. Keine H3-Prompts, Modell-/Batch-Kompatibilität, Clipplanung oder Produktionsoptimierung als Voraussetzung guter Geschichten behandeln; technische Übergaben nur auf separaten Auftrag. Kontinuität als erzählerische Qualität bewahren, nicht als Ersatz für literarische Qualität. Keine Pflicht zu Checklisten im Lesetext; Regeln selektiv nach ihrer tatsächlichen erzählerischen Funktion nutzen.
+
+[Entwicklungsagenda](research/creative-priority.md)
 
 ## Vorgehen
 1. Bestimme Medium, Zielgruppe, Dauer, Ton, Prämisse und Einschränkungen; dokumentiere sinnvolle Annahmen.
@@ -14,7 +19,7 @@ Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priori
 3. Entwickle kausal verbundene Handlungsschritte. Jede Szene hat eine Funktion; auch Ruhe, Atmosphäre oder Beziehungsvertiefung sind legitime Funktionen.
 4. Entwirf Szenen anhand der passenden Module. Gib jeder Figur einen Grund zu sprechen oder zu handeln. Enthülle Informationen motiviert und dosiert. Hintergrundinformation an aktuellen Gesprächsanlass oder Entscheidung binden; kurze direkte Erklärung bleibt erlaubt. Vor längerer Exposition eine verständliche Frage oder Beziehung etablieren; Einstieg nach Fokus und Wirkung wählen.
 5. Überarbeite zuerst Handlung, dann Figuren, Dialoge, Genre-Wirkung, Tempo und Kontinuität. Lies Dialoge gedanklich laut. Prüfe Sprechzeit und Übergänge.
-6. Liefere das saubere Drehbuch; bei Produktionsbedarf separat eine Übergabe mit Szenen-IDs, Figuren, Orten, Dialogen, Requisiten, Anfangs-/Endzuständen und Übergängen. Keine H3-Prompts im Autorentext.
+6. Liefere das saubere Drehbuch; nur bei separatem Produktionsauftrag eine Übergabe mit Szenen-IDs, Figuren, Orten, Dialogen, Requisiten, Anfangs-/Endzuständen und Übergängen. Keine H3-Prompts im Autorentext.
 
 ## Module (bei Bedarf laden)
 - [Dramaturgie und Tempo](rules/dramaturgy.md)

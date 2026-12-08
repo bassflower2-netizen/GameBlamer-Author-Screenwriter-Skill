@@ -1,0 +1,19 @@
+# Kreative Forschungs- und Entwicklungspriorität
+Beschluss des Nutzers, 08.12.2026. Nur Author & Screenwriter weiterentwickeln, sofern kein gesonderter Regieauftrag erfolgt.
+
+## Arbeitsweise
+1. Eine konkrete literarische Schwäche auswählen und prüfen, welche bestehenden Regeln sie bereits behandeln.
+2. Geeignete Fachliteratur, Primärwerke und veröffentlichte Autorengespräche tatsächlich auswerten; Zugriffsumfang und Grenzen dokumentieren. Keine Quellenzahl als Qualitätsmaß.
+3. Eine vollständige Originalgeschichte, eine abgeschlossene Sequenz oder einen relevanten Romanausschnitt schreiben. Den passenden Umfang an der Fragestellung ausrichten.
+4. Eine zweite, vollständige Fassung desselben Ausschnitts mit gezielter Revision erstellen. Kausalität, Figuren, Sprache, Dialog, Tempo, Emotion und Genrewirkung qualitativ vergleichen. Bei Bedarf verschiedene Lösungen statt bloßer Regelanwendung.
+5. Die stärkere Fassung als Lesetext konsolidieren; Stärken der Ausgangsfassung bewahren. Gelungene bewusste Mehrdeutigkeit oder ungewöhnliche Form nicht mechanisch beseitigen.
+6. Nur verallgemeinerbare Erkenntnisse in bestehende Module einarbeiten; Duplikate zusammenführen. Redaktionelle Selbstprüfung von unabhängiger Leserbewertung unterscheiden. Technische Tests sind höchstens Hilfsmittel für konkrete Logikfehler.
+
+## Nächste kreative Forschungsfelder
+- Roman und Kurzprosa: Erzählstimme, Perspektive, erzählerische Distanz, Innenleben, Szenen versus Zusammenfassung, sprachlicher Rhythmus, Subtext ohne Dialog.
+- Originalität: persönliche und konkrete Figureninteressen, ungewöhnliche Konfliktkombinationen, tragfähige Prämissen, nicht bloß Genre-Tropen umstellen.
+- Langform: Spannungsfragen, Figurenbeziehungen, Nebenhandlungen und thematische Entwicklung über Kapitel und Akte; vollständige Geschichten statt isolierter Testfälle.
+- Horror und Komik: differenzierte Tonwechsel, Atmosphäre, groteske und absurde Situationen, schwarzer Humor, natürliche deutsche Dialoge; Wirkung nicht durch mechanische Gagquoten erzwingen.
+- Revision: vollständige Vergleichsfassungen, konkrete Textbelege, Leserperspektive, sprachliche Präzision. Optional unabhängige Rückmeldung; keine behauptete Verbesserung ohne belastbaren Vergleich.
+
+Drehbuch- und Prosaformen getrennt behandeln. Kamera, Generator, Promptsyntax, Workflow, Referenzslots und technische Produktion sind nicht Gegenstand dieser Entwicklungsagenda. Bei ausdrücklich beauftragter Produktion kann der freigegebene Autorentext später separat übergeben werden.

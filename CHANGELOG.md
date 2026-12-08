@@ -358,3 +358,6 @@
 
 ## 0.3.116 — 2026-12-08
 - QA-HANDOFF-01: Fundbüro Produktionsfassung C konsolidiert, elf konkrete Textpräzisierungen zu Raum, Schrank, Requisiten, Händen und Wegen; Dialog unverändert. Keine neue Modell-/Rezeptionsprüfung; bestehende Fixture deckt nur Teilzustände ab.
+
+## 0.3.117 — 2026-12-08
+- Nutzerpriorität verbindlich festgelegt: literarische und dramaturgische Qualität vor Produktionsübergabe; kreative Forschungsagenda mit vollständigen Schreib- und Revisionsfassungen, Roman/Prosa und Langformat. Exporte synchronisiert. Keine neue Modell-, Literatur- oder Qualitätsprüfung behauptet.
