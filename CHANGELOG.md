@@ -175,3 +175,6 @@
 
 ## 0.3.55 — 2026-12-08
 - D-STEV-05: höfliche Oberfläche und Verpflichtung; Stevenson III Z.180–209 und V Z.278–313; eigener Dialogtest. Keine Modellmessung.
+
+## 0.3.56 — 2026-12-08
+- D-ANE-01/02: doppelte Bedeutung, verzögerte Pointe und motivierte Redebeiträge; Poe-Primärtext und eigener Test. Monologtransfer als Hypothese.
