@@ -328,3 +328,6 @@
 
 ## 0.3.106 — 2026-12-08
 - F-DELAY-01: kausal motivierte Verzögerung, lokale Spannungsfragen und persönlicher Preis; zwei abgerufene Scriptnotes-Transkriptausschnitte und Originalsequenz. CI für 0.3.105 (Run 48121724623) erfolgreich bestätigt.
+
+## 0.3.107 — 2026-12-08
+- F-INTERCUT-01: motivierter Strangwechsel, Zeitanker, Blockfassung als Gegenprobe; fünf öffentlich sichtbare Scriptnotes-Suchauszüge und Originalprobe. CI 0.3.106 (48122412736) erfolgreich bestätigt.
