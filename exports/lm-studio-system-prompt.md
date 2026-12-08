@@ -1,3 +1,3 @@
-# LM Studio – aktueller Systemprompt
+# LM Studio – aktuelle Systemprompts
 
-Diese Datei ist eine Weiterleitung und enthält keine zweite Systemanweisung. Verwende ausschließlich [lm-studio.txt](lm-studio.txt) aus demselben Repository-Stand. Historische Fassungen bleiben über Git verfügbar. Keine behauptete Qwen-Validierung.
+Diese Datei ist eine Weiterleitung und enthält keine zweite Systemanweisung. Wähle die ausführliche Referenz [lm-studio.txt](lm-studio.txt) oder optional die [Kompaktfassung](lm-studio-compact.txt) aus demselben Repository-Stand. Nicht beide gleichzeitig laden. Historische Fassungen bleiben über Git verfügbar. Keine behauptete Qwen-Validierung.

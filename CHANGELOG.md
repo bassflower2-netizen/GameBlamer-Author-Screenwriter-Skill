@@ -101,3 +101,6 @@
 
 ## 0.3.30 — 2026-12-08
 - Optionaler kompakter LM-Studio-Export bei unveränderter ausführlicher Referenz; CTX-01, Kontextübergabe mit stabilen IDs und prüfbaren Zustandsänderungen, synthetische Strukturtests. Keine neuen Quellen oder Modellläufe.
+
+## 0.3.31 — 2026-12-08
+- CI-Workflow für Ubuntu/Windows, zehn CLI-Prüfungen mit echten Dateipfaden und Exitcodes, neuer Constraint-Negativtest; alte Exportweiterleitung auf beide legitimen Promptvarianten abgestimmt. Keine neuen Quellen oder Modellläufe.
