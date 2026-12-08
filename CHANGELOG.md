@@ -71,3 +71,6 @@
 
 ## 0.3.20 — 2026-12-08
 - Richard III, Akt I Szene 2, Schlussmonolog: HC-ANT-01/02 und originärer Dialogtest; begrenzte Primärtextlektüre, keine unabhängige Validierung.
+
+## 0.3.21 — 2026-12-08
+- Neue Lektüre Wilde Akt II: sozial motivierter Timingwechsel und verzögerte Wahrnehmung visueller Pointen; C-TIME-01/02, Test und Exporte.
