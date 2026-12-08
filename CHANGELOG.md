@@ -160,3 +160,6 @@
 
 ## 0.3.50 — 2026-12-08
 - D-SUSP-01/02/03: dialoggetragene Spannung, BAFTA und Fresh Air Interviews; originärer Test und priorisierte Drehbuch-Forschungsagenda. Keine Modellmessung.
+
+## 0.3.51 — 2026-12-08
+- F-HITCH-01/02: Informationsverteilung und Spannungsarten; archiviertes Hitchcock-Interview und zwei Bildungsquellen, eigener Dialogtest. Keine Modellmessung.
