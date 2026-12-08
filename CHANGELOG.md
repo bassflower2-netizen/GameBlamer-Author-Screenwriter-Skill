@@ -301,3 +301,6 @@
 
 ## 0.3.97 — 2026-12-08
 - D-FACE-01: soziale Gesichtswahrung, öffentliche und private Konflikte; Goffman-Primärtextanalyse und überarbeitete Originalsequenz.
+
+## 0.3.98 — 2026-12-08
+- D-GROUP-01/02: verteiltes Wissen und kollektive Entscheidungen; vier Quellenabschnitte und Originalsequenz mit Gegenprobe.

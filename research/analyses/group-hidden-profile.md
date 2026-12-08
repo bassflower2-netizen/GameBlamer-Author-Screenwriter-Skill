@@ -1,0 +1,6 @@
+# Verteiltes Wissen
+Stasser & Titus (1985), Abstract/Einleitung S.1467: experimentelle Kandidatenwahl, gemeinsame Informationen und anfängliche Präferenzen dominieren teilweise. https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf
+Wittenbaum et al. (2004), Abstract und sichtbarer Abschnitt zum motivierten Austausch: Auswahl, Adressat und Zeitpunkt können eigenen Zielen dienen. https://doi.org/10.1080/0363452042000299894
+Reimer et al. (2010), Abstract/Einleitung, 20 Publikationen, 45 unabhängige Effekte; Verzerrung geringer als theoretisch erwartet, abhängig von Aufgabenbedingungen. https://doi.org/10.1080/03637750903514318
+Lu et al. (2012), Abstract, 65 Studien, 101 Effekte, 3189 Gruppen; Abdeckung einzigartiger Informationen mit Entscheidungsqualität verbunden. https://doi.org/10.1177/1088868311417243
+Zugriff 08.12.2026; geschützte öffentlich sichtbare Abschnitte, keine Volllektüre. Keine Übertragung experimenteller Effektgrößen auf reale Notfälle. Kreativer Transfer D-GROUP-01/02. Gegenbeispiel: erfahrene Gruppe fragt sofort nach individuellen Beobachtungen. [Test](../../tests/group-decision-story-01.md).
