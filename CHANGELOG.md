@@ -274,3 +274,6 @@
 
 ## 0.3.88 — 2026-12-08
 - T-MOTIF-01: wiederkehrende Albtraummotive, Variation und Nachwirkung; Originaltest mit drei Traumsequenzen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.89 — 2026-12-08
+- A-PERSONA-01: antagonistische Selbstdarstellung, Charisma und beobachtbare Entscheidungen; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.

@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.88
+# GameBlamer Author & Screenwriter v0.3.89
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -196,3 +196,5 @@ C-VIS-01 (interne Synthese aus C-MY-03, C-TIME-02 und F-MUN-01): Visuelle Komik 
 H-BASE-01 (interne Synthese aus H-EVID-01, F-HITCH-01 und F-LONG-06): Für schleichenden Umgebungshorror eine relevante Normalität etablieren oder aus glaubwürdigem Alltagswissen ableiten; Abweichung, Wahrnehmung, plausible Erklärung, Überprüfung und Konsequenz getrennt verfolgen. Wiederkehrende Abweichungen können Verlässlichkeit, Handlungsoptionen oder Beziehungen verändern, ohne lauter oder gefährlicher werden zu müssen. Gegenprobe: frühere Normalität entfernen oder harmlose Erklärung bestätigen; prüfen, welche Spannung tatsächlich verloren geht. Keine Pflicht zu langsamer Eskalation, übernatürlicher Ursache oder Auflösung; subjektive Wahrnehmung nicht als objektiven Beweis behandeln.
 
 T-MOTIF-01 (interne Synthese aus T-CAR-01/02, T-LEVEL-01 und F-LONG-08): Wiederkehrende Traumsequenzen anhand Motiv, persönlicher Bedeutung, lokaler Weltregel, Figurenentscheidung und Nachwirkung unterscheiden. Variation kann Funktion, Beziehung, Maßstab oder Handlungsspielraum betreffen; nicht jede Wiederkehr muss gefährlicher werden. Traumwissen, reale Erkenntnis und emotionale Nachwirkung separat führen. Bei absichtlich offener Ontologie alternative konsistente Lesarten prüfen. Gegenprobe: Traumsequenz entfernen oder als reale Szene schreiben; einzigartige emotionale oder dramaturgische Funktion prüfen. Keine Pflicht zu symbolischer Deutung, falschem Erwachen oder erklärter Traumursache.
+
+A-PERSONA-01 (interne Synthese aus A-STEV-03/04, HC-ANT-01/02 und D-STATUS-01): Antagonistische Selbstdarstellung, tatsächliches Ziel, beobachtbare Entscheidungen und Wirkung auf verschiedene Gegenfiguren getrennt entwickeln. Charisma kann aus Kompetenz, Humor, Aufmerksamkeit oder sozialer Stellung entstehen, ist aber keine automatische Zustimmung aller Figuren. Prüfe dieselbe Figur gegenüber Verbündeten und Widersprechenden; Unterschiede müssen durch Beziehung, Ziel oder Situation plausibel sein. Gegenprobe: entferne den charmanten Dialog und prüfe, ob Konflikt und Handlung bestehen bleiben. Keine Pflicht zu tragischer Vorgeschichte, Manipulation, Monolog oder moralischer Rechtfertigung.
