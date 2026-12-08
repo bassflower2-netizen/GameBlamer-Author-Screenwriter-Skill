@@ -1,0 +1,13 @@
+# Szenenübergreifende Spannung – Originaltest
+Prämisse: In einem Museum verschwindet Restauratorin Vera. Nora sucht sie, Emil prüft die Gebäudetechnik. Eine Stimme aus einem alten Audioguide wiederholt scheinbar Veras Worte. Q1: Wo ist Vera? Q2: Woher kommt die Stimme? Q3: Ist der Fluchtweg frei?
+| Szene | Befund und Wissensstand | Konsequenz |
+|---|---|---|
+| S1 | Nora und Publikum hören Veras Stimme aus Guide; Vera nicht sichtbar. Emil ist abwesend. Q1/Q2 eröffnet. | Nora folgt der Stimme. |
+| S2 | Emil findet im Hof eine blockierte Tür, meldet dies per Funk an Nora. Q3 eröffnet. | Nora verwirft den Hof als Rückweg. |
+| S3 | Nora findet Veras Namensschild am Guide, aber keine Vera. Publikum und Nora wissen nur, dass das Schild dort liegt. | Nora fragt Emil nach der Guide-Technik. |
+| S4 | Emil demonstriert per Funk, dass der Guide gespeicherte Aufnahmen abspielt; diese konkrete Stimme könnte eine Aufnahme sein, Herkunft unbestätigt. Q2 Teilantwort. | Nora sucht nicht länger allein nach akustischen Hinweisen. |
+| S5 | Nora findet Vera hinter einer verklemmten Lagertür; Vera berichtet, sie habe den Guide nicht benutzt. Q1 beantwortet, Q2 offen. | Beide rufen Emil zum Lager. |
+| S6 | Emil öffnet die Lagertür mit dem zuvor etablierten Werkzeug; alle nutzen den freien Haupteingang, dessen Zugänglichkeit in S2 zusätzlich etabliert werden muss. Q3 praktisch gelöst, Q2 bewusst offen. | Rettung; unheimlicher Nachhall. |
+Dialog S4: NORA: Sie hat gerade meinen Namen gesagt. EMIL: Hast du sie gesehen? NORA: Nein. EMIL: Dann weißt du erst mal nur, dass du ihren Namen für ihre Stimme hältst. [Revision: letzter Satz ist semantisch falsch; korrigiert zu: Dann weißt du erst mal nur, dass es wie ihre Stimme klingt.] NORA: Gut. Ich suche die Räume ab.
+Gegenfassung: S4 vor S1 zeigen. Publikum kennt Aufnahmemöglichkeit, Nora nicht; S1 wird eher dramatische Ironie als Mystery. Nora muss die Information weiterhin in S4 oder einem späteren Gespräch tatsächlich erhalten. Negativkontrolle: S4 streichen und Nora trotzdem Aufnahme als gesicherte Tatsache behandeln – Wissensbruch. S3 streichen ist plausibel, wenn Namensschild keinen späteren Zweck hat; keine Pflicht zum Payoff.
+Qualitative Prüfung: Kausalität und Agency nachvollziehbar unter den genannten Setup-Bedingungen; Dialog nach semantischer Revision klarer; Genrewirkung hypothetisch, Tempo und Laufzeit nicht gemessen. Keine numerische Gesamtbewertung, kein vollständiges 90-Minuten-Drehbuch, keine unabhängige Modellmessung.

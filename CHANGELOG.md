@@ -223,3 +223,6 @@
 
 ## 0.3.71 — 2026-12-08
 - HC-REACT-01: schwarzer Humor als Figurenreaktion, Zielscheibe und Konsequenz; Vergleich dreier Tonlagen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.72 — 2026-12-08
+- F-LONG-08: szenenübergreifende Spannungsfragen und Teilantworten; Originaltest mit Wissensregister und alternativer Enthüllungsfolge. Interne Synthese; Vorgänger-CI 48100558645 erfolgreich.
