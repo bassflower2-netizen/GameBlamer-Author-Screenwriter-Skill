@@ -104,3 +104,6 @@
 
 ## 0.3.31 — 2026-12-08
 - CI-Workflow für Ubuntu/Windows, zehn CLI-Prüfungen mit echten Dateipfaden und Exitcodes, neuer Constraint-Negativtest; alte Exportweiterleitung auf beide legitimen Promptvarianten abgestimmt. Keine neuen Quellen oder Modellläufe.
+
+## 0.3.32 — 2026-12-08
+- CI-Erfolg V0.3.31 bestätigt; lokaler Benchmark-Runner für drei Promptvarianten, feste Seeds, Provenienz und Rohantworten, HTTP-Mock-Test. API-Dokumentation geprüft; keine neue Literatur oder echte Modellantworten.

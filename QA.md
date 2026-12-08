@@ -1,7 +1,7 @@
 # Qualitätssicherung
 
 ## Prüfverfahren
-`node scripts/audit.mjs` (Node.js 18+, keine Abhängigkeiten). Das Skript liest zweiundzwanzig Kerndateien aus dem Checkout, ermittelt vorhandene Dateipfade und prüft Versionsgleichheit, explizit ausgeschriebene Regel-IDs zwischen SKILL und den beiden aktiven Exporten, Weiterleitung des Alt-Exports, 29 nummerierte Zeilen der Forschungsbibliothek und einfache relative Markdown-Links dieser Kerndateien. Sechs Mutationskontrollen müssen jeweils einen absichtlich eingefügten Defekt erkennen. Exit 1 bei Befunden oder fehlgeschlagener Kontrolle. Das Skript ist kein semantischer Drehbuchprüfer; Schrägstrich-Kurzformen von IDs werden nicht expandiert, Linkfragmente und externe URLs werden nicht geprüft, komplexe Markdown-Linksyntax nicht vollständig unterstützt. Gleiche IDs bedeuten nicht gleiche Regelbedeutung.
+`node scripts/audit.mjs` (Node.js 18+, keine Abhängigkeiten). Das Skript liest fünfundzwanzig Kerndateien aus dem Checkout, ermittelt vorhandene Dateipfade und prüft Versionsgleichheit, explizit ausgeschriebene Regel-IDs zwischen SKILL und den beiden aktiven Exporten, Weiterleitung des Alt-Exports, 29 nummerierte Zeilen der Forschungsbibliothek und einfache relative Markdown-Links dieser Kerndateien. Sechs Mutationskontrollen müssen jeweils einen absichtlich eingefügten Defekt erkennen. Exit 1 bei Befunden oder fehlgeschlagener Kontrolle. Das Skript ist kein semantischer Drehbuchprüfer; Schrägstrich-Kurzformen von IDs werden nicht expandiert, Linkfragmente und externe URLs werden nicht geprüft, komplexe Markdown-Linksyntax nicht vollständig unterstützt. Gleiche IDs bedeuten nicht gleiche Regelbedeutung.
 
 ## Umfang der Iteration 0.3.28
 Ausgangsstand: 78b2e909c108fe3cc6628825015da09901bf6e9b. Alt-Export V0.3.4 ersetzt; vier veraltete Leselistenzeilen (11/19/21/23) und widersprüchliche Fortschrittsangaben zur modernen Comedy auf vorhandene Analysedateien abgeglichen. QA-01 und Negativkontrollen ergänzt. Keine neue Fachliteratur gelesen; bestehende Quellenangaben nicht erneut extern validiert. Auch ältere Behauptungen über Lektüre sind durch Dateiexistenz allein nicht bestätigt.
@@ -17,3 +17,6 @@ Kompaktfassung als separate Variante: Version und relative Zeichenlänge geprüf
 
 ## V0.3.31
 Einheitlicher CLI-Test `node scripts/check-all.mjs` mit zehn positiven und negativen Prüfungen, einschließlich tatsächlicher Prozess-Exitcodes und JSON-Dateien. GitHub Actions [Qualitätsworkflow](.github/workflows/quality.yml) für Ubuntu und Windows, nur lesender Token, keine Modellgenerierung. Laufstatus in GitHub Actions prüfen; Workflow-Existenz allein ist kein erfolgreicher Lauf. Kontextvalidator untersagt ungeprüfte neue Constraints; genehmigte Vertragsänderungen getrennt dokumentieren. Keine neue Literatur oder Modellbewertung.
+
+## V0.3.32
+V0.3.31: GitHub Actions Run 48073440381 erfolgreich abgeschlossen. Neuer lokaler Runner mit synthetischem HTTP-Mock in CI. Kein tatsächlicher LM-Studio-Modelllauf durchgeführt. Laufzeit und Tokenfelder werden bei echten Anfragen erfasst, nicht geschätzt. Kontextzusammenstellung bleibt separat offen.

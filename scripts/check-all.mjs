@@ -41,6 +41,7 @@ try {
   writeFileSync(badState, JSON.stringify(state), 'utf8');
   run('new contract rejected', ['scripts/check-context.mjs',before,badState], 1, out => JSON.parse(out).errors.some(e => e.includes('constraint added')));
   run('missing context argument rejected', ['scripts/check-context.mjs',before], 1);
+  run('local benchmark HTTP mock', ['scripts/run-local-benchmark.mjs','--self-test'], 0, out => out.includes('mock checks passed'));
 } finally { rmSync(dir,{recursive:true,force:true}); }
-console.log(failed ? failed + ' CLI checks failed' : '10 CLI checks passed');
+console.log(failed ? failed + ' CLI checks failed' : '11 CLI checks passed');
 if (failed) process.exitCode = 1;
