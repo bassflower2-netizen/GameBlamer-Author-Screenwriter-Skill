@@ -292,3 +292,6 @@
 
 ## 0.3.94 — 2026-12-08
 - F-KING-01/02: situationsbasierte Handlung, Figurenentscheidungen und Alltagsfolgen; Primärquellenanalyse und abgeschlossene Originalgeschichte mit Gegenfassung.
+
+## 0.3.95 — 2026-12-08
+- F-SCOTT-01/02: Schauplatz als Handlungsvoraussetzung, visuelle Information und Priorität der Geschichte; zwei öffentlich sichtbare Interviewauszüge, Originalkurzfilm.
