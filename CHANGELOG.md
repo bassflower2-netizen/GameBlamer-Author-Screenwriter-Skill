@@ -304,3 +304,6 @@
 
 ## 0.3.98 — 2026-12-08
 - D-GROUP-01/02: verteiltes Wissen und kollektive Entscheidungen; vier Quellenabschnitte und Originalsequenz mit Gegenprobe.
+
+## 0.3.99 — 2026-12-08
+- F-TRUBY-01: Handlungsziel, persönliche Entwicklung und Folgen für andere; Interviewanalyse und Originalsequenz.
