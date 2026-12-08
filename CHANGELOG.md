@@ -346,3 +346,6 @@
 
 ## 0.3.112 — 2026-12-08
 - F-TWIST-02: Hinweise mit lokaler Funktion, kausale Rückwärts-/Vorwärtsprüfung und alternative Informationsverteilung. Vier Originalquellenausschnitte, Originalsequenz mit Revision und acht Gegenproben; Exporte synchronisiert. Keine unabhängige Leser-/Modellprüfung.
+
+## 0.3.113 — 2026-12-08
+- F-VISBEAT-01: primäre/sekundäre Handlung, Aufmerksamkeitswechsel, visuelle Exposition und eigenständige Dialogfunktion. Drei abgerufene Original-Webabschnitte; Originalszene mit Revision und zehn Gegenvarianten. Übergabe und Exporte aktualisiert. Keine Spiel-/Publikums- oder Modellprüfung.
