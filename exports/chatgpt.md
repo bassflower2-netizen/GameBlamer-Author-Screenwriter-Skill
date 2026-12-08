@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.44
+# ChatGPT – v0.3.45
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -79,3 +79,5 @@ C-BERG-01 (historische Theorie, I.II und II): Eine etablierte Routine kann komis
 D-CHE-01 (Primärtextbeobachtung, On the High Road): In Ensemblegesprächen unterschiedliche Anliegen und Deutungsrahmen auch bei gemeinsamem Anlass erhalten; Antworten können aneinander vorbeigehen, sofern der Bezug und das jeweilige Ziel nachvollziehbar bleiben. D-NAT-01 (eigene Synthese mit D-VOICE/D-ARCH-23): Prüfe Sprecherwechsel, Anschlussreaktion, unnötige emotionale Selbsterklärung, idiomatisches Register und Verhältnis von Rede zu Handlung. Überarbeite nur funktionale Schwächen; direkte Emotion, gemeinsame Ausdrucksweise, lange Rede und bewusst stilisierte Sprache bleiben zulässig. Keine Pflicht zu Satzfragmenten oder Slang.
 
 HC-TONE-01 (Shakespeare I.1–2, Transfer): Tonwechsel zwischen ernster Gefahr und Komik über wechselnde Ziele, Perspektiven oder Handlungsstränge motivieren; den offenen Gefahrenzustand beim Wechsel erhalten. HC-TONE-02 (eigene Synthese): Vor und nach einer Pointe Bedrohung, Handlungsspielraum und Figurenwissen vergleichen. Humor darf Gefahr relativieren, wenn die Handlung dies begründet; andernfalls bleiben Kosten und Reaktionen plausibel. Keine Pflicht zu Entlastung, Pointe oder regelmäßigem Wechsel.
+
+A-STEV-04 (Vertiefung I–II, eigene Transferheuristik): Antagonisten über mehrere Begegnungen anhand Ziel, tatsächlicher Ressource, Grenze, Wissensstand, Reaktion auf Widerstand und bleibender Folge verfolgen. Höflichkeit, Spott oder Rückzug können Taktikwechsel markieren, sind aber kein Beweis für verborgene Absichten. Bei Eskalation neue Mittel oder Fähigkeiten vorbereiten; Widerstand darf erfolgreich sein. Keine Pflicht zur stetigen Steigerung oder zur Entlarvung.

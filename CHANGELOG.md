@@ -142,3 +142,6 @@
 
 ## 0.3.44 — 2026-12-08
 - HC-TONE-01/02: Tonwechsel und fortbestehende Gefahr, Shakespeare I.1–2; eigener Szenentest.
+
+## 0.3.45 — 2026-12-08
+- A-STEV-04: Antagonistenkontinuität über Begegnungen, Stevenson I–II vertieft; eigener Test.
