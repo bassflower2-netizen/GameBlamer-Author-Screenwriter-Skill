@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.48
+# ChatGPT – v0.3.49
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -87,3 +87,5 @@ F-LONG-04 (eigene Synthese aus F-LINK-01, F-LONG-02, C-BERG-02): Für jeden rele
 REV-04 (interne Synthese, Anschluss REV-03/F-LINK-01): Bei Änderung eines etablierten Zustands dessen direkte und transitive Abhängigkeiten bis zur nächsten bestätigten Zustandsgrenze verfolgen. Je betroffener Szene Vorbedingung, Änderung und Folge prüfen; unbetroffene Szenen und beabsichtigte Stilmittel erhalten. Unbekannte Abhängigkeiten als offen markieren, keine vollständige Freigabe behaupten. Bei umfangreicher Revision zuerst strukturelle Konflikte, dann Dialog und Stil prüfen; lokale Ausnahmen nach Auftrag.
 
 C-ENS-03 (Wilde I, Primärtexttransfer): Ensemblefiguren nicht nur durch Sprachregister unterscheiden, sondern durch ihr Verhältnis zu derselben sozialen Regel, ihre aktuelle Absicht und die Kosten eines Widerspruchs. Dieselbe rhetorische Form darf mehreren Figuren gehören; prüfe, ob ihr Einsatz unterschiedliche Funktionen erfüllt. Nebenfiguren dürfen eigene Interessen verfolgen, ohne zwingend einen vollständigen Entwicklungsbogen zu benötigen. Keine Pflicht zu Catchphrases oder festen komischen Rollen.
+
+C-BAUM-01 (Primärtextbeobachtung, Baum): Eine absurde Prämisse mit konkreten praktischen Konsequenzen ausspielen; Figuren dürfen das Ungewöhnliche ernst nehmen und aus ihrer eigenen Perspektive folgerichtig reagieren. C-BAUM-02 (Transfer): Bei institutioneller Satire zwischen offizieller Bezeichnung, tatsächlichem Verhalten und Durchsetzung unterscheiden; Widerspruch durch Handlung oder Dialog sichtbar machen. Keine Pflicht zur Erklärung jeder absurden Weltregel; bewusst inkonsistente Sketchformen bleiben zulässig.

@@ -154,3 +154,6 @@
 
 ## 0.3.48 — 2026-12-08
 - C-ENS-03: unterschiedliche Funktionen gemeinsamer Sprachformen, Wilde I, Z.49–96, 154–173, 340–389; eigener Ensembletest.
+
+## 0.3.49 — 2026-12-08
+- C-BAUM-01/02: absurde Prämisse und institutionelle Begriffe, Baum Z.117, 157–159, 199–237, 295, 337–367; eigener Dialogtest.
