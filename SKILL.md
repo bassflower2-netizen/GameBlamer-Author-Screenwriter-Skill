@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.99
+# GameBlamer Author & Screenwriter v0.3.100
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -216,3 +216,5 @@ D-FACE-01: Sachkonflikt, beanspruchtes soziales Selbstbild und Reaktionen anwese
 D-GROUP-01: Bei kollektiven Entscheidungen gemeinsames Wissen, individuelles Wissen, Präferenzen, Mitteilung und tatsächliche Aufnahme unterscheiden. Fehlentscheidungen aus plausibler Informationsverteilung und Gesprächsdynamik entwickeln, nicht aus erzwungener Dummheit. Prüfen, warum eine Information nicht genannt, überhört oder anders bewertet wird. D-GROUP-02: Bei Neubewertung zeigen, welche neue Kombination von Informationen eine Alternative eröffnet und wer sie umsetzt. Gruppen dürfen früh richtig entscheiden; keine Pflicht zu Geheimnissen, Konsens oder optimaler Lösung. Transfer aus Hidden-Profile-Forschung; Laborbefunde nicht als universelle Vorhersage realer Krisen behandeln.
 
 F-TRUBY-01: Bei tragenden Figuren konkretes Handlungsziel, persönliche Entwicklungsmöglichkeit und Folgen ihrer Strategien für andere unterscheiden. Hindernisse aus eigenständigen Interessen entwickeln. Prüfen, ob spätere Entscheidungen aus Erfahrungen hervorgehen und zugleich die äußere Handlung verändern. Dialoge aus Ziel, Beziehung, Hintergrund und Werten entwickeln. Keine Pflicht zu moralischem Defizit, einem Hauptgegner, Läuterung oder sieben Strukturstufen; stabile Figuren und episodische Formen zulassen. Transfer aus Trubys Interviews.
+
+Integrierte Schreibprobe: [Die Rückgabe](tests/integrated-horror-comedy-02.md). Bei längeren Geschichten bestehende Regeln gemeinsam an vollständigen Handlungsfolgen prüfen; konkrete Schwächen durch Revision beheben, nicht bloß neue Regeln ergänzen.

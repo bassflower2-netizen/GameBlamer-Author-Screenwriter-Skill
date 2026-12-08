@@ -307,3 +307,6 @@
 
 ## 0.3.99 — 2026-12-08
 - F-TRUBY-01: Handlungsziel, persönliche Entwicklung und Folgen für andere; Interviewanalyse und Originalsequenz.
+
+## 0.3.100 — 2026-12-08
+- Integrierter Originaltest: 15 Szenen Horror-Komödie, Kausalitätsrevision, Dialog- und Kontinuitätsprüfung. Keine neue Literaturbehauptung.
