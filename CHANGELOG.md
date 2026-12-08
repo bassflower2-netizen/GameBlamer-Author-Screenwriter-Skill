@@ -136,3 +136,6 @@
 
 ## 0.3.42 — 2026-12-08
 - Bergson I.II und II: C-BERG-01–03, Routinen und Varianten; eigener Dialogtest, keine Modellmessung.
+
+## 0.3.43 — 2026-12-08
+- Tschechow, On the High Road, Z.132–175, 173–238: D-CHE-01 und D-NAT-01, Ensemblegespräch und Dialogrevision; eigener Test, keine Modellmessung.
