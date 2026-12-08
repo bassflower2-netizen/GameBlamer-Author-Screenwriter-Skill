@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.60
+# GameBlamer Author & Screenwriter v0.3.61
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -150,3 +150,5 @@ D-ENS-04 (Tschechow, On the High Road, Transfer): In Gruppendialogen neben dem S
 D-LONG-01 (Ibsen II/III, Transfer): Bei tragenden Gesprächsmotiven ursprüngliche Bedeutung, Wissensstand je Figur, Erwartung, spätere Prüfung und veränderte Bedeutung festhalten. Ein Payoff kann eine Erwartung widerlegen statt erfüllen. Wiederholung nur bei dramaturgischer Funktion; keine Pflicht zur Auflösung aller Details. D-LONG-02 (Synthese): Bei Revision prüfen, ob spätere Rückbezüge auf tatsächlich etablierte Aussagen oder plausibel erworbenes Wissen beruhen; zwischen Versprechen, Wunsch, Behauptung und objektivem Fakt unterscheiden.
 
 F-LONG-06 (interne Synthese aus F-LONG-01–05, F-HITCH-01/02 und HC-TONE-01/02): Pro Sequenz offene Spannungsfrage, erwartete Konsequenz, verfügbare Optionen, Informationsänderung und emotionalen Nachhall prüfen. Lokale Entlastung darf eine globale Frage offen lassen; wiederholte Bedrohungen müssen nicht lauter werden, sondern können Kosten, Wissen oder Beziehungen verändern. F-LONG-07: Bei Laufzeitrevision redundante Druckphasen und fehlende Erholung prüfen; Intensität nur als qualitative Planungshilfe, keine Zielkurve, keine festen Minuten oder Pflicht zur Eskalation.
+
+F-NONLIN-01 (interne Synthese aus F-MUN-03/04, F-HITCH-01/02 und F-LINK-01): Bei nichtlinearer Erzählung zwei Register führen: Weltchronologie mit Ursachen und Zuständen sowie Präsentationsfolge mit Informationsfreigabe und Perspektive. Jede zentrale Enthüllung gegen beide Register prüfen: Was ist neu für wen, welcher frühere Befund wird umgedeutet, welche Handlung folgt? F-NONLIN-02: Chronologische Gegenfassung als Revisionsprobe; nichtlineare Anordnung behalten, wenn sie eine beabsichtigte Wirkung auf Wissen, Emotion, Thema oder Rhythmus erzielt. Keine Pflicht zu Rückblenden oder überraschender Auflösung. Subjektive Erinnerung nicht als objektiven Beweis behandeln.

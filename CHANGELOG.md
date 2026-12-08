@@ -190,3 +190,6 @@
 
 ## 0.3.60 — 2026-12-08
 - F-LONG-06/07: Spannungsfragen, lokale Entlastung, qualitative Rhythmusprüfung; interne Synthese, 90-Minuten-Sequenztest. Keine neue Primärtextauswertung oder Modellmessung.
+
+## 0.3.61 — 2026-12-08
+- F-NONLIN-01/02: getrennte Chronologie und Präsentationsfolge, Enthüllungsprüfung, chronologische Gegenprobe; interne Synthese und originaler Vergleichstest. Keine neue Quellenlektüre oder Modellmessung.
