@@ -139,3 +139,6 @@
 
 ## 0.3.43 — 2026-12-08
 - Tschechow, On the High Road, Z.132–175, 173–238: D-CHE-01 und D-NAT-01, Ensemblegespräch und Dialogrevision; eigener Test, keine Modellmessung.
+
+## 0.3.44 — 2026-12-08
+- HC-TONE-01/02: Tonwechsel und fortbestehende Gefahr, Shakespeare I.1–2; eigener Szenentest.

@@ -1,8 +1,17 @@
 # T-HC-TONE-01
-Prämisse: Zwei erwachsene Nachtwachen in einer Werkstatt entdecken eine scheinbare Gestalt; eine reale unbekannte Gefahr bleibt. Ton: Horror-Comedy.
+Prämisse: Zwei Bühnenarbeiter sind eingeschlossen; ein unbekanntes Wesen rüttelt an der Tür. Ein Notruf ist möglich.
 
-Vorher: Eine Gestalt steht im Dunkeln. OLE: Ein Monster! NORA: Haha, nur ein Mantel. Beide lachen. Plötzlich ist ein Monster da. Sie rennen.
+## Vorher
+A: Das Monster kommt! B: Vielleicht will es Eintrittskarten. Beide lachen und vergessen die Tür. Schnitt: Sie sind draußen.
 
-Nachher: INT. WERKSTATT – NACHT. Nora zeigt auf frische Kratzspuren an der verriegelten Hintertür. Ole hebt einen Besen. Im Licht seiner Lampe steht eine reglose Gestalt. OLE: Bleib hinter mir. Er stößt mit dem Besen dagegen. Ein leerer Overall fällt vom Kleiderständer und legt sich über seinen Kopf. NORA: Soll ich hinter dir bleiben oder dich aufhängen? Ole zieht den Overall herunter. OLE: Kein Wort davon. Ein Kratzen ertönt erneut hinter der Hintertür. Nora zeigt auf den sich bewegenden Riegel. Ole legt den Besen quer vor die Tür, ohne sie zu öffnen. NORA: Lass das. Wir gehen vorne raus. Ole folgt ihr zum freien Vorderausgang; Nora ruft Hilfe. Die Hintertür bleibt geschlossen, der Riegel bewegt sich weiter.
+## Nachher
+A stemmt sich gegen die Tür. B zieht das Telefon aus der Tasche.
+B: Empfang? Wir brauchen Hilfe. Hinterbühne.
+STIMME: Haben Sie eine Raumnummer?
+B schaut auf das Schild neben der bebenden Tür.
+B: Ja. Wenn die Tür noch fünf Sekunden hält.
+A: Lies vor, verdammt!
+B nennt die Nummer. Die Stimme kündigt Hilfe an. A rutscht einen Schritt zurück, B steckt das Telefon ein und hilft ihm, die Tür zuzuhalten.
 
-Zustände: Overall am Ständer → über Ole → abgenommen; Hintertür geschlossen, Riegel bewegt sich; Vorderausgang frei; Gefahr nicht identifiziert. Ole wechselt von demonstrativem Mut zu Kooperation. Nora reagiert trocken, dann sachlich. Gegenprobe: Wenn die Kratzspuren fehlen, wirkt erneute Gefahr eher wie ein unmotivierter Sprung. Wenn beide Türen sicher sind, kann die Szene auch rein komisch enden. Selbstevaluation: Kausalität 1→2, Agency 1→2, Dialog 0→2, Genrewirkung 1→1 (Wirkung ungetestet), Tempo 1→2, Originalität 2→2, Kontinuität 1→2, Medienpassung 2→2. Summe 9→15/16. Besen ist kein verlässliches Sicherungsmittel; Handlung zeigt Oles improvisierten Versuch, nicht erfolgreiche Verriegelung. Keine unabhängigen Tests.
+## Rubrik v1, Selbstevaluation
+Kausalität 0→2; Agency 1→2; Dialog 1→2; Genre 1→2; Tempo 2→1; Originalität 1→1; Kontinuität 0→2; Medienpassung 1→2. Summe 7→14. Zweite Fassung länger; keine Spielprobe oder Modellmessung. Hilfe angekündigt, nicht eingetroffen; Gefahr bleibt offen. Gegenprobe: Bei reinem Slapstick könnte die Bedrohung bewusst entlarvt werden. Telefonverbindung und Raumkennzeichnung müssen plausibel sein.
