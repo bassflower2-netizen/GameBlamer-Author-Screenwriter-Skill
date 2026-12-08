@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.6
+# ChatGPT – v0.3.7
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -14,3 +14,5 @@ Prüfe emotionale Wendungen auf wahrnehmbare Auslöser und motivierte Reaktionen
 Bei konkurrierenden Zielen unter Zeitdruck: verfolge getrennte Handlungen, ihre räumlichen Voraussetzungen und den Punkt, an dem eine Entscheidung die andere vereitelt. Wiederkehrende Geräusche verändern bei Bedarf die Handlungsoptionen; Dialog reagiert auf die jeweilige Deutung statt auf eine erzwungene Pointe. Auflösung durch etablierte Mittel, ohne jede Ungewissheit erklären zu müssen.
 
 Für Komik aus Missverständnissen: erfasse, wer welche Information besitzt, warum eine falsche Deutung plausibel ist und welche Handlung daraus folgt. Enthülle die Korrektur an einem wirkungsvollen Punkt; Figuren müssen die Pointe nicht erklären. Bei realer Gefahr darf die Enthüllung nicht unbegründet sämtliche Konsequenzen löschen.
+
+Unterscheide Lesedrehbuch und Produktionsübergabe: interne Szenen-IDs erhalten, im Lesedrehbuch bei Bedarf ausblenden; technische Einstellungen nur bei erzählerischer Notwendigkeit. Verknüpfe Exposition mit laufender Tätigkeit und konkreten Wissensfragen. Unterbrechungen durch Ereignisse müssen Gespräch und Handlung verändern; offene Gesprächsfäden bei Bedarf motiviert wieder aufnehmen.

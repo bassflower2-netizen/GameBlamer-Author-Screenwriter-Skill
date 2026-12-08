@@ -17,3 +17,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - J3-01: Bei Zielkonflikten auf unterschiedliche Deutung desselben Signals reagieren; kurze Aufforderungen und Verweigerungen können unter Druck natürlicher sein als Erklärungen. Humor nur aus plausibler Haltung, nicht als Pflicht. [Test](../tests/jacobs-iii-01.md).
 
 - C-SAKI-01: Bei Missverständnissen jede Replik aus dem lokalen Wissensstand und Gesprächsziel ableiten; keine künstliche Dummheit oder grundlose Verweigerung einer naheliegenden Klärung. [Analyse](../research/analyses/saki-open-window.md).
+
+- N-02 (Cretton, einzelne Drehbuchbeobachtung; Anschluss an E-ARCH-01): Ein neuer Mitarbeiter oder anderer glaubwürdiger Wissensbedarf erlaubt direkte Erklärung. Einwände, parallele Aufgaben und Unterbrechungen verändern Gesprächsverlauf; nicht jede Replik muss knapp sein. [Test](../tests/nicholl-01.md).
