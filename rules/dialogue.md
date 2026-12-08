@@ -9,3 +9,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - D-RUD-01: Wiederholte Gesprächsmuster variieren durch neue Information, Einwand oder Konsequenz. In Gruppendialogen jedem Beitrag eine konkrete Rolle geben; Schweigen und Reaktion sind gültige Beiträge. HC-RUD-01: fantastische Regeln in Forderung, Versuch, Einwand und Konsequenz erfahrbar machen. [Quelle](../research/analyses/ruddigore-act-ii.md), [Test](../tests/ensemble-chorus-01.md).
 
 - D-HOF-01 / D-LER-01: eine Figur kann Angst anerkennen, ohne die Erklärung zu teilen. Unterscheide eigene Beobachtung, Bericht, Vermutung und Prüfung; Anschlussfragen müssen auf dem jeweiligen Wissensstand beruhen. [Hoffmann](../research/analyses/hoffmann-sandmann-letters.md), [Leroux](../research/analyses/leroux-phantom-chapter1.md), [Test](../tests/subjective-horror-01.md).
+
+- E-ARCH-01 (Archer und Jacobs): Hintergrundinformation an einen glaubwürdigen Gesprächsanlass binden. Kurze direkte Erklärung zulassen, wenn künstlicher Konflikt schlechter wäre. [Analyse](../research/analyses/archer-exposition-vii.md).

@@ -1,0 +1,11 @@
+# R-ARCHER-VII — Exposition und Einstieg
+William Archer (1856–1924), Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865, Dover-Edition mit späterer Einleitung von John Gassner. https://www.gutenberg.org/files/10865/10865-h/10865-h.htm — Abruf 2026-12-08. Kapitel VII, Webzeilen 489–570 vollständig gelesen; keine übrigen Kapitel als gelesen verbucht. Englischer Originaltext Archers nach §64 UrhG gemeinfrei; spätere Einleitung nicht ausgewertet, deren Rechte nicht als abgelaufen angenommen. Keine Textübernahme.
+## Beobachtungen
+- Archer vergleicht ruhige und konfliktreiche Einstiege, ohne einen grundsätzlich vorzuziehen (489–531). Vorgeschichte kann unmittelbar gezeigt oder rückblickend vermittelt werden.
+- Seine Analyse von Pinero (532–544) akzeptiert glaubwürdig motivierte Informationsgespräche, auch wenn sie nicht maximal sparsam sind. Eine künstliche Begründung für eine offensichtlich konstruierte Frage kann störender sein als die Frage selbst.
+- Bei der Wahl des Einstiegs (545–552) empfiehlt er, den Fokus auf die relevante Handlung und ihre Figuren zu legen, statt eine eigenständige Vorgeschichte ohne späteren Anschluss auszuspielen.
+- Bei längerer Exposition (553–562) soll das Interesse am Gegenstand bereits geweckt sein. Eine noch nicht erschienene Hauptfigur kann gerade durch die Erwartung ihrer Ankunft interessant werden.
+## Transfer
+E-ARCH-01: Für notwendige Hintergrundinformationen prüfen: Warum jetzt? Wer braucht sie? Welche Entscheidung oder Beziehung verändert sich? Falls keine organische Dramatisierung sinnvoll ist, kurze direkte Information zulassen. Das motivierte Informationsgespräch ist auch durch Jacobs gestützt (R-JACOBS-1902-I-II).
+E-ARCH-02: Einstieg alternativ als gegenwärtige Handlung oder Vorgeschichte planen; wähle nach Fokus und Wirkung, nicht nach Pflicht zum späten Einstieg. Vor längerer Erklärung eine verständliche Frage oder Beziehung etablieren.
+Grenzen: historische Bühnenkonventionen, keine moderne Filmstudie. Archers Aussagen über verspätete Theaterbesucher (563–570) sind nicht auf Film zu übertragen. Gegenbeispiele: bewusst ruhiger Prolog, dokumentarische Erklärung, längere intime Aussprache. Keine unabhängige Validierung. Test: ../../tests/exposition-01.md.

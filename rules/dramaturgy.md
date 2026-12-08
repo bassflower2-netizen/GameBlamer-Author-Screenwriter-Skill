@@ -5,3 +5,5 @@ Status: allgemeine Arbeitsannahmen, außer S-01 (R-JACOBS-1902-I-II).
 - Spannung durch offene Fragen, zunehmende Kosten und verständliche Optionen. Variation zwischen Druck, Ruhe und Nachwirkung.
 - S-01 (R-JACOBS-1902-I-II, einfach belegt): ein markantes konkretes Setup darf später eine neue Bedeutung erhalten. Etabliere es natürlich; Payoff folgt nachvollziehbar. Kein Zwang, jede Requisite zum Hinweis zu machen.
 - Prüfe Dauer anhand Handlung, Dialogtempo, Pausen und Übergängen; keine reine Wortzahlformel.
+
+- E-ARCH-02 (Archer, einzelne Fachquelle): Einstieg nach Fokus und Wirkung wählen; vor längerer Exposition Interesse an einer Frage oder Beziehung wecken. Prolog und ruhiger Einstieg bleiben legitime Optionen. [Analyse](../research/analyses/archer-exposition-vii.md), [Test](../tests/exposition-01.md).

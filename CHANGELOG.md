@@ -1,4 +1,6 @@
 # Änderungen
+## 0.3.3 — 2026-12-08
+- Archer Kapitel VII vollständig ausgewertet; E-ARCH-01/02 zu Exposition und Einstieg, Vergleichstest T-EXPOSITION-01, Exporte synchronisiert. Keine unabhängigen Modelltests.
 ## 0.3.2 — 2026-12-08
 - Hoffmann: erste zwei Briefe (Originaltext); Leroux: Kapitel I Anfang bis Todesnachricht (historische englische Übersetzung).
 - H-HOF-01, D-HOF-01, K-HOF-01, D-LER-01, H-LER-01, HC-LER-01; optionales Modul subjektiver Horror; Wissens- und Ebenenprüfung.
