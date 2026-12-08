@@ -259,3 +259,6 @@
 
 ## 0.3.83 — 2026-12-08
 - F-ENS-01: Ensembleentscheidungen und gegenseitige Abhängigkeiten; Originaltest mit fünf Figuren. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.84 — 2026-12-08
+- C-SAT-01: institutionelle Satire über Werte, Anreize und Konsequenzen; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
