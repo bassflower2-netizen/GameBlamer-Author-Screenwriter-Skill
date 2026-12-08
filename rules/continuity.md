@@ -1,0 +1,2 @@
+# Weltenbau und Kontinuität
+Arbeitsannahmen. Definiere Weltregeln, Ressourcen, Grenzen, Ausnahmen und ihren Preis. Führe pro Szene Zeit, Ort, Figurenposition, Gegenstände/Eigentümer, Verletzungen, Wissen, Ziel, offene Fragen und Beziehungen als Anfangs-/Endzustand. Prüfe jeden Übergang; Veränderungen benötigen sichtbare Handlung oder verständlich markierten Zeitsprung. Kein Gegenstand, Ortswechsel oder Wissen aus dem Nichts. Absichtliche Unzuverlässigkeit von versehentlicher Inkonsistenz trennen.

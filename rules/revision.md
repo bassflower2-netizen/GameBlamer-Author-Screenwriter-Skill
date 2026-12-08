@@ -1,0 +1,2 @@
+# Überarbeitung
+Arbeitsannahmen. 1. Kausalität und Handlungsbogen. 2. Ziele, Motivation, Wissen. 3. Dialog lautlesend prüfen, redundante Exposition und erzwungene Witze entfernen. 4. Genre-Wirkung und Tempo. 5. Raum/Zeit/Objekte/Zustandsübergänge. 6. Medienpassung und Produktionsübergabe. Nutze tests/rubric.md; revidiere 0-Wertungen, dokumentiere Ausnahmen. Originalität gegen zu konkrete Übernahme aus Vorlagen prüfen.

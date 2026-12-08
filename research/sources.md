@@ -1,5 +1,9 @@
 # Quellenregister
-| ID | Quelle | Zugriff | Umfang | Status |
+| ID | Werk / Ausgabe | Zugriff und Rechte | Umfang | Stand |
 |---|---|---|---|---|
-| R0001 | Edgar Allan Poe, The Tell-Tale Heart, Pioneer (1843), S. 29–31, https://eapoe.org/works/tales/thearta.htm | 2026-12-08, frei zugänglicher Originaltext, gemeinfrei | gesamte Erzählung, ohne moderne redaktionelle Anmerkungen | analysiert: [R0001](analyses/0001-poe-tell-tale-heart.md) |
-Weitere geplante Recherche: gemeinfreie Bühnenkomödien, offizielle Drehbuchbeispiele, Lehrmaterial zur Dialogführung. Noch nicht analysiert.
+| R0001 | Edgar Allan Poe, The Tell-Tale Heart, Pioneer (1843), S. 29–31, https://eapoe.org/works/tales/thearta.htm | frei zugänglich, gemeinfreier Originaltext | gesamte Erzählung, ohne moderne redaktionelle Anmerkungen | 2026-12-08, [R0001](analyses/0001-poe-tell-tale-heart.md) |
+| R0002 | W. W. Jacobs (1863–1943), The Monkey's Paw (1902), Project Gutenberg #12122, englischer Text, aktualisiert 2024-10-28 | [Original](https://www.gutenberg.org/cache/epub/12122/pg12122-images.html), [Metadaten](https://www.gutenberg.org/ebooks/12122?msg=welcome_stranger); frei zugänglich, Originaltext nach allgemeiner Schutzfrist in Deutschland gemeinfrei; keine moderne Übersetzung/Illustration übernommen. [§64 UrhG](https://www.gesetze-im-internet.de/urhg/__64.html). | Teile I–II vollständig, III offen | 2026-12-08, [Analyse](analyses/R0002-jacobs.md) |
+## Arbeitsvorrat
+- Nächste Iteration: Comedy und Dialog, z.B. Oscar Wilde, The Importance of Being Earnest, Akt I, englische Originalausgabe; Zugang und Rechte zuerst prüfen.
+- Danach: offiziell zugängliches professionelles Drehbuch; Analyse der Szenenüberschriften, Handlungszeilen und Dialogökonomie.
+- R0002 Teil III später für Payoff und akustische Spannung untersuchen.

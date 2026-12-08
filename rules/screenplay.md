@@ -1,0 +1,3 @@
+# Szenen und Medien
+Arbeitsannahmen. Drehbuch: Szenen-ID, INT./EXT., Ort, Tageszeit; beobachtbare Handlung im Präsens, Sprecher, Dialog. Nur notwendige Regiehinweise. Keine unfilmbaren Gedanken als sichtbare Aktion; übersetze sie in Verhalten, Bild, Ton oder gezielt motiviertes Voice-over. Für Roman: Perspektive, Innensicht und Erzählstimme bewusst wählen. Für Hörbuch: akustische Orientierung, unterscheidbare Stimmen und verständliche Referenten; keine ausschließlich visuell vermittelte Schlüsselinformation ohne erzählerische Lösung.
+Übergabe separat: Szene-ID, Ort/Zeit, Cast, Handlung, Dialog, Requisiten, Ein-/Ausgangszustand, Übergang. Keine Clip- oder Generatorregeln. H3 Director entscheidet technische Umsetzung.

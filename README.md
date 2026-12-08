@@ -1,0 +1,2 @@
+# GameBlamer Author & Screenwriter
+Modellunabhängiger deutscher Autoren-Skill, Version 0.2.0. Einstieg: [SKILL.md](SKILL.md). Für ChatGPT: [Export](exports/chatgpt.md); für LM Studio: [System-Prompt](exports/lm-studio.txt). Module in rules/, Quellen in research/, Bewertungsfälle in tests/. Keine Modellgewichte oder Trainingsdatenbank. Keine Kopie von Büchern. Jeder Forschungszyklus dokumentiert tatsächlich gelesene Abschnitte, Regelstatus, originale Tests und überprüfbare Änderungen.
