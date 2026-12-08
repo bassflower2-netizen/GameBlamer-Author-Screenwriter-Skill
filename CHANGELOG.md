@@ -77,3 +77,6 @@
 
 ## 0.3.22 — 2026-12-08
 - Colman, The Water-Fiends: C-DARK-01 und C-DARK-02 (interne Synthese), Humorprofil und originärer Test.
+
+## 0.3.23 — 2026-12-08
+- Shakespeare, Sommernachtstraum I.2: C-BANTER-01 und C-BANTER-02 (eigene Synthese), originärer Dialogtest.

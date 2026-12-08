@@ -35,3 +35,6 @@
 
 ### R-COLMAN-WATER
 George Colman the Younger, Broad Grins, 8. Auflage, H. G. Bohn, London 1839; Gutenberg #25426, 11.05.2008, https://www.gutenberg.org/files/25426/25426-h/25426-h.htm, Abruf 08.12.2026. Autor †1836, Original gemeinfrei in Deutschland; Illustrationen nicht ausgewertet. The Water-Fiends, Zeilen 319–606; Rahmen 193–314. [Analyse](analyses/colman-water-fiends.md).
+
+### R-SHAKESPEARE-MIDSUMMER-I2
+William Shakespeare, A Midsummer Night’s Dream, Gutenberg #1514, https://www.gutenberg.org/files/1514/1514-h/1514-h.htm, englische HTML-Ausgabe, Druckvorlage nicht verifiziert; Abruf 08.12.2026. Original gemeinfrei in Deutschland (†1616). Akt I Szene 2, Zeilen 398–526. [Analyse](analyses/shakespeare-midsummer-i2.md).
