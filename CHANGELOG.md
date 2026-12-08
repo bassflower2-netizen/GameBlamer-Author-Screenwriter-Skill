@@ -238,3 +238,6 @@
 
 ## 0.3.76 — 2026-12-08
 - F-MUN-05: Figurenemotion und Zuschaueremotion getrennt planen; Primärtextlektüre Münsterberg VI und Originaltest.
+
+## 0.3.77 — 2026-12-08
+- F-DUAL-01: parallele Bild- und Dialogfunktion, Quellenlektüre Münsterberg II und Originaltest.

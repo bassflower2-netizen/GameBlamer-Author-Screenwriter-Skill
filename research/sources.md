@@ -107,3 +107,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Oscar Wilde, The Importance of Being Earnest, Akt I, Z.106–195, 295–331, 359–420 der Webansicht, https://www.gutenberg.org/files/844/844-h/844-h.htm, abgerufen 2026-12-08. Englischer Originaltext, Autor gest. 1900, in Deutschland gemeinfrei; keine moderne Übersetzung. [Analyse](analyses/wilde-latent-dialogue.md).
 
 - Münsterberg, Hugo: The Photoplay (1916), D. Appleton, Gutenberg #15383, https://www.gutenberg.org/files/15383/15383-h/15383-h.htm ; Zugriff 2026-12-08, Kapitel VI Z.409–423, 441–452. Originalautor gestorben 1916, reguläre deutsche Schutzfrist abgelaufen; keine moderne Übersetzung übernommen. Historische Theorie, keine aktuelle empirische Bestätigung. [Analyse](analyses/munsterberg-emotional-contrast.md).
+
+- Münsterberg, Hugo: The Photoplay (1916), D. Appleton, Gutenberg #15383, https://www.gutenberg.org/files/15383/15383-h/15383-h.htm ; Zugriff 2026-12-08, Kapitel II Z.151–162, insbesondere 157–162. Historischer Originaltext, Autor †1916, reguläre deutsche Schutzfrist abgelaufen. [Analyse](analyses/munsterberg-parallel-dialogue.md).
