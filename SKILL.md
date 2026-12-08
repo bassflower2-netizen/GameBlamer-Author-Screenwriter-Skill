@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.92
+# GameBlamer Author & Screenwriter v0.3.93
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -202,3 +202,5 @@ A-PERSONA-01 (interne Synthese aus A-STEV-03/04, HC-ANT-01/02 und D-STATUS-01): 
 F-ACT-01 (interne Synthese aus F-LINK-01, F-ARC-01 und A-STEV-04): Actionsequenzen nach Ziel, räumlicher Ausgangslage, Hindernis, Entscheidung, sichtbarer Zustandsänderung und Folge entwickeln. Bei wechselnden Perspektiven relevante Positionen, Zugänge, Gegenstände und Fähigkeiten erhalten; nicht jede Bewegung einzeln beschreiben. Wendepunkte aus Entscheidungen oder vorbereiteten Umständen statt beliebiger neuer Fähigkeiten ableiten. Gegenprobe: Spektakel kürzen und prüfen, ob Konflikt, Orientierung und emotionale Folge erhalten bleiben. Keine Pflicht zu Kampf, schneller Montage oder stetiger Eskalation; keine Generatorparameter.
 
 D-SOC-01 (Transfer aus OpenStax Psychology 12.1 und Cooney/Wheatley 2025, Conversation, Turn-taking): Figurenverhalten aus Persönlichkeit UND konkreter Situation entwickeln; Beziehung, Rolle, Publikum, Ziel, wahrgenommenes Risiko und verfügbare Optionen berücksichtigen. Gesprächswechsel, Zuhörerfeedback und Unterbrechungen flexibel gestalten. Dieselbe Figur in zwei sozialen Situationen vergleichen; keine universelle Reaktion aus Persönlichkeit oder Emotion ableiten. Empirische Beschreibung ist keine verbindliche Dialogformel.
+
+D-REPAIR-01: Verständigungsprobleme aus tatsächlichem Wissensstand, Aufmerksamkeit, Mehrdeutigkeit oder Hörbedingungen entwickeln. Figuren können allgemein nachfragen, gezielt eine fehlende Information erfragen oder eine eigene Deutung bestätigen lassen. Antwort und spätere Handlung müssen zum tatsächlich geklärten Inhalt passen. Bewusstes Ausweichen von echtem Missverständnis unterscheiden; keine künstlichen Rückfragen oder empirischen Gesprächshäufigkeiten als Drehbuchvorgabe. Quelle: Dingemanse et al. 2015, dramaturgische Übertragung.

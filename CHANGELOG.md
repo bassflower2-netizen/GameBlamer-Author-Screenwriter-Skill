@@ -286,3 +286,6 @@
 
 ## 0.3.92 — 2026-12-08
 - Nutzerpriorität: Schreibqualität vor technischer Optimierung. D-SOC-01, wissenschaftliche Gesprächsforschung und neue Forschungsagenda King/Scott.
+
+## 0.3.93 — 2026-12-08
+- D-REPAIR-01: empirisch informierte Gesprächsklärung und kausale Folgen; Originalsequenz mit drei Szenen.
