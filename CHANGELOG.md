@@ -41,3 +41,6 @@
 
 ## 0.3.10 — 2026-12-08
 - Myers/Roach: Interviewauszüge und zeitgenössische Kritik; C-MY-01/02/03, T-MY-01. Keine vollständige Filmsichtung.
+
+## 0.3.11 — 2026-12-08
+- Cohen: Interviewabschnitte zu Figurenreaktionen, Satirezielen und Ethik; C-COH-01/02 als vorläufige Transferhypothesen, T-COH-01 mit Gegenprobe. Keine Filmsichtung.

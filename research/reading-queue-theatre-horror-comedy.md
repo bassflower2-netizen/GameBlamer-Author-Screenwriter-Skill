@@ -45,3 +45,5 @@ Status: priorisiert, noch nicht ausgewertet. Nur rechtmäßig zugängliche Origi
 Fortschritt moderne Komik: Argument Clinic (Monty Python) anhand akademischen Textauszugs und BFI-Kommentar analysiert; Aufführung nicht geprüft. Austin Powers und Borat weiterhin offen.
 
 Austin Powers: erste Auswertung öffentlich indexierter Interview- und Kritikauszüge abgeschlossen; vollständige Interviews und Filmsichtung offen. Borat als nächste moderne Comedy-Referenz.
+
+Borat: erste Interviewabschnitte ausgewertet (Cohen, 2021/2026); direkte Filmanalyse offen. Nächste Iteration: bisherige Comedy-Regeln mit mehrszenigem Running-Gag-Test und Gegenbeispielen prüfen.

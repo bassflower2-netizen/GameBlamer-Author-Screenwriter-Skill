@@ -25,3 +25,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - C-PY-02: Auch absurde Dialoge brauchen lokale Gesprächslogik; wiederholte Einwände können ihre Funktion ändern, etwa von Klärung zu Statuskampf. Nicht jede Figur liefert Pointen. [Test](../tests/python-01.md).
 
 - C-MY-02: Doppeldeutige Repliken aus Figurenabsicht und Kontext entwickeln; Gegenfigur darf sachlich korrigieren oder Grenzen setzen. Keine Pflicht zu sexuellen Anspielungen.
+
+- C-COH-01: Bei Normkonflikten auch Schweigen, sachliche Korrektur, Hilfe, Themenwechsel oder Abbruch zulassen. Reaktionen verändern die nächste Replik; keine erzwungene Zustimmung für eine Pointe.
