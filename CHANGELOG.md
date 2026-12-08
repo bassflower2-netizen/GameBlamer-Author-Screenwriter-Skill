@@ -220,3 +220,6 @@
 
 ## 0.3.70 — 2026-12-08
 - D-THREAT-01: implizite Bedrohung, harmlose Gegenlesart und Figurenoptionen. Interne Synthese, Originaltest. Vorgänger-CI 48099370848 erfolgreich.
+
+## 0.3.71 — 2026-12-08
+- HC-REACT-01: schwarzer Humor als Figurenreaktion, Zielscheibe und Konsequenz; Vergleich dreier Tonlagen. Interne Synthese, keine neue Quellenlektüre.

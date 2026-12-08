@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.70
+# GameBlamer Author & Screenwriter v0.3.71
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -164,3 +164,5 @@ D-LATENT-02 (eigene Synthese aus D-LATENT-01, D-TURN-01 und D-DUEL-01): Bei län
 D-MONO-01 (interne Synthese aus D-ANE-02, D-VOICE-04 und D-SUSP-02): Einen längeren Redebeitrag als Handlung gegenüber einem konkreten Adressaten entwerfen. Prüfe Anlass, gewünschte Reaktion, persönliche Argumentation und tatsächliche Zuhörerreaktion; der Sprecher kann seine Strategie während der Rede anpassen. Eine Erinnerung oder Anekdote darf auch Beziehung oder Selbstbild offenbaren, ohne versteckten Hinweis. Gegenprobe: kürzere Rede oder beobachtbare Handlung; keine Pflicht zu Unterbrechungen, Pointen oder Monologen.
 
 D-THREAT-01 (interne Synthese aus D-STEV-05, F-HITCH-01 und D-DUEL-01): Implizite Bedrohung durch etablierte Konsequenz, glaubwürdige Abhängigkeit und beobachtbare Reaktion vermitteln. Trenne tatsächliche Fähigkeit des Gegenübers, subjektive Befürchtung und Publikumswissen. Höflichkeit allein ist kein Gefahrensignal; prüfe eine harmlose Lesart und ob der Kontext die bedrohliche Lesart trägt. Betroffene Figuren behalten plausible Handlungsoptionen; keine Pflicht zu ominöser Körpersprache, Drohsätzen oder Eskalation.
+
+HC-REACT-01 (interne Synthese aus HC-TONE-01/02 und C-ENS-03): Schwarzen Humor in Gefahrenszenen nach Zielscheibe, Figurenperspektive und tatsächlicher Konsequenz prüfen. Eine komische Reaktion kann Bewältigung, Verdrängung oder soziale Reibung zeigen; andere Figuren dürfen sie ablehnen oder ignorieren. Bedrohungszustand und Handlungsoptionen bleiben nachvollziehbar. Vergleiche eine ernste Fassung und eine Fassung mit Humor; keine Pflicht zu Pointen, Zynismus oder ununterbrochener Bedrohung.
