@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "projectId": "archive-example",
+  "revision": 2,
+  "acceptedScenes": [
+    "S01",
+    "S02"
+  ],
+  "records": {
+    "contract-medium": {
+      "type": "constraint",
+      "value": "Horror-Comedy, deutsch; Ursprung der Stimme bleibt offen."
+    },
+    "ada-position": {
+      "type": "character",
+      "value": "Ada im Flur neben Ben."
+    },
+    "ben-position": {
+      "type": "character",
+      "value": "Ben im Flur neben Ada."
+    },
+    "key": {
+      "type": "prop",
+      "value": "Einziger Flurtürschlüssel in Bens Hand."
+    },
+    "ben-knowledge": {
+      "type": "knowledge",
+      "value": "Ben weiß durch Adas Bericht, dass sie ihren Namen gehört hat."
+    },
+    "voice": {
+      "type": "world",
+      "value": "Stimme im Archiv hörbar, Ursache ungeklärt."
+    },
+    "thread-voice": {
+      "type": "thread",
+      "value": "Offen: Ursprung der Stimme."
+    },
+    "door": {
+      "type": "world",
+      "value": "Flurtür nach gemeinsamem Durchgang geschlossen, nicht als abgeschlossen behauptet."
+    }
+  },
+  "changes": [
+    {
+      "recordId": "ada-position",
+      "sceneId": "S02",
+      "evidence": "Ada und Ben treten in den Flur."
+    },
+    {
+      "recordId": "ben-position",
+      "sceneId": "S02",
+      "evidence": "Ada und Ben treten in den Flur."
+    },
+    {
+      "recordId": "key",
+      "sceneId": "S02",
+      "evidence": "Ada reicht Ben den Schlüssel; Ben öffnet die Flurtür."
+    },
+    {
+      "recordId": "ben-knowledge",
+      "sceneId": "S02",
+      "evidence": "Ada sagt Ben: Ich hab meinen Namen gehört."
+    },
+    {
+      "recordId": "door",
+      "sceneId": "S02",
+      "evidence": "Ben zieht die Tür hinter beiden zu."
+    }
+  ]
+}

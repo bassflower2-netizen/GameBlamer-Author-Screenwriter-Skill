@@ -9,3 +9,6 @@ Sechs eigenständige deutsche Aufgaben in [suite.json](suite.json), je vier prü
 6. `node scripts/benchmark.mjs self-test` prüft die Bewertungslogik an künstlichen Daten. Keine semantische Prüfung der Texte; der Mensch beurteilt Belege. Keine automatische LM-Studio-Verbindung. Neue Suite-Version bei Änderung von Aufgabe, Kriterien oder N/A-Regeln; frühere Ergebnisse nicht direkt mischen.
 ## Fairness
 Nicht nur schwache absichtlich fehlerhafte Texte als Baseline verwenden. Modelloutputs unverändert vergleichen. Keine echten Projektfiguren, kein H3-Prompting, keine vorgeschriebene Stilkopie. Zusätzliche unveröffentlichte Aufgaben und unabhängige Bewertende erforderlich, bevor belastbare Aussagen über allgemeine Autorenleistung gemacht werden.
+
+## Vergleich der Exportvarianten
+Vollfassung und [Kompaktfassung](../exports/lm-studio-compact.txt) als getrennte Versuchsgruppen führen; `condition` bleibt `skill`, `settings` muss Exportpfad, Commit und tatsächliche Promptvariante enthalten. Beide Varianten nicht zusammen laden. Kontextübergabe nur in einer zusätzlichen Mehrschritt-Testreihe prüfen, nicht still in Benchmark 1.0 einführen. Zeichenreduktion allein belegt keine Token- oder Qualitätsverbesserung.

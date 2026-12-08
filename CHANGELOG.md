@@ -98,3 +98,6 @@
 
 ## 0.3.29 — 2026-12-08
 - Benchmark 1.0: sechs deutsche Aufgaben, 24 Auftragschecks, Rubrik /94, reproduzierbares Vergleichsprotokoll, JSON-Auswertung und sieben synthetische Kontrollen. Keine neuen Quellen oder Modellläufe.
+
+## 0.3.30 — 2026-12-08
+- Optionaler kompakter LM-Studio-Export bei unveränderter ausführlicher Referenz; CTX-01, Kontextübergabe mit stabilen IDs und prüfbaren Zustandsänderungen, synthetische Strukturtests. Keine neuen Quellen oder Modellläufe.

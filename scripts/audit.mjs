@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 function audit(files,allPaths){
  const errors=[];const add=(code,path,detail)=>errors.push({code,path,detail});
- const required=["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md","benchmarks/README.md","benchmarks/suite.json","benchmarks/results-example.json","scripts/benchmark.mjs"];
+ const required=["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md","benchmarks/README.md","benchmarks/suite.json","benchmarks/results-example.json","scripts/benchmark.mjs","exports/lm-studio-compact.txt","workflows/context-handoff.md","workflows/examples/state-before.json","workflows/examples/state-after.json","scripts/check-context.mjs"];
  for(const path of required)if(typeof files[path]!=="string")add("MISSING",path,"required file");
  const s=files["SKILL.md"]||"",v=s.match(/^# GameBlamer Author & Screenwriter v(\d+\.\d+\.\d+)$/m)?.[1];
  if(!v)add("VERSION","SKILL.md","no version heading");
@@ -12,6 +12,7 @@ function audit(files,allPaths){
  const ids=x=>new Set((x||"").match(/\b[A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)*-\d{2}\b/g)||[]);
  const canonical=ids(s);
  for(const path of ["exports/chatgpt.md","exports/lm-studio.txt"]){const current=ids(files[path]);for(const id of canonical)if(!current.has(id))add("RULE_ID",path,"missing "+id);for(const id of current)if(!canonical.has(id))add("RULE_ID",path,"extra "+id);}
+ const compact=files["exports/lm-studio-compact.txt"]||""; if(compact.match(/^GameBlamer Author & Screenwriter v(\d+\.\d+\.\d+) — kompakte Systemanweisung$/m)?.[1]!==v)add("VERSION","exports/lm-studio-compact.txt","expected "+v); if(compact.length>=(files["exports/lm-studio.txt"]||"").length)add("COMPACT","exports/lm-studio-compact.txt","not shorter than full");
  const legacy=files["exports/lm-studio-system-prompt.md"]||"";if(!legacy.includes("[lm-studio.txt](lm-studio.txt)")||/v\d+\.\d+\.\d+/.test(legacy))add("LEGACY_EXPORT","exports/lm-studio-system-prompt.md","must be versionless redirect");
  const rows=[...(files["research/reading-queue-theatre-horror-comedy.md"]||"").matchAll(/^\| (\d{2}) \|/gm)].map(m=>Number(m[1]));if(rows.length!==29||rows.some((n,i)=>n!==i+1))add("QUEUE","research/reading-queue-theatre-horror-comedy.md","expected ordered rows 01–29");
  const existing=new Set(allPaths);
@@ -29,7 +30,7 @@ function selfTest(files,allPaths){
  ];
  return cases.map(([name,code,mutate])=>{const x={...files};mutate(x);return {name,code,passed:audit(x,allPaths).errors.some(e=>e.code===code)}});
 }
-const required = ["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md","benchmarks/README.md","benchmarks/suite.json","benchmarks/results-example.json","scripts/benchmark.mjs"];
+const required = ["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md","benchmarks/README.md","benchmarks/suite.json","benchmarks/results-example.json","scripts/benchmark.mjs","exports/lm-studio-compact.txt","workflows/context-handoff.md","workflows/examples/state-before.json","workflows/examples/state-after.json","scripts/check-context.mjs"];
 const files = {};
 for (const path of required) { try { files[path] = readFileSync(resolve(root,path),'utf8'); } catch(e) { if(e.code !== 'ENOENT') throw e; } }
 function walk(dir, prefix='') { return readdirSync(dir,{withFileTypes:true}).flatMap(e=>{ if(e.name === '.git' || e.name === 'node_modules') return []; const rel=prefix+e.name; return e.isDirectory()?walk(join(dir,e.name),rel+'/'):e.isFile()?[rel]:[]; }); }
