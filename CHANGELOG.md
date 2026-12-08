@@ -127,3 +127,6 @@
 
 ## 0.3.39 — 2026-12-08
 - Gogol, Revisor I.1 und I.3–5 (Z. 143–201, 250–378): C-GOG-01/02 zu motivierter Fehlinterpretation und kausaler Eskalation; originärer Horror-Comedy-Test. Keine unabhängigen Modelltests.
+
+## 0.3.40 — 2026-12-08
+- Münsterberg, The Photoplay IV, Z. 292–294 und 305–345: F-MUN-01/02 zu visueller Aufmerksamkeit und Informationsfunktion; originärer Horror-Szenentest. Keine unabhängigen Modelltests.
