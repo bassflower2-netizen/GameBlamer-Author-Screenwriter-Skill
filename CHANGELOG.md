@@ -289,3 +289,6 @@
 
 ## 0.3.93 — 2026-12-08
 - D-REPAIR-01: empirisch informierte Gesprächsklärung und kausale Folgen; Originalsequenz mit drei Szenen.
+
+## 0.3.94 — 2026-12-08
+- F-KING-01/02: situationsbasierte Handlung, Figurenentscheidungen und Alltagsfolgen; Primärquellenanalyse und abgeschlossene Originalgeschichte mit Gegenfassung.

@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.93
+# GameBlamer Author & Screenwriter v0.3.94
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -204,3 +204,5 @@ F-ACT-01 (interne Synthese aus F-LINK-01, F-ARC-01 und A-STEV-04): Actionsequenz
 D-SOC-01 (Transfer aus OpenStax Psychology 12.1 und Cooney/Wheatley 2025, Conversation, Turn-taking): Figurenverhalten aus Persönlichkeit UND konkreter Situation entwickeln; Beziehung, Rolle, Publikum, Ziel, wahrgenommenes Risiko und verfügbare Optionen berücksichtigen. Gesprächswechsel, Zuhörerfeedback und Unterbrechungen flexibel gestalten. Dieselbe Figur in zwei sozialen Situationen vergleichen; keine universelle Reaktion aus Persönlichkeit oder Emotion ableiten. Empirische Beschreibung ist keine verbindliche Dialogformel.
 
 D-REPAIR-01: Verständigungsprobleme aus tatsächlichem Wissensstand, Aufmerksamkeit, Mehrdeutigkeit oder Hörbedingungen entwickeln. Figuren können allgemein nachfragen, gezielt eine fehlende Information erfragen oder eine eigene Deutung bestätigen lassen. Antwort und spätere Handlung müssen zum tatsächlich geklärten Inhalt passen. Bewusstes Ausweichen von echtem Missverständnis unterscheiden; keine künstlichen Rückfragen oder empirischen Gesprächshäufigkeiten als Drehbuchvorgabe. Quelle: Dingemanse et al. 2015, dramaturgische Übertragung.
+
+F-KING-01: Als optionale Entwurfsmethode eine konkrete Ausgangssituation mit Figureninteressen und verfügbaren Optionen entwickeln. Vor jedem tragenden Wendepunkt mindestens eine plausible alternative Entscheidung erwägen; wenn die geplante Handlung eine unmotivierte Wahl verlangt, Handlung oder Voraussetzungen ändern. Entdeckendes Schreiben und nachträgliche Kausalitätsprüfung verbinden. F-KING-02: Außergewöhnliche Ereignisse an konkrete Alltagsverpflichtungen, Beziehungen und unterschiedliche Reaktionen koppeln. Reale Sachzwänge recherchieren und Fehler korrigieren, fiktionale Abweichungen bewusst etablieren. Bei langen Geschichten Zustände und Zeitbezüge festhalten. Keine Pflicht zu improvisiertem Schreiben oder Horror; Planung bleibt legitim. Transfer aus Kings öffentlich publiziertem Buchauszug und Interview, keine empirische Wirksamkeitsbehauptung.
