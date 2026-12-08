@@ -1,0 +1,9 @@
+# Szenenverdichtung – Originaltest
+Prämisse: Im Kino ist die Vorführerin Ada verschwunden. Ben und Cem suchen sie. Ein Ersatzschlüssel liegt im Büro, Cem hat Zugang.
+A: S1 Ben erfährt von Cem, dass Ada fehlt. S2 Ben fragt Cem im Flur erneut, ob Ada fehlt; Cem wiederholt die Information ohne neue Reaktion. S3 Ben sitzt im leeren Saal, sieht Adas vergessene Jacke und legt sie behutsam auf ihren Platz; die Szene etabliert persönliche Sorge. S4 Cem holt den Ersatzschlüssel aus dem Büro und übergibt ihn Ben. S5 Ben öffnet den Vorführraum, findet Ada nicht, hört aber das Telefon.
+B: S2 streichen. S3 erhalten. S4 verdichten, aber Schlüsselübergabe sichtbar halten. S5 unverändert. 
+Dialog S4 vorher: BEN: Hast du den Schlüssel? CEM: Ja, ich habe den Ersatzschlüssel aus dem Büro geholt. BEN: Gib ihn mir. CEM: Hier ist der Schlüssel.
+Nachher: Cem kommt aus dem Büro und hält Ben den Schlüssel hin. BEN: Kommst du mit? CEM: Ich bleibe am Telefon. Ruf mich, wenn du sie findest. Ben nimmt den Schlüssel. 
+Bedingung: Telefon im Büro und Cems Entscheidung dort zu warten müssen im Gesamtfilm plausibel sein; S5 Telefon im Vorführraum als anderes Gerät kenntlich machen. Falls nicht etabliert, alternative Kurzfassung: Cem reicht Ben den Schlüssel. BEN: Danke. Beide gehen zum Vorführraum; dann S5 Anwesenheit Cems berücksichtigen.
+Negativkontrolle: S3 als plotlos streichen verliert emotionale Funktion. S4 vollständig streichen erzeugt unbegründeten Schlüsselbesitz. S2 könnte erhalten bleiben, wenn Bens wiederholte Frage tatsächlich Schock oder Verleugnung zeigt; das ist in A nicht etabliert.
+Qualitative Bewertung: A und B haben dieselbe Kernhandlung; B reduziert redundante Information und erhält emotionale Funktion. Neue Dialogoption erzeugt neue Zustandsanforderungen, ausdrücklich offen. Keine gemessene Laufzeit, keine unabhängige Modellmessung, keine numerische Gesamtbewertung.

@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.72
+# GameBlamer Author & Screenwriter v0.3.73
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -168,3 +168,5 @@ D-THREAT-01 (interne Synthese aus D-STEV-05, F-HITCH-01 und D-DUEL-01): Implizit
 HC-REACT-01 (interne Synthese aus HC-TONE-01/02 und C-ENS-03): Schwarzen Humor in Gefahrenszenen nach Zielscheibe, Figurenperspektive und tatsächlicher Konsequenz prüfen. Eine komische Reaktion kann Bewältigung, Verdrängung oder soziale Reibung zeigen; andere Figuren dürfen sie ablehnen oder ignorieren. Bedrohungszustand und Handlungsoptionen bleiben nachvollziehbar. Vergleiche eine ernste Fassung und eine Fassung mit Humor; keine Pflicht zu Pointen, Zynismus oder ununterbrochener Bedrohung.
 
 F-LONG-08 (interne Synthese aus F-LONG-06, F-HITCH-01, D-LONG-01 und F-NONLIN-01): Tragende Spannungsfragen über Szenen hinweg mit Frage-ID, Einführung, Wissensstand, neuen Befunden, Teilantwort und Konsequenz verfolgen. Bei jedem Wiederaufgreifen prüfen, ob sich Erwartung, Optionen oder emotionale Bedeutung ändern; bewusste Wiederholung und offene Enden bleiben zulässig. Enthüllungen müssen nicht alle Fragen beantworten. Prüfe insbesondere, ob spätere Entscheidungen auf tatsächlich erworbenem Wissen beruhen und ob eine vorgezogene Auflösung die beabsichtigte Wirkung verbessert.
+
+REV-05 (interne Synthese aus REV-02/04, S-ARCH-13 und F-LONG-08): Bei Verdacht auf Szenenredundanz die konkrete Funktion und deren Träger benennen; Streichung, Verdichtung oder Zusammenlegung als Gegenfassung prüfen. Vergleiche Handlung, Wissen, Beziehung, Atmosphäre, Rhythmus und spätere Voraussetzungen. Erhalte einzigartige Funktionen oder übertrage sie nachvollziehbar; wiederholte Motive mit veränderter Bedeutung und bewusst ruhige Szenen nicht automatisch streichen. Dialog nach Strukturänderung erneut auf Anlass, Sprecherwissen und natürliche Reaktion prüfen.

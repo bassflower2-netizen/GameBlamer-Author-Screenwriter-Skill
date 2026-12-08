@@ -226,3 +226,6 @@
 
 ## 0.3.72 — 2026-12-08
 - F-LONG-08: szenenübergreifende Spannungsfragen und Teilantworten; Originaltest mit Wissensregister und alternativer Enthüllungsfolge. Interne Synthese; Vorgänger-CI 48100558645 erfolgreich.
+
+## 0.3.73 — 2026-12-08
+- REV-05: funktionale Szenenverdichtung mit Gegenfassung und Dialogregression. Interne Synthese, keine neue Quellenlektüre. Vorgänger-CI 48101196347 erfolgreich.
