@@ -187,3 +187,6 @@
 
 ## 0.3.59 — 2026-12-08
 - D-LONG-01/02: langfristige Gesprächsmotive und widerlegte Erwartungen; Ibsen II/III, eigener Drei-Szenen-Test. Keine Modellmessung.
+
+## 0.3.60 — 2026-12-08
+- F-LONG-06/07: Spannungsfragen, lokale Entlastung, qualitative Rhythmusprüfung; interne Synthese, 90-Minuten-Sequenztest. Keine neue Primärtextauswertung oder Modellmessung.
