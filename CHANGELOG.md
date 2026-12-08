@@ -1,4 +1,6 @@
 # Änderungen
+## 0.3.5 — 2026-12-08
+- Jacobs III abgeschlossen; H-01 und S-01 konkretisiert, J3-01 zu konkurrierenden Handlungen; Originaltest T-J3-01, Exporte synchronisiert. Nur Selbstevaluation.
 ## 0.3.4 — 2026-12-08
 - Baker Kapitel I S. 5–12 ausgewertet; B-01/B-02 zu emotionaler Motivation und Medienwechsel; Originaltest T-BAKER-01; Exporte synchronisiert. Keine unabhängigen Tests.
 ## 0.3.3 — 2026-12-08

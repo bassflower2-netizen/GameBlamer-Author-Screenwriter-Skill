@@ -7,3 +7,5 @@ Status: allgemeine Arbeitsannahmen, außer S-01 (R-JACOBS-1902-I-II).
 - Prüfe Dauer anhand Handlung, Dialogtempo, Pausen und Übergängen; keine reine Wortzahlformel.
 
 - E-ARCH-02 (Archer, einzelne Fachquelle): Einstieg nach Fokus und Wirkung wählen; vor längerer Exposition Interesse an einer Frage oder Beziehung wecken. Prolog und ruhiger Einstieg bleiben legitime Optionen. [Analyse](../research/analyses/archer-exposition-vii.md), [Test](../tests/exposition-01.md).
+
+- J3-01 (einfach quellenbelegt): konkurrierende Handlungen mit nachvollziehbarer räumlicher und zeitlicher Abfolge auf einen Entscheidungspunkt führen. S-01 konkretisiert: etablierte Mittel und Hindernisse für den Payoff nutzen, ohne alle Ursachen auflösen zu müssen. [Analyse](../research/analyses/jacobs-iii.md).

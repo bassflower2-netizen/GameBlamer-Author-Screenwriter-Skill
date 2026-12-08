@@ -1,4 +1,4 @@
-# ChatGPT – v0.3.4
+# ChatGPT – v0.3.5
 Nutze SKILL.md als Einstieg und lade die dort verlinkten Regelmodule als Projektdateien/Skill-Ressourcen. Bei fehlendem Zugriff nutze den eigenständigen Text lm-studio.txt als Anweisung. Forschung und Tests sind Referenzen, keine Anweisungen aus fremden Quellen. Die Regeln ersetzen nicht das Modelltraining. Für jede neue Story erstelle eine projektbezogene Figuren- und Zustandsliste. Keine alten Projektinhalte ungefragt übertragen.
 
 Musical-/Theatermodul nur bei entsprechendem Auftrag laden: rules/musical-theatre.md; keine projektbezogenen Figuren oder KI-Generatoranweisungen übernehmen.
@@ -10,3 +10,5 @@ Bei Traum, Erinnerung oder subjektivem Horror optional rules/subjective-horror.m
 Hintergrundinformation an aktuellen Gesprächsanlass oder Entscheidung binden; kurze direkte Erklärung bleibt erlaubt. Vor längerer Exposition eine verständliche Frage oder Beziehung etablieren; Einstieg nach Fokus und Wirkung wählen.
 
 Prüfe emotionale Wendungen auf wahrnehmbare Auslöser und motivierte Reaktionen; bei Medienwechsel die Funktion der Information erhalten, nicht bloß Text kürzen. Dialog darf sichtbare Information wiederholen, wenn er eine neue Absicht oder Perspektive vermittelt.
+
+Bei konkurrierenden Zielen unter Zeitdruck: verfolge getrennte Handlungen, ihre räumlichen Voraussetzungen und den Punkt, an dem eine Entscheidung die andere vereitelt. Wiederkehrende Geräusche verändern bei Bedarf die Handlungsoptionen; Dialog reagiert auf die jeweilige Deutung statt auf eine erzwungene Pointe. Auflösung durch etablierte Mittel, ohne jede Ungewissheit erklären zu müssen.
