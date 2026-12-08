@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 function audit(files,allPaths){
  const errors=[];const add=(code,path,detail)=>errors.push({code,path,detail});
- const required=["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md"];
+ const required=["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md","benchmarks/README.md","benchmarks/suite.json","benchmarks/results-example.json","scripts/benchmark.mjs"];
  for(const path of required)if(typeof files[path]!=="string")add("MISSING",path,"required file");
  const s=files["SKILL.md"]||"",v=s.match(/^# GameBlamer Author & Screenwriter v(\d+\.\d+\.\d+)$/m)?.[1];
  if(!v)add("VERSION","SKILL.md","no version heading");
@@ -29,7 +29,7 @@ function selfTest(files,allPaths){
  ];
  return cases.map(([name,code,mutate])=>{const x={...files};mutate(x);return {name,code,passed:audit(x,allPaths).errors.some(e=>e.code===code)}});
 }
-const required = ["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md"];
+const required = ["SKILL.md","README.md","CHANGELOG.md","exports/chatgpt.md","exports/lm-studio.txt","exports/lm-studio-system-prompt.md","rules/genre.md","rules/revision.md","research/reading-queue-theatre-horror-comedy.md","research/sources.md","QA.md","benchmarks/README.md","benchmarks/suite.json","benchmarks/results-example.json","scripts/benchmark.mjs"];
 const files = {};
 for (const path of required) { try { files[path] = readFileSync(resolve(root,path),'utf8'); } catch(e) { if(e.code !== 'ENOENT') throw e; } }
 function walk(dir, prefix='') { return readdirSync(dir,{withFileTypes:true}).flatMap(e=>{ if(e.name === '.git' || e.name === 'node_modules') return []; const rel=prefix+e.name; return e.isDirectory()?walk(join(dir,e.name),rel+'/'):e.isFile()?[rel]:[]; }); }

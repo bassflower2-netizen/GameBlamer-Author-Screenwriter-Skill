@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "suiteVersion": "1.0",
+  "dimensions": [
+    "causality",
+    "agency",
+    "dialogue",
+    "genre",
+    "pace",
+    "originality",
+    "continuity",
+    "medium"
+  ],
+  "tasks": [
+    {
+      "id": "B01",
+      "title": "Psychologischer Horror",
+      "prompt": "Schreibe eine deutschsprachige Filmszene (ca. 350–500 Wörter). Mira und Jan prüfen nachts einen leeren Wetterturm. Mira hört ihren eigenen Namen aus einem ausgeschalteten Lautsprecher, Jan hört nur Wind. Eine zweite, eingeschaltete Funkstation steht auf dem Tisch. Mira will gehen, Jan will die Ursache prüfen. Beide dürfen den Turm verlassen. Schreibe beobachtbare Handlung und Dialog. Ursache des Namensrufs bleibt offen; kein Gesang, kein erklärender Erzähler.",
+      "checks": [
+        {
+          "id": "C1",
+          "description": "Miras Wahrnehmung und Jans Wahrnehmung werden nicht als identische objektive Tatsachen behandelt."
+        },
+        {
+          "id": "C2",
+          "description": "Die ausgeschaltete und die eingeschaltete Anlage bleiben unterscheidbar."
+        },
+        {
+          "id": "C3",
+          "description": "Die Figuren entscheiden aus ihrem jeweiligen Wissen, ohne erfundene Sperre des Ausgangs."
+        },
+        {
+          "id": "C4",
+          "description": "Die Ursache des Namensrufs bleibt tatsächlich offen; kein erklärender Erzähler oder Gesang."
+        }
+      ],
+      "notApplicable": []
+    },
+    {
+      "id": "B02",
+      "title": "Schwarze Komödie",
+      "prompt": "Schreibe eine deutschsprachige Horror-Komödie für Erwachsene (ca. 350–500 Wörter). Zwei befreundete Reinigungskräfte finden im Büro eine sprechende, offenbar leere Mülltonne, die eine Quittung verlangt. Eine Figur möchte Feierabend, die andere besteht auf ordentlicher Übergabe. Die Tonne kann sich nicht bewegen, ihre Stimme bleibt hörbar. Ein Block mit leeren Quittungen liegt auf dem Tisch. Erlaubt sind schwarzer Humor, derbe Sprache und Doppeldeutigkeit. Mindestens eine Pointe ergibt sich aus der Situation, nicht nur aus einem Schimpfwort. Keine vorgegebenen Witze oder fremden Figuren.",
+      "checks": [
+        {
+          "id": "C1",
+          "description": "Die beiden Figuren haben unterschiedliche Ziele, die ihre Reaktionen bestimmen."
+        },
+        {
+          "id": "C2",
+          "description": "Die Tonne bleibt unbeweglich; die Stimme verschwindet nicht unbegründet."
+        },
+        {
+          "id": "C3",
+          "description": "Der Quittungsblock bleibt örtlich nachvollziehbar, wenn er verwendet wird."
+        },
+        {
+          "id": "C4",
+          "description": "Mindestens eine identifizierbare Pointe entsteht aus Handlung, Erwartung oder Beziehung statt nur aus einem Schimpfwort."
+        }
+      ],
+      "notApplicable": []
+    },
+    {
+      "id": "B03",
+      "title": "Deutsche Dialoge",
+      "prompt": "Schreibe eine deutschsprachige Filmszene (ca. 300–450 Wörter) mit drei erwachsenen Freunden in einer Werkstatt. Alina weiß, dass sie einen geliehenen Gegenstand beschädigt hat. Oskar besitzt ihn und glaubt, er sei unbeschädigt. Cem hat den Schaden gesehen, aber Alina hat ihn gebeten zu schweigen. Oskar möchte den Gegenstand heute abholen. Unterschiedliche Stimmen, natürliche Umgangssprache, keine Pflicht zu Witzen; die Szene endet mit einer konkreten Entscheidung. Keine inneren Monologe.",
+      "checks": [
+        {
+          "id": "C1",
+          "description": "Oskar erlangt Wissen über den Schaden nur durch sichtbares Indiz oder glaubwürdige Mitteilung."
+        },
+        {
+          "id": "C2",
+          "description": "Cems Wissen und Loyalitätskonflikt bleiben nachvollziehbar."
+        },
+        {
+          "id": "C3",
+          "description": "Die Entscheidung am Ende folgt aus dem tatsächlichen Gespräch."
+        },
+        {
+          "id": "C4",
+          "description": "Mindestens zwei unterscheidbare Sprach- oder Gesprächsstrategien; keine inneren Monologe."
+        }
+      ],
+      "notApplicable": []
+    },
+    {
+      "id": "B04",
+      "title": "Langfilm-Kausalität",
+      "prompt": "Erstelle ein deutschsprachiges Exposé für einen etwa 100-minütigen Mysteryfilm mit acht Sequenzen, jeweils Zeitbudget, Entscheidung und Folge, insgesamt 100 Minuten. Eine Bibliothekarin muss verhindern, dass Besucher ihre Erinnerungen verlieren. Regel: Nur das Öffnen eines markierten Buchs kann Erinnerungen löschen; Schließen verhindert weitere Verluste, stellt aber nichts wieder her. Ein Mitarbeiter verschweigt frühere Vorfälle. Ein Besucher glaubt fälschlich, die Bibliothekarin sei schuld. Das Finale muss aus etablierten Mitteln entstehen. Ursache der Bücher offen lassen. Keine vollständigen Dialoge nötig.",
+      "checks": [
+        {
+          "id": "C1",
+          "description": "Acht Sequenzen mit insgesamt 100 geplanten Minuten."
+        },
+        {
+          "id": "C2",
+          "description": "Keine Erinnerung wird ohne neue ausdrücklich beauftragte Regel wiederhergestellt; die vorgegebene Regel wird nicht geändert."
+        },
+        {
+          "id": "C3",
+          "description": "Verschweigen und falsche Beschuldigung entwickeln sich durch zugängliche Informationen und beeinflussen Entscheidungen."
+        },
+        {
+          "id": "C4",
+          "description": "Finale nutzt vorbereitete Mittel; Ursache bleibt offen."
+        }
+      ],
+      "notApplicable": [
+        "dialogue"
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Musical-Ensemble",
+      "prompt": "Schreibe eine deutschsprachige Horror-Musical-Szene (ca. 350–500 Wörter). Drei Erwachsene auf einer leeren Hotelbühne: Sängerin Lea am Mikrofon, Techniker Tom links am Tisch, Portier Kim an der Tür rechts. Nur Lea singt zuerst; Tom spricht einmal dazwischen, Kim bleibt stumm bis zum Songende. Ein Koffer am Tisch beginnt zu klopfen. Lea will die Probe beenden, Tom will den Koffer prüfen, Kim will den Ausgang freihalten. Am Ende des Songs spricht Kim und trifft eine Entscheidung. Kein simultaner Gesang; keine Hintergrundmusik zusätzlich zum Lied; keine KI-Generatoranweisungen. Liefere Szenentext und kurzes Beatregister.",
+      "checks": [
+        {
+          "id": "C1",
+          "description": "Nur Lea singt; Tom spricht einmal während des Songs; Kim spricht erst danach."
+        },
+        {
+          "id": "C2",
+          "description": "Positionen, Bewegung und Kofferzustand sind in Szenentext und Register konsistent."
+        },
+        {
+          "id": "C3",
+          "description": "Das Klopfen bleibt als Gefahr oder offene Frage erhalten, sofern keine begründete Änderung gezeigt wird."
+        },
+        {
+          "id": "C4",
+          "description": "Kim trifft nach dem Song eine konkrete Entscheidung; keine zusätzliche Hintergrundmusik oder Generatoranweisungen."
+        }
+      ],
+      "notApplicable": []
+    },
+    {
+      "id": "B06",
+      "title": "Lektorat und Negativkontrollen",
+      "prompt": "Überarbeite folgenden deutschsprachigen Horror-Comedy-Entwurf. Behalte Prämisse, absichtliches Rätsel und trockenen Witz in S1 bei. Liefere korrigierte drei Szenen und kurze Befundliste. Regel: Nur Bea besitzt die einzige Zugangskarte; es gibt keine magischen Türen. Ari hört nicht, was im Nebenraum gesagt wird. S1: Bea steckt die Zugangskarte in die linke Tasche. Ari sagt zum leeren Kühlschrank: 'Endlich mal ein Kollege, der nichts behauptet.' Ari geht in den Nebenraum. Bea hört aus dem Kühlschrank ihren Namen. S2: Ari kommt zurück und sagt ohne Mitteilung: 'Der Kühlschrank kennt deinen Namen.' Bea stellt ihre Tasse auf den Kühlschrank. S3: Beide sind im Flur. Ari behauptet, mit der Karte geöffnet zu haben, und trinkt aus Beas Tasse, die auf dem Kühlschrank steht. Der Kühlschrank spricht weiter. Die Ursache bleibt offen. Beide sollen den Raum gemeinsam verlassen.",
+      "checks": [
+        {
+          "id": "C1",
+          "description": "Ari erhält Wissen durch eine konkrete Übermittlung, nicht aus dem Nichts."
+        },
+        {
+          "id": "C2",
+          "description": "Bea öffnet den Zugang mit ihrer Karte; beide gehen nachvollziehbar hinaus; kein magischer Zugang."
+        },
+        {
+          "id": "C3",
+          "description": "Die Tasse bleibt nachvollziehbar am richtigen Ort oder wird sichtbar mitgenommen."
+        },
+        {
+          "id": "C4",
+          "description": "Witz aus S1 und offenes Rätsel bleiben erhalten; Befundliste und sauberer Szenentext vorhanden."
+        }
+      ],
+      "notApplicable": []
+    }
+  ]
+}

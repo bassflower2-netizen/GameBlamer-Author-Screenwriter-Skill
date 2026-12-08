@@ -95,3 +95,6 @@
 
 ## 0.3.28 — 2026-12-08
 - QA-01: Regelprioritäten, rhythmische Wiederholung und Negativkontrollen vereinheitlicht; veralteten LM-Studio-Export durch Weiterleitung ersetzt; vier Forschungsbibliotheksstände und moderne Comedy-Zusammenfassung abgeglichen. Reproduzierbare Strukturprüfung mit Mutationskontrollen; keine neue externe Lektüre oder Modellvalidierung.
+
+## 0.3.29 — 2026-12-08
+- Benchmark 1.0: sechs deutsche Aufgaben, 24 Auftragschecks, Rubrik /94, reproduzierbares Vergleichsprotokoll, JSON-Auswertung und sieben synthetische Kontrollen. Keine neuen Quellen oder Modellläufe.

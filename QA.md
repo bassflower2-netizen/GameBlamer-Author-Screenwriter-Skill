@@ -1,10 +1,13 @@
 # Qualitätssicherung
 
 ## Prüfverfahren
-`node scripts/audit.mjs` (Node.js 18+, keine Abhängigkeiten). Das Skript liest elf Kerndateien aus dem Checkout, ermittelt vorhandene Dateipfade und prüft Versionsgleichheit, explizit ausgeschriebene Regel-IDs zwischen SKILL und den beiden aktiven Exporten, Weiterleitung des Alt-Exports, 29 nummerierte Zeilen der Forschungsbibliothek und einfache relative Markdown-Links dieser Kerndateien. Sechs Mutationskontrollen müssen jeweils einen absichtlich eingefügten Defekt erkennen. Exit 1 bei Befunden oder fehlgeschlagener Kontrolle. Das Skript ist kein semantischer Drehbuchprüfer; Schrägstrich-Kurzformen von IDs werden nicht expandiert, Linkfragmente und externe URLs werden nicht geprüft, komplexe Markdown-Linksyntax nicht vollständig unterstützt. Gleiche IDs bedeuten nicht gleiche Regelbedeutung.
+`node scripts/audit.mjs` (Node.js 18+, keine Abhängigkeiten). Das Skript liest fünfzehn Kerndateien aus dem Checkout, ermittelt vorhandene Dateipfade und prüft Versionsgleichheit, explizit ausgeschriebene Regel-IDs zwischen SKILL und den beiden aktiven Exporten, Weiterleitung des Alt-Exports, 29 nummerierte Zeilen der Forschungsbibliothek und einfache relative Markdown-Links dieser Kerndateien. Sechs Mutationskontrollen müssen jeweils einen absichtlich eingefügten Defekt erkennen. Exit 1 bei Befunden oder fehlgeschlagener Kontrolle. Das Skript ist kein semantischer Drehbuchprüfer; Schrägstrich-Kurzformen von IDs werden nicht expandiert, Linkfragmente und externe URLs werden nicht geprüft, komplexe Markdown-Linksyntax nicht vollständig unterstützt. Gleiche IDs bedeuten nicht gleiche Regelbedeutung.
 
 ## Umfang der Iteration 0.3.28
 Ausgangsstand: 78b2e909c108fe3cc6628825015da09901bf6e9b. Alt-Export V0.3.4 ersetzt; vier veraltete Leselistenzeilen (11/19/21/23) und widersprüchliche Fortschrittsangaben zur modernen Comedy auf vorhandene Analysedateien abgeglichen. QA-01 und Negativkontrollen ergänzt. Keine neue Fachliteratur gelesen; bestehende Quellenangaben nicht erneut extern validiert. Auch ältere Behauptungen über Lektüre sind durch Dateiexistenz allein nicht bestätigt.
 
 ## Prüfgrenzen und nächste Schritte
 Die reine JavaScript-Prüffunktion und ihre Mutationskontrollen werden in dieser Iteration auf den abgerufenen und geänderten Kerndateien ausgeführt. Der Node-Dateisystem-Adapter wird separat im lokalen Checkout zu testen sein. Weitere Module und Tests, semantische Regelgleichheit, externe Quellen und unabhängige Modellläufe bleiben offen. Bei Lektorat stets Negativkontrollen anwenden; siehe [Überarbeitung](rules/revision.md) und [Regressionstest](tests/revision-regression-01.md).
+
+## V0.3.29
+[Benchmark 1.0](benchmarks/README.md) ergänzt. Bewertungslogik separat mit sieben synthetischen Kontrollen ausgeführt; keine tatsächlichen Modellantworten, keine semantische Automatik. Node-Dateisystemadapter noch nicht im Checkout ausgeführt.
