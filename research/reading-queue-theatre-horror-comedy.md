@@ -41,3 +41,5 @@ In kommenden Iterationen bevorzugt Nr. 03–09, danach restliche Texte rotierend
 - Mike Myers: Austin Powers (1997, 1999, 2002). Genreparodie, Doppeldeutigkeit, visuelle Gags, Statuskonflikte, Running Gags und Variation.
 - Sacha Baron Cohen: Borat (2006), Borat Subsequent Moviefilm (2020). Fremdscham, soziale Satire, Figurenperspektive, improvisierte Reaktion, Tabubruch. Inszenierte und dokumentarische Situationen unterscheiden; Ziel der Satire und Einwilligung reflektieren; keine diskriminierenden Stereotype als allgemeine Schreibregel.
 Status: priorisiert, noch nicht ausgewertet. Nur rechtmäßig zugängliche Originalausschnitte, autorisierte Drehbücher oder Interviews tatsächlich prüfen; keine Dialogkopien. Techniken abstrahieren, mit originären Szenen testen, keine Stilkopie oder Figurenübernahme. In den nächsten Comedy-Iterationen rotierend bearbeiten; bestehende Horror- und Dialogprioritäten beibehalten.
+
+Fortschritt moderne Komik: Argument Clinic (Monty Python) anhand akademischen Textauszugs und BFI-Kommentar analysiert; Aufführung nicht geprüft. Austin Powers und Borat weiterhin offen.

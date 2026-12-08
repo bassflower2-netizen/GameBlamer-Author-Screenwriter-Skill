@@ -1,4 +1,6 @@
 # Änderungen
+## 0.3.9 — 2026-12-08
+- Monty Python, Argument Clinic: zugänglicher akademischer Textauszug und BFI-Analyse; C-PY-01/02, T-PY-01; moderne Comedy-Prioritäten und Exporte aktualisiert. Keine Videoanalyse oder unabhängige Tests.
 ## 0.3.8 — 2026-12-08
 - Dracula I, Zeilen 89–161 analysiert; H-STOKER-01 zu motivierter Risikowahl, H-STOKER-02 zu widersprüchlichen Signalen; T-STOKER-01, Exporte synchronisiert. Selbstevaluation.
 ## 0.3.7 — 2026-12-08

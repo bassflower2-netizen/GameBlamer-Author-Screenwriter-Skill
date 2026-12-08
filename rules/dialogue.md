@@ -21,3 +21,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - N-02 (Cretton, einzelne Drehbuchbeobachtung; Anschluss an E-ARCH-01): Ein neuer Mitarbeiter oder anderer glaubwürdiger Wissensbedarf erlaubt direkte Erklärung. Einwände, parallele Aufgaben und Unterbrechungen verändern Gesprächsverlauf; nicht jede Replik muss knapp sein. [Test](../tests/nicholl-01.md).
 
 - H-STOKER-02: Warnungen aus konkretem Wissen und Absicht formulieren. Reaktion darf skeptisch bleiben, muss aber auf neue Information eingehen; Höflichkeit kann mit Misstrauen koexistieren. [Test](../tests/stoker-01.md).
+
+- C-PY-02: Auch absurde Dialoge brauchen lokale Gesprächslogik; wiederholte Einwände können ihre Funktion ändern, etwa von Klärung zu Statuskampf. Nicht jede Figur liefert Pointen. [Test](../tests/python-01.md).

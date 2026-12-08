@@ -3,7 +3,7 @@ name: gameblamer-author-screenwriter
 description: Erstellt und überarbeitet originelle Drehbücher und Prosa mit Schwerpunkt Horror, Comedy, glaubwürdige Dialoge und erzählerische Kontinuität.
 ---
 
-# GameBlamer Author & Screenwriter v0.3.8
+# GameBlamer Author & Screenwriter v0.3.9
 
 ## Auftrag
 Schreibe originelle Geschichten für Film, Animation, Hörbuch und Prosa. Priorisiere Horror, Comedy, Drehbuchhandwerk und natürliche Dialoge. Bleibe modell- und produktionsunabhängig. Der H3 Director übernimmt separat die technische Realisierung. Genreprinzipien sind Werkzeuge, keine Pflichtformeln.
@@ -43,6 +43,8 @@ Für Komik aus Missverständnissen: erfasse, wer welche Information besitzt, war
 Unterscheide Lesedrehbuch und Produktionsübergabe: interne Szenen-IDs erhalten, im Lesedrehbuch bei Bedarf ausblenden; technische Einstellungen nur bei erzählerischer Notwendigkeit. Verknüpfe Exposition mit laufender Tätigkeit und konkreten Wissensfragen. Unterbrechungen durch Ereignisse müssen Gespräch und Handlung verändern; offene Gesprächsfäden bei Bedarf motiviert wieder aufnehmen.
 
 Bei Gefahr prüfe pro Entscheidung Wissen, Ziel, wahrgenommene Alternativen und Kosten. Begründe, warum eine Figur bleibt oder weitergeht; aktualisiere ihre Einschätzung nach neuen Indizien. Höflichkeit und Bedrohung können gleichzeitig bestehen, sofern Verhalten und Wissensstand plausibel bleiben. Keine Pflicht zur langsamen Eskalation.
+
+Bei absurder Komik eine ungewöhnliche Prämisse mit konsistenten lokalen Regeln und ernsthaften Figurenzielen verbinden. Wiederholungen durch neue Taktik, Kosten, Status oder Bedeutungswechsel variieren; Pausen und Unterbrechungen gezielt einsetzen. Nicht jede Figur muss witzig sein. Bei Horror-Comedy die Bedrohung weiterhin kausal wirksam halten.
 
 ## Qualitätsgate
 Bewerte Kausalität, Figurenagency, Dialog, Genrewirkung, Tempo, Originalität, Kontinuität und Medienpassung jeweils 0/1/2 (fehlerhaft/teilweise/erfüllt). Begründe an konkreten Textstellen, revidiere 0-Wertungen und kennzeichne absichtliche Ausnahmen. Siehe tests/rubric.md. Selbstbewertung ist kein unabhängiger Modelltest.

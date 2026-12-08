@@ -1,0 +1,8 @@
+# R-PY-ARG
+John Cleese/Graham Chapman, Argument Clinic (1972). Abruf 2026-12-08. [Manchester University Lehrtext](https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Monty%20Python%2C%20Argt%20Clinic.pdf), ausgewiesene Druckquelle Just the Words vol. 2, Episode 29, Methuen, ISBN 0-413-62550-8. Gelesen: zugänglicher Text von Empfang bis Ende des Disputs; Auslassung im Lehrtext, nicht vollständiger TV-Sketch. [BFI-Kommentar](https://www.bfi.org.uk/lists/monty-python-10-funniest-sketches), Abschnitt Argument Clinic. [Offizieller Clip](https://www.youtube.com/watch?v=TpQlyUjp3vM), nur Beschreibung gelesen. Deutsche Schutzfrist nicht abgelaufen; keine Nachdrucklizenz angenommen, keine Originaldialoge übernommen.
+
+## Beobachtungen
+Empfang: gewöhnliche Dienstleistungsroutine normalisiert eine ungewöhnliche Ware. Hauptgespräch: unterschiedliche Erwartungen an die Leistung erzeugen einen Konflikt, der sich selbst zum Gegenstand macht. Abrechnung: eine zeitliche und finanzielle Grenze verändert die Funktion der Wiederholung; der Kunde versucht, die Logik des Anbieters gegen ihn einzusetzen. Textmarkierte Pausen und Unterbrechungen zeigen mögliche Rhythmuswechsel, nicht gemessene Aufführungstempi.
+
+## Transfer
+C-PY-01 lokale absurde Regel plus ernsthafte Ziele; C-PY-02 Wiederholung mit Taktik- und Konsequenzwechsel. Anschluss an C-02 und D-RUD-01. Gegenbeispiele: freie assoziative Komik, bewusst inkonsistenter Nonsens, rein visueller Gag. Nicht jede Wiederholung braucht eine neue Information; Rhythmus kann allein wirken. Film: Reaktionen und Requisiten; Hörbuch: Sprecher und Pausen eindeutig; Prosa: Perspektive und Satzrhythmus. Keine empirische Wirksamkeit oder Stilkopie. [Test](../../tests/python-01.md).
