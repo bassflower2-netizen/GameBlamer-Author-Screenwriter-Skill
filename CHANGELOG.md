@@ -193,3 +193,6 @@
 
 ## 0.3.61 — 2026-12-08
 - F-NONLIN-01/02: getrennte Chronologie und Präsentationsfolge, Enthüllungsprüfung, chronologische Gegenprobe; interne Synthese und originaler Vergleichstest. Keine neue Quellenlektüre oder Modellmessung.
+
+## 0.3.62 — 2026-12-08
+- Kompaktexport thematisch konsolidiert (18372 → 7854 Zeichen); ausführliche Regeln unverändert, keine neue Literatur oder Modellmessung.

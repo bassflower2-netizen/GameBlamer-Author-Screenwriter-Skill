@@ -29,3 +29,6 @@ V0.3.33: CI-Lauf 48074582476 erfolgreich abgeschlossen. Neuer mehrstufiger Bench
 
 ## V0.3.47
 Manueller [Regressionstest für transitive Szenenabhängigkeiten](tests/revision-transitive-01.md); keine automatisierte semantische Prüfung, kein unabhängiger Modelllauf.
+
+## V0.3.62
+Kompaktexport manuell thematisch konsolidiert. Zeichenlänge 18372 → 7854; keine Tokenmessung oder semantische Gleichwertigkeitsgarantie. Vollständige Exporte bleiben Referenz. Dialogprobe und Grenzen: [Test](tests/compact-consolidation-01.md).
