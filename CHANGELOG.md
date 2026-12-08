@@ -214,3 +214,6 @@
 
 ## 0.3.68 — 2026-12-08
 - D-LATENT-02: längere Spannungsdialoge als spielbare Phasen; eigener Szenentest mit Kurzfassung. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.69 — 2026-12-08
+- D-MONO-01: Monolog als adressierte Handlung, Zuhörerreaktion und Kürzungsprobe. Interne Synthese; keine neue Quellenlektüre. Vorgänger-CI 48098755272 erfolgreich.
