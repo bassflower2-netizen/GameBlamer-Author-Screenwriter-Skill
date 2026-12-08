@@ -80,3 +80,6 @@
 
 ## 0.3.23 — 2026-12-08
 - Shakespeare, Sommernachtstraum I.2: C-BANTER-01 und C-BANTER-02 (eigene Synthese), originärer Dialogtest.
+
+## 0.3.24 — 2026-12-08
+- Gilbert, The Gondoliers I, Dialog–Song–Abgang: M-GON-01/02 und originärer Musical-Übergangstest.

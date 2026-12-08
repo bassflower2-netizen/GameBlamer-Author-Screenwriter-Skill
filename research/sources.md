@@ -38,3 +38,6 @@ George Colman the Younger, Broad Grins, 8. Auflage, H. G. Bohn, London 1839; Gut
 
 ### R-SHAKESPEARE-MIDSUMMER-I2
 William Shakespeare, A Midsummer Night’s Dream, Gutenberg #1514, https://www.gutenberg.org/files/1514/1514-h/1514-h.htm, englische HTML-Ausgabe, Druckvorlage nicht verifiziert; Abruf 08.12.2026. Original gemeinfrei in Deutschland (†1616). Akt I Szene 2, Zeilen 398–526. [Analyse](analyses/shakespeare-midsummer-i2.md).
+
+### R-GILBERT-GONDOLIERS-I
+W. S. Gilbert (Libretto), Arthur Sullivan (Musik), The Gondoliers (1889), Gutenberg #808, https://www.gutenberg.org/files/808/808-h/808-h.htm, englische Sammlung, Druckvorlage nicht verifiziert, Abruf 08.12.2026. Akt I, Webzeilen 588–675. Gilbert †1911, Sullivan †1900; Originale in Deutschland gemeinfrei. Nur Libretto untersucht. [Analyse](analyses/gilbert-gondoliers-song.md).
