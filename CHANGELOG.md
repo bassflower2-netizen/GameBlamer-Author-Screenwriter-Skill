@@ -116,3 +116,6 @@
 
 ## 0.3.35 — 2026-12-08
 - Archer XIII, ausgewählte Abschnitte: S-ARCH-13, Szenenauswahl und motivierte Ellipse; originärer Vergleichstest. Nur Selbstevaluation.
+
+## 0.3.36 — 2026-12-08
+- Archer XXIII Z. 1774–1825: D-ARCH-23, Kontext-/Sprecherwechselprobe für Dialog; originärer Horror-Comedy-Test. Vollständigen LM-Studio-Export um S-ARCH-13 ergänzt und Weiterleitung wieder von Regeltext befreit. Keine unabhängigen Modelltests.

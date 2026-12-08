@@ -1,0 +1,6 @@
+# R-ARCH-XXIII – Dialog zwischen Stil und Situation
+Quelle: [Archer, Kapitel XXIII](https://www.gutenberg.org/files/10865/10865-h/10865-h.htm), Z. 1774–1825, 08.12.2026; Rechte und Ausgabe im Register. Nur dieser Abschnitt gelesen.
+
+1774–1804: Archer kritisiert erzwungene Wortkunst und führt eine überdehnte landwirtschaftliche Metapher als Beispiel an. 1805–1809: Er unterscheidet kontextunabhängige Autorenpointen von figuren- oder situationsgebundener Rede. 1810–1819: Auch übertriebene Kürze kann Verständlichkeit kosten; Auswahl aus Alltagssprache soll Konzentration und Rhythmus ermöglichen. 1820–1825: Selbst nüchterne Information kann durch ihre Konsequenz dramatisch werden; er lehnt eine starre Emotionspflicht ab.
+
+Transfer: D-ARCH-23 operationalisiert die Unterscheidung als zwei gedankliche Prüfungen, nicht als Messverfahren. Ergänzt D-VOICE und C-BANTER. Grenzen: historische englische Theaterkritik, keine empirische Forschung oder deutsche Sprachprobe; Archers Abwertung bestimmter Stiltraditionen nicht übernehmen. Gegenbeispiele: bewusst aphoristische Satire, gemeinsam erlernte Fachsprache, neutrale Warnung, wiederkehrender Beziehungssatz. Kontextunabhängigkeit allein ist kein Mangel. Keine fremden Dialoge übernommen.
