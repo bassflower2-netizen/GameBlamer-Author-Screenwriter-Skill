@@ -74,3 +74,6 @@
 
 ## 0.3.21 — 2026-12-08
 - Neue Lektüre Wilde Akt II: sozial motivierter Timingwechsel und verzögerte Wahrnehmung visueller Pointen; C-TIME-01/02, Test und Exporte.
+
+## 0.3.22 — 2026-12-08
+- Colman, The Water-Fiends: C-DARK-01 und C-DARK-02 (interne Synthese), Humorprofil und originärer Test.

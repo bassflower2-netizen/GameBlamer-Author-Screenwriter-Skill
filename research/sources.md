@@ -32,3 +32,6 @@
 - Comedy: Wilde-Akt-I-Dialogvertiefung mit Test und Exportintegration ergänzt; ursprüngliche C-01/02 bleiben separat zu prüfen.
 - Professionelles Drehbuch begonnen: Cretton S. 3–9; weitere Sequenzen offen.
 - Jacobs III und Saki-Einzeltext abgeschlossen; nächste Quelle rotierend Horror oder Dialog.
+
+### R-COLMAN-WATER
+George Colman the Younger, Broad Grins, 8. Auflage, H. G. Bohn, London 1839; Gutenberg #25426, 11.05.2008, https://www.gutenberg.org/files/25426/25426-h/25426-h.htm, Abruf 08.12.2026. Autor †1836, Original gemeinfrei in Deutschland; Illustrationen nicht ausgewertet. The Water-Fiends, Zeilen 319–606; Rahmen 193–314. [Analyse](analyses/colman-water-fiends.md).
