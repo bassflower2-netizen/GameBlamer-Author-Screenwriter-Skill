@@ -1,4 +1,6 @@
 # Änderungen
+## 0.3.6 — 2026-12-08
+- Saki, The Open Window vollständig analysiert; C-SAKI-01/02 zu Wissensasymmetrie und Enthüllungstiming; T-SAKI-01, Exporte synchronisiert. Selbstevaluation.
 ## 0.3.5 — 2026-12-08
 - Jacobs III abgeschlossen; H-01 und S-01 konkretisiert, J3-01 zu konkurrierenden Handlungen; Originaltest T-J3-01, Exporte synchronisiert. Nur Selbstevaluation.
 ## 0.3.4 — 2026-12-08

@@ -19,7 +19,7 @@ Stand 2026-12-08. 29 Titel bzw. Fachressourcen, zusätzlich zu den bisherigen Po
 | 14 | Nikolai Gogol – The Inspector-General | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Missverständnisse und Ensemblefarce; Übersetzung prüfen | offen |
 | 15 | Molière – Tartuffe | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Heuchelei, Status, indirekte Rede; Übersetzung prüfen | offen |
 | 16 | Molière – The Imaginary Invalid | [Quelle](https://www.gutenberg.org/ebooks/subject/776) | Überzeugungen, komische Wiederholung; Übersetzung prüfen | offen |
-| 17 | Saki – Beasts and Super-Beasts | [Quelle](https://www.gutenberg.org/ebooks/269) | schwarzer Humor und überraschende Repliken | offen; konkreten Einzeltext auswählen |
+| 17 | Saki – Beasts and Super-Beasts | [Quelle](https://www.gutenberg.org/ebooks/269) | schwarzer Humor und überraschende Repliken | The Open Window vollständig ausgewertet; übrige Geschichten offen |
 | 18 | Bram Stoker – Dracula | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Bedrohungsregeln, Informationsverteilung | offen |
 | 19 | Robert Louis Stevenson – Strange Case of Dr Jekyll and Mr Hyde | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Doppelidentität, Enthüllung | offen |
 | 20 | Mary Shelley – Frankenstein | [Quelle](https://www.gutenberg.org/ebooks/bookshelf/39) | Monsterperspektive, Verantwortung | offen |

@@ -15,3 +15,5 @@ Status: Arbeitsannahmen; D-JACOBS-01 einfach quellenbelegt (R-JACOBS-1902-I-II).
 - B-01/B-02: Prüfe emotionale Wendungen auf wahrnehmbare Auslöser und motivierte Reaktionen; bei Medienwechsel die Funktion der Information erhalten, nicht bloß Text kürzen. Dialog darf sichtbare Information wiederholen, wenn er eine neue Absicht oder Perspektive vermittelt. [Analyse](../research/analyses/baker-medium-i.md), [Test](../tests/emotional-turn-01.md).
 
 - J3-01: Bei Zielkonflikten auf unterschiedliche Deutung desselben Signals reagieren; kurze Aufforderungen und Verweigerungen können unter Druck natürlicher sein als Erklärungen. Humor nur aus plausibler Haltung, nicht als Pflicht. [Test](../tests/jacobs-iii-01.md).
+
+- C-SAKI-01: Bei Missverständnissen jede Replik aus dem lokalen Wissensstand und Gesprächsziel ableiten; keine künstliche Dummheit oder grundlose Verweigerung einer naheliegenden Klärung. [Analyse](../research/analyses/saki-open-window.md).
