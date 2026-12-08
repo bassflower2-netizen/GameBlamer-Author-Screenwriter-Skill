@@ -271,3 +271,6 @@
 
 ## 0.3.87 — 2026-12-08
 - H-BASE-01: schleichender Umgebungshorror über Normalität, Abweichung und Überprüfung; Originaltest mit Gegenfassungen. Interne Synthese, keine neue Quellenlektüre.
+
+## 0.3.88 — 2026-12-08
+- T-MOTIF-01: wiederkehrende Albtraummotive, Variation und Nachwirkung; Originaltest mit drei Traumsequenzen. Interne Synthese, keine neue Quellenlektüre.
