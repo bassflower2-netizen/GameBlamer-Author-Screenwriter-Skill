@@ -1,0 +1,5 @@
+# Originaltest – Emotionskontrast
+Prämisse: Publikum sah, wie ein unbesetzter Garderobenspiegel die Bewegung einer Person verzögert wiedergab. Lea hat das nicht gesehen. Ben ist im Flur.
+A: LEA: Dieser Spiegel ist bestimmt gefährlich. BEN: Du solltest Angst haben. Lea geht trotzdem hinein.
+B: INT. GARDEROBE – NACHT. Lea legt ihren Schal auf den Tisch. LEA: Ben, hast du meine Jacke gesehen? BEN (aus dem Flur): An der Tür. Lea dreht sich zur Tür. Im Spiegel bleibt ihr Abbild dem Tisch zugewandt. Lea nimmt die Jacke und geht hinaus. Erst dann dreht sich das Abbild um.
+Prüfung: Lea bleibt unbesorgt, Publikum hat sichtbaren Befund und Vorwissen. Dialog dient ihrem konkreten Ziel. Keine Behauptung über Ursache oder tatsächliche Gefahr; der Spiegel ist zunächst unheimlich, nicht nachweislich gefährlich. Alternative: Lea bemerkt Abweichung und beide teilen Angst. A verletzt Wissensstand und motiviert Verhalten schlecht. B benötigt etablierte Sichtachse und Regel der Verzögerung; genaue Verzögerungsdauer nicht festgelegt. Qualitative Prüfung, keine Publikums- oder Modellmessung.

@@ -235,3 +235,6 @@
 
 ## 0.3.75 — 2026-12-08
 - Kompaktexport: zehn nachträgliche Ergänzungen in vier bestehende Themenblöcke integriert; Vollregeln unverändert. Vorgänger-CI 48102440844 erfolgreich. Keine Modellmessung.
+
+## 0.3.76 — 2026-12-08
+- F-MUN-05: Figurenemotion und Zuschaueremotion getrennt planen; Primärtextlektüre Münsterberg VI und Originaltest.
