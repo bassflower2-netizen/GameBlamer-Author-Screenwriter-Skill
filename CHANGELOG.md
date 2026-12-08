@@ -334,3 +334,6 @@
 
 ## 0.3.108 — 2026-12-08
 - D-UPTAKE-01: Wahrnehmung, Verständnis, Publikumswissen und Reaktion; Clark-Kapitelzusammenfassung und Bordwell-Fachbeitrag; Originalprobe mit Revision und Gegenproben. Produktionsübergabe und Exporte synchronisiert. Nur redaktionelle Prüfung.
+
+## 0.3.109 — 2026-12-08
+- D-EMCONT-01: emotionale Kontinuität, Ausdruck versus Erleben, motivierte Zustandsänderung und Zeitsprünge; acht redaktionell geprüfte Mutationen; Exporte und Übergabe/Qualitätsgates ergänzt. Gross-Abstract-Auszüge und ScreenSkills-Rollenübersicht; keine unabhängige Modell- oder Renderprüfung.
