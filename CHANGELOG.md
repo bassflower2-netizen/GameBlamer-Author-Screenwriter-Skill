@@ -547,3 +547,6 @@
 
 ## 2026-12-09 — Humor und Hierarchie (0.3.123 unverändert)
 - Kant/Norman 2019 vertieft (Teiltext), vierteilige originale Dialogsequenz und Grenzen dokumentiert.
+
+## 2026-12-09 — Hierarchie und Humor (0.3.123 unverändert)
+- Kant/Norman Z.394–494 vertieft; achtteiliger Originaltest Die rote Lampe mit kritischer Selbstprüfung. Keine neue Regel.
