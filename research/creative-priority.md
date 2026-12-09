@@ -130,3 +130,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Der letzte Samstag – Gegenfassung (09.12.2026)
 [Fassung B](../tests/integrated-ensemble-market-final.md): zehn Szenen, konkrete Verluste und bedingte politische Unterstützung, Wissensprüfung und A/B-Vergleich. Commit 2db3113f5ae6e8524d88dc7635b475e435264fa5. Nächster Schritt: Regelmodule auf Entscheidungskosten prüfen und Genretransfer.
+
+## Ensemble-Regelabgleich (09.12.2026)
+[Audit und Horror-Transferminiatur](analyses/ensemble-cost-rule-audit.md), Commit 765d7f63b76a1766a3cd193a354bdf5161e8d535. Bestehende Regeln ausreichend; B-Kontinuität auf 1/2 korrigiert, Gesamt 14/16. Nächster Schritt vollständige Horror-Ensemblegeschichte.
