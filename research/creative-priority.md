@@ -184,3 +184,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Humor und Hierarchie (09.12.2026)
 [Analyse und vierteilige Dialogsequenz](analyses/kant-norman-humor-hierarchy.md), Commit f1d530daa613fed2bcd602f7048032c8b2d81ca3. Keine neue Regel. Nächster Schritt restliche Abschnitte und längere Originalgeschichte.
+
+## Hierarchie und Humor – integrierter Test (09.12.2026)
+[Quellenvertiefung](analyses/kant-norman-humor-hierarchy.md) und [Die rote Lampe](../tests/integrated-hierarchy-radio-01.md), acht Szenen, Commit dd56dd816a1d61f8855765dc11e8995317bb053a, Selbstprüfung 12/16. Nächster Schritt vollständige Gegenfassung und verbleibende Quellenabschnitte.
