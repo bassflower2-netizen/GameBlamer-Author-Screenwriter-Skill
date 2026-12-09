@@ -223,3 +223,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Die Antwort von nebenan – Fassung C (09.12.2026)
 [Konsolidierte Fassung](../tests/integrated-horror-interpreter-consolidated.md), Commit de01a34ce5e09bf1bee99084e4d1b4a0c9267607. Neun Szenen, konsistentes Zustimmungsmotiv, getrennte Wahrnehmungsnotizen, vorläufig 14/16 ohne nachgewiesenen Punktgewinn. Nächster Schritt Quellenlektüre zu Erwartungsangst.
+
+## Der zweite Schlüssel – A und B (09.12.2026)
+[Original](../tests/integrated-subtext-key-01.md), [Gegenfassung](../tests/integrated-subtext-key-final.md), Commit 5aa5001427820b805c21e0f6edd587fa549fb780. SEP Abschnitte 1–4 erneut direkt geprüft; acht Szenen, Selbstbewertung 13/16 und 14/16. Nächster Schritt kritische Gegenprüfung und Genretransfer.
