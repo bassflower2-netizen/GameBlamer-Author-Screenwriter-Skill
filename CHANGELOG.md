@@ -490,3 +490,6 @@
 
 ## 2026-12-09 — Ensemble-Tragikomödie (0.3.122 unverändert)
 - Zehn Szenen mit kausal gekoppelten Figurensträngen, Wissensprüfung und lokaler Revision ergänzt. Keine neue Quelle oder Regel.
+
+## 2026-12-09 — Ensemble-Gegenfassung (0.3.122 unverändert)
+- Vollständige Fassung B mit konkreten Entscheidungskosten und redaktionellem Vergleich ergänzt. Keine neue Quelle oder Regel.
