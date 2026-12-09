@@ -17,3 +17,8 @@ Beschluss des Nutzers, 08.12.2026. Nur Author & Screenwriter weiterentwickeln, s
 - Revision: vollständige Vergleichsfassungen, konkrete Textbelege, Leserperspektive, sprachliche Präzision. Optional unabhängige Rückmeldung; keine behauptete Verbesserung ohne belastbaren Vergleich.
 
 Drehbuch- und Prosaformen getrennt behandeln. Kamera, Generator, Promptsyntax, Workflow, Referenzslots und technische Produktion sind nicht Gegenstand dieser Entwicklungsagenda. Bei ausdrücklich beauftragter Produktion kann der freigegebene Autorentext später separat übergeben werden.
+
+## Priorisierte Drehbuchsammlung (Nutzerhinweis, 09.12.2026)
+- https://www.screenwriter.ch/index.cfm?page=102784 — direkter Abruf am 09.12.2026 fehlgeschlagen; Inhalt und Veröffentlichungsrechte nicht verifiziert. Recherchekandidat, keine ausgewertete Quelle.
+- Pulp Fiction: Alltagsdialog, Beziehungsarbeit, Gesprächswechsel, Spannungsfunktion und nichtlineare Kausalität. Erst autorisierte Fassung und konkrete Seiten identifizieren; bei fehlendem Zugang auf offiziell veröffentlichte Autorengespräche oder andere autorisierte Drehbücher ausweichen.
+- Vergleichsaufgabe: zwei vollständige Originalfassungen einer Szene, in der ein alltägliches Gespräch zugleich Beziehung und eine spätere Entscheidung vorbereitet. Gegenprobe: Nebenthema streichen und prüfen, ob Beziehung, Spannung oder Payoff tatsächlich leiden. Keine Stilimitation, keine fremden Dialogkopien.
