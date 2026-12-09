@@ -1,0 +1,14 @@
+# Eigenständiges Gegnerhandeln statt bloßer Hindernisfunktion
+09.12.2026 · Tatsächlich gelesene Abschnitte:
+- Henrik Ibsen, An Enemy of the People (1882), Project Gutenberg #2446, historische englische Übersetzung, https://www.gutenberg.org/cache/epub/2446/pg2446-images.html ; Webzeilen 854–938 und 942–972 (Akt II). Nicht der gesamte Akt. Historische Quelle; keine moderne Übersetzung übernommen.
+- John August / Craig Mazin, Scriptnotes 75, Villains (2013), https://johnaugust.com/2013/scriptnotes-ep-75-villains-transcript ; Z.163–182,236–316. Geschütztes öffentliches Transkript, keine Audioanalyse.
+- August / Mazin, Scriptnotes 590, Anti-Villains (2023), https://johnaugust.com/2023/scriptnotes-episode-590-anti-villains-transcript ; Z.210–229. Geschütztes öffentliches Transkript, keine Audioanalyse.
+
+## Beobachtungen
+Ibsen: Der Bürgermeister bringt in die Auseinandersetzung eigene Recherchen zu Reparaturkosten und Ausfallzeit ein; er verfolgt also schon vor dem Gespräch eine Strategie. Seine wirtschaftlichen Befürchtungen, institutionelle Stellung und sein Ruf greifen ineinander. Die Gegenfigur bestreitet die Vertretbarkeit seiner Lösung. Als er erfährt, dass die Presse bereits informiert ist, verändert er sein Vorgehen und macht persönliche Folgen geltend. Die Behauptung des Gemeinwohls ist nicht dasselbe wie dessen tatsächliche Sicherung. Die Passage legt eine Interessenkollision nahe; sie beweist nicht, welche seiner Äußerungen subjektiv aufrichtig sind.
+Scriptnotes 75: Dramatische Passung zwischen Gegenspieler und Hauptfigur, eigenständige Perspektivprobe und selektive Offenlegung. Ein ausführlicher Gegnerentwurf braucht keine ebenso ausführliche Exposition. Die Diskussion lässt auch schwer erklärbare, existenzielle Bedrohungen zu. Scriptnotes 590: Figuren können beharrlich sein und ihre Entscheidungen selbst rechtfertigen, ohne dass der Text deren Folgen entschuldigen muss. Keine allgemeingültige psychologische Typologie.
+
+## Transfer und Duplikatprüfung
+A-STEV-03/04 und A-PERSONA-01 behandeln bereits Motivation, Ressourcen, Grenzen, Widerstand und Selbstdarstellung. Die zusätzliche Entwurfsprobe präzisiert A-STEV-04: eigenständiges Vorhaben ohne Hauptfigur; tatsächliche Abhängigkeit von anderen; konkrete Gegenreaktionen auf unterschiedliche Entscheidungen; Trennung von interner Planung und Publikumsperspektive. Keine neue Regel-ID. Keine Vorschrift für einen sympathischen oder menschlich rationalen Gegner. Die Fachquellen sind professionelle Praxispositionen und einzelne literarische Beobachtungen, keine empirische Wirksamkeitsstudie.
+
+[Der letzte freie Platz](../../tests/antagonist-dependence-01.md): zwei vollständige Originalkurzdrehbücher mit identischer Prämisse und verschiedenen Handlungen der Hauptfigur. Keine fremden Figuren, Dialoge oder Handlungsmuster übernommen. Redaktionelle Selbstprüfung; keine unabhängige Lesung, Aufführung oder Modellprüfung.

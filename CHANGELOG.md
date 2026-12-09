@@ -457,3 +457,6 @@
 
 ## 2026-12-09 — Schwierige Entscheidungen (Version 0.3.121 unverändert)
 - Scriptnotes 65/655/665 in dokumentierten Ausschnitten ausgewertet. F-ARC-01 in Kern, Dramaturgiemodul und drei Exporten präzisiert; Das letzte Tonband: zwei vollständige Originalfassungen mit gegensätzlichen Entscheidungen, nachvollziehbarer Ressourcenbegrenzung und bleibenden Folgen. Quellenregister und Agenda ergänzt. Keine neue Regel-ID, unabhängige Lesung oder Modellprüfung. Kein Eingriff in Filmprojekt oder H3 Director.
+
+## 2026-12-09 — Eigenständige Gegenspieler (Version 0.3.121 unverändert)
+- Ibsen, Ein Volksfeind II, und Scriptnotes 75/590 in dokumentierten Textabschnitten ausgewertet. A-STEV-04 in Skill, Dialogmodul und drei Exporten präzisiert. Der letzte freie Platz: zwei vollständige Originalkurzdrehbücher, Perspektivprobe und Vergleich unterschiedlicher Konfliktfolgen. Quellenregister und Agenda ergänzt. Keine neue Regel-ID, vollständige Quellenlektüre, unabhängige Lesung oder Modellprüfung. Keine Änderung am Filmprojekt oder H3 Director.
