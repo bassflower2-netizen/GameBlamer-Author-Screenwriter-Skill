@@ -469,3 +469,6 @@
 
 ## 2026-12-09 — Sprachregister im Familienbetrieb (0.3.122 unverändert)
 - [Die zweite Lieferung](tests/integrated-register-baeckerei-01.md): sieben Szenen, lokale Dialoggegenprobe, redaktionelle Selbstevaluation; Testcommit df2dcda136d2ef5df41f8251823f229825850c7e. Agenda nachgeführt. Keine neue Regel, Quellenlektüre oder Exportänderung; keine unabhängige Prüfung.
+
+## 2026-12-09 — Mehrsträngiges Beziehungsdrama (0.3.122 unverändert)
+- Das leere Deck: elf Szenen, Wissensprüfung, Kausalitätsprüfung und lokale Revision. Keine vollständige A/B-Fassung, neue Quelle oder unabhängige Prüfung. Agenda ergänzt.
