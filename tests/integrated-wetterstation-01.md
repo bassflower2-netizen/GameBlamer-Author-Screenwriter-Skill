@@ -23,7 +23,7 @@ MARA
 Nass.
 
 ### 2. INT. WETTERSTATION – WENIG SPÄTER
-Ein grünes Licht am Aufnahmegerät. Mara liest die erste Karte. Bodo hält den Schirm hoch.
+Ein grünes LIVE-Licht am Übertragungsgerät. Mara liest die erste Karte. Bodo hält den Schirm hoch.
 MARA
 Am Nachmittag erwarten wir einzelne Schauer.
 Bodo öffnet unter dem Tisch heimlich die Schublade und drückt den Demonstrationsschalter. Ein kleiner Tropfen fällt aus dem grünen Rohr auf seinen Schirm.
@@ -34,10 +34,10 @@ INES
 Drei Millimeter in einer Minute.
 MARA
 Mach aus.
-Bodo drückt erneut. Der Schalter bleibt eingedrückt. Otto greift nicht hinein. Er zieht den vorgesehenen Netzstecker des Apparats aus der Wand. Der Regen läuft weiter.
+Bodo drückt erneut. Der Schalter bleibt eingedrückt. Otto greift nicht hinein. Er zieht den vorgesehenen, noch trockenen Netzstecker des Apparats aus der Wand. Der Regen läuft weiter.
 OTTO
 Das war der Strom. Das da ist offenbar was anderes.
-Ines stellt einen Eimer unter das Rohr. Mara hält ihre Karte weiter hoch. Sie schaltet das Mikrofon aus; das Aufnahmegerät leuchtet weiter, ohne Ton.
+Ines stellt einen Eimer unter das Rohr. Mara hält ihre Karte weiter hoch. Sie schaltet das Mikrofon aus; das Übertragungsgerät leuchtet weiter, ohne Ton.
 MARA
 Keiner rührt irgendwas an.
 Der Papierregenschirm weicht durch. Bodo hält jetzt nur noch einen Stiel.
@@ -82,8 +82,8 @@ OTTO
 Dann wissen wir wenigstens, was wir nicht wissen.
 Mara schaut auf die durchnässten Karten. Bodo steht an der Tür, die wartenden Besucher draußen unter dem Vordach. Sie nimmt das Mikrofon, schaltet es ein.
 MARA
-Unsere heutige Vorführung endet vorzeitig. Der Apparat bleibt außer Betrieb. Das Wetter draußen ist weiterhin echt.
-Sie beendet die Aufnahme. Ines hängt ein Sperrschild an die Bedienklappe.
+Unsere heutige Vorführung endet vorzeitig. Der Apparat wird gesperrt. Bitte halten Sie sich vom roten Auslass fern. Das Wetter draußen ist weiterhin echt.
+Sie beendet die Übertragung. Ines hängt ein Sperrschild an die Bedienklappe.
 MARA
 Bodo kriegt morgen die Beschwerdebriefe.
 INES
@@ -118,8 +118,8 @@ MARA
 Setz dich hin.
 Sie schaltet das Mikrofon ein.
 MARA
-Die Vorführung endet vorzeitig. Der Apparat bleibt außer Betrieb.
-Sie beendet die Aufnahme. Ines hängt das Sperrschild an die Klappe. Otto stellt den Eimer zurück.
+Die Vorführung endet vorzeitig. Der Apparat wird gesperrt. Bitte halten Sie sich vom roten Auslass fern.
+Sie beendet die Übertragung. Ines hängt das Sperrschild an die Klappe. Otto stellt den Eimer zurück.
 ENDE DER ALTERNATIVSZENE.
 
 ## Redaktionelle Prüfung
