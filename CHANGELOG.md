@@ -361,3 +361,7 @@
 
 ## 0.3.117 — 2026-12-08
 - Nutzerpriorität verbindlich festgelegt: literarische und dramaturgische Qualität vor Produktionsübergabe; kreative Forschungsagenda mit vollständigen Schreib- und Revisionsfassungen, Roman/Prosa und Langformat. Exporte synchronisiert. Keine neue Modell-, Literatur- oder Qualitätsprüfung behauptet.
+
+
+## 2026-12-09 — kreative Vertiefung (Modulrevision, Versionsnummer unverändert)
+- Scriptnotes 667: Kuritzkes/August, ausgewählte Abschnitte zum Vergleich von Challengers-Fassungen, Figurenkontext und sozialer Textur. D-VOICE im Dialogmodul präzisiert, keine neue Regel-ID. Vollständiger Originalvergleich Nachtwäsche, Quellenregister und Analyse ergänzt. Redaktionelle Selbstbewertung, keine unabhängige Lesung; keine Volllektüre von Pulp Fiction. Kern-SKILL und statische Exporte unverändert; Modulrevision dort noch nicht gespiegelt.
