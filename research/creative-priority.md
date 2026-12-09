@@ -226,3 +226,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Der zweite Schlüssel – A und B (09.12.2026)
 [Original](../tests/integrated-subtext-key-01.md), [Gegenfassung](../tests/integrated-subtext-key-final.md), Commit 5aa5001427820b805c21e0f6edd587fa549fb780. SEP Abschnitte 1–4 erneut direkt geprüft; acht Szenen, Selbstbewertung 13/16 und 14/16. Nächster Schritt kritische Gegenprüfung und Genretransfer.
+
+## Der zweite Schlüssel – Gegenprüfung (09.12.2026)
+[Audit und Genretransfer](analyses/subtext-key-revision-audit.md), Commit 0132e13173b3feafc7b8dcdbff67417f7456725b. Acht Befunde, B auf 12/16 korrigiert, SEP direkt erneut gelesen, drei originale Horrorkomödienszenen. Nächster Schritt C und längerer Genretransfer.
