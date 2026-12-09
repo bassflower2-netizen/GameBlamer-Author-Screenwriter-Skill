@@ -214,3 +214,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Die Auflage – Gegenprüfung (09.12.2026)
 [Audit und Genretransfer](analyses/community-print-revision-audit.md), Commit 17ca5c5f9f2f6ca4c9f663bc0437c52ef2a23a1f. Acht Befunde, B vorläufig 12/16. Nächster Schritt psychologischer Horror bei Wohnungsübergabe, vollständige Originalsequenz.
+
+## Die Antwort von nebenan (09.12.2026)
+[Originaldrehbuch A](../tests/integrated-horror-interpreter-01.md), neun Szenen, Commit 24f23354701553b7648f89379374ed2584b7132e. Informationskette, getrennte Wahrnehmung, Selbstbewertung 12/16. Nächster Schritt vollständige B mit konkreten Kosten und stärkerer Gegenprobe.
