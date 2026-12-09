@@ -95,9 +95,9 @@ Sie hatte das schon oft gehört. Meistens beruhigte sich der Regen, sobald man d
 
 Diesmal nicht.
 
-## 3. Die Eins im Kalender
+## 3. Die Sieben im Kalender
 
-Bruns kam eine Viertelstunde später. Er trug eine verknitterte Papiertüte und hielt Mette eine Kugel Eis hin.
+Bruns kam eine Viertelstunde später. Er hielt Mette eine Eiswaffel mit einer Kugel Eis hin und trug eine verknitterte Papiertüte in der anderen Hand.
 
 „Erdbeere.“
 
@@ -105,13 +105,13 @@ Bruns kam eine Viertelstunde später. Er trug eine verknitterte Papiertüte und 
 
 „Deshalb Erdbeere.“
 
-Mette nahm das Glas aus der Kammer. Der Deckel saß schief. Sie hielt es ihm hin; er sah plötzlich sehr aufmerksam aus.
+Mette nahm das Glas aus der Kammer. Der Deckel saß schief. Bruns stellte die Eiswaffel in die leere Tasse auf dem Tresen und steckte die Tüte in seine Jacke. Sie hielt es ihm hin; er sah plötzlich sehr aufmerksam aus.
 
 „Das war vorher nicht.“
 
 „Nehmen Sie es.“
 
-Er fasste das Glas am Boden und trug es hinaus. Mette sah durchs Fenster, wie er es auf dem Marktplatz in die Mitte zwischen Brunnen und Denkmal stellte, den Deckel abschraubte und zu seinem Wagen rannte. Die Wolke darin quoll nach oben, breitete sich über dem Pflaster aus und ließ einen ordentlichen, warmen Sommerregen fallen. Eine Frau am Brunnen schrie auf. Bruns hielt die Eiswaffel über den Kopf, ohne Erfolg.
+Er fasste das Glas am Boden und trug es hinaus. Mette sah durchs Fenster, wie er es auf dem Marktplatz in die Mitte zwischen Brunnen und Denkmal stellte, den Deckel abschraubte und zu seinem Wagen rannte. Die Wolke darin quoll nach oben, breitete sich über dem Pflaster aus und ließ einen ordentlichen, warmen Sommerregen fallen. Eine Frau am Brunnen schrie auf. Bruns hielt die leere Papiertüte aus seiner Jackentasche über den Kopf, ohne Erfolg.
 
 Als Mette wieder in die Kammer ging, war es still.
 
@@ -119,7 +119,7 @@ Nicht angenehm still. Es war die Art von Stille, die entsteht, wenn in einer Woh
 
 Auf dem hintersten Regal stand ein Glas ohne Etikett. Dahinter noch eines.
 
-Mette zog den Wandkalender heran. In der Buchungszeile für das Jubiläum vom Sonntag befand sich eine Korrektur: eine Sechs war zu einer Sieben überschrieben worden. Sie selbst hatte die Sieben am Sonntag geschrieben, als sie für das Jubiläum des Musikvereins zusätzliche Trockenheit freigegeben hatte. Sechs Stunden hatte sie zur Rückgabe eingetragen; die siebte fehlte. Das erste Glas gehörte also zum Jubiläum. Das zweite war kein Glas. Es war seine Spiegelung in der Glastür.
+Mette zog den Wandkalender heran. In der Buchungszeile für das Jubiläum vom Sonntag befand sich eine Korrektur: eine Sechs war zu einer Sieben überschrieben worden. Sie selbst hatte die Sieben am Sonntag geschrieben, als sie für das Jubiläum des Musikvereins zusätzliche Trockenheit freigegeben hatte. Sechs Stunden hatte sie zur Rückgabe eingetragen und sechs Etiketten gedruckt. Das siebte Glas hatte sie beim Einlagern nach hinten gestellt. Für das Etikett hatte sie später Zeit haben wollen. Das erste Glas gehörte also zum Jubiläum. Das zweite war kein Glas. Es war seine Spiegelung in der Glastür.
 
 Sie nahm das einzelne Glas vorsichtig herunter.
 
@@ -179,7 +179,7 @@ Mette blieb neben dem Eimer stehen. Draußen zog der Schützenverein mit seinen 
 
 „Ich dachte nur.“
 
-Mette rief die Musiklehrerin an. Die wusste von einem Saal in der ehemaligen Feuerwache, dort probte der Chor am Vormittag. Der Schlüssel lag im Vereinsheim. Der Saal war frei ab zwei. Die Bühne konnte dort nicht aufgebaut werden, aber es gab ein Klavier und vierzig Stühle.
+Mette rief die Musiklehrerin an. Die wusste von einem Saal in der ehemaligen Feuerwache, dort probte der Chor am Vormittag. Der Schlüssel lag im Vereinsheim. Der Saal war frei ab zwei. Die Bühne konnte dort nicht aufgebaut werden, aber es gab ein Klavier und vierzig Stühle. Die Lehrerin wollte die Familien informieren. Mette strich die Vormerkung für das Schulkonzert, bevor die Regenstunde dafür eingefangen wurde.
 
 Dann rief sie den Bauhof erneut an. Der Platz musste für die Rückgabe gesperrt und die Bühnentechnik abgebaut werden. Der Mitarbeiter fragte nach der Nummer des Verursachers.
 
@@ -247,7 +247,7 @@ Jule zog die Lippen zusammen, um nicht zu lachen. „Das war Absicht.“
 
 „Natürlich.“
 
-Sie aßen. Der Regen hörte auf, und die ersten Leute gingen über den noch nassen Marktplatz. Mette sah zu ihrem Eimer, der mitten auf dem Pflaster stand. Die Mitarbeiter des Bauhofs warteten noch, bis das Gewitter ganz abgezogen war; sie würde den Eimer erst nach der Freigabe holen. Für die Konzertstunde musste sie keine weitere Trockenheit buchen: Die Vormerkung für das Konzert hatte sie bei der Verlegung storniert, bevor die Stunde eingefangen wurde. Sie würde auch den roten Kreis im Kalender stehen lassen.
+Sie aßen. Der Regen hörte auf, und die ersten Leute gingen über den noch nassen Marktplatz. Mette sah zu ihrem Eimer, der mitten auf dem Pflaster stand. Die Mitarbeiter des Bauhofs warteten noch, bis das Gewitter ganz abgezogen war; sie würde den Eimer erst nach der Freigabe holen. Sie würde auch den roten Kreis im Kalender stehen lassen.
 
 Jule zeigte auf Mettes Becher.
 
