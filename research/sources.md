@@ -217,3 +217,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-HCDIST Vertiefung (09.12.2026): McGraw/Warren 2010, Autoren-PDF S.1141–1145, Theorie und Studien 1–4; keine vollständige Artikellektüre. [Primärlektüre und Grenzen](analyses/benign-violation-primary-reading.md).
 
 - R-HCDIST Fortsetzung (09.12.2026): McGraw/Warren 2010 S.1146–1148, Studie 5, Diskussion, Schluss und Anmerkungen eingesehen; Haupttextlektüre abgeschlossen, keine Einzelprüfung der Referenzen. [Analyse](analyses/benign-violation-primary-reading.md).
+
+- R-HCDIST Vertiefung 2012 (09.12.2026): OnlineFirst S.1–2, Abstract und Theorie eingesehen; Einzelstudien noch offen. [Analyse](analyses/humor-distance-severity-2012.md).
