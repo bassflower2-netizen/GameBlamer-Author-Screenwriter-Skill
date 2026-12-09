@@ -145,3 +145,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Gruppenbeziehungen unter Bedrohung (09.12.2026)
 [Drury-Korrekturprüfung](analyses/drury-emergency-communication.md) nachgetragen (Commit 06ec34644a3b228dece57dd90b7ed942470b4937). [Drei Vergleichssequenzen](../tests/group-relationship-threat-01.md), Commit a40cab19f7d852bbad79b686783027e6d8bb7bbe. Nächster Schritt gezielter Regelabgleich zur situativen Gruppenidentität.
+
+## 0.3.123 – situativer Gruppenzusammenhalt (09.12.2026)
+D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) und [Vergleichssequenzen](../tests/group-relationship-threat-01.md) präzisiert. Keine neue Regel-ID. Nächster Schritt: vollständige längere Originalgeschichte mit entstehender und wieder veränderter Gemeinschaft; keine unabhängige Validierung.
