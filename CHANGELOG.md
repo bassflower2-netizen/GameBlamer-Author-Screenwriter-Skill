@@ -592,3 +592,6 @@
 
 ## 2026-12-09 — Subtext-Audit (0.3.123 unverändert)
 - Acht Befunde, korrigierte Selbstbewertung und dreiteiliger Genretransfer; SEP erneut direkt geprüft, keine neue Regel.
+
+## 2026-12-09 — Subtext-Fassung C (0.3.123 unverändert)
+- Konsolidierte acht Szenen nach Gegenprüfung, keine neue Regel oder Quellenlektüre.
