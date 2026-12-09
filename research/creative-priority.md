@@ -109,3 +109,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Mehrsträngiges Beziehungsdrama (09.12.2026)
 [Das leere Deck](../tests/integrated-knowledge-ferry-01.md): elf Szenen über acht Kalendertage, Wissens- und Kausalitätsprüfung, lokale Revision. Testcommit 6fbcb76628a7b66cbfffa0b54e3336089764ea98. Keine neue Regel oder Quellenlektüre; vollständige Gegenfassung mit früher Offenlegung und vertiefter Ausschussentscheidung als nächster Schritt.
+
+## Das leere Deck – vollständige Gegenfassung (09.12.2026)
+[Fassung B und Vergleich](../tests/integrated-knowledge-ferry-final.md): elf Szenen, frühere Offenlegung, konkrete wirtschaftliche Alternativen, ausgearbeiteter Ausschusskonflikt. Redaktionelle Präferenz B; keine unabhängige Prüfung oder neue Quellenlektüre. Commit 26377f76053a05bc2a5c18243ca6ac5a7632e2a4. Nächster Schritt: gezielte Quellenlektüre zu Informationsverteilung und parallelen Handlungssträngen, genreübergreifende Gegenprobe.
