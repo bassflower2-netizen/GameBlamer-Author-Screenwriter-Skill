@@ -577,3 +577,6 @@
 
 ## 2026-12-09 — Die Auflage Audit (0.3.123 unverändert)
 - Acht Befunde, alternative visuelle Schlusspointe, korrigierte Selbstbewertung und Horrortransfer dokumentiert.
+
+## 2026-12-09 — Die Antwort von nebenan A (0.3.123 unverändert)
+- Neun zusammenhängende Horrorszenen mit asymmetrischem Figurenwissen, Entscheidungsfolgen und kritischer Selbstprüfung.
