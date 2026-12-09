@@ -589,3 +589,6 @@
 
 ## 2026-12-09 — Der zweite Schlüssel A/B (0.3.123 unverändert)
 - Acht Szenen je Fassung, Subtext, frühere Vorbereitung, eigenständige Nebenfigur und offene Beziehungsfolgen; SEP direkt geprüft, keine neue Regel.
+
+## 2026-12-09 — Subtext-Audit (0.3.123 unverändert)
+- Acht Befunde, korrigierte Selbstbewertung und dreiteiliger Genretransfer; SEP erneut direkt geprüft, keine neue Regel.
