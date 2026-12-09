@@ -187,3 +187,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Hierarchie und Humor – integrierter Test (09.12.2026)
 [Quellenvertiefung](analyses/kant-norman-humor-hierarchy.md) und [Die rote Lampe](../tests/integrated-hierarchy-radio-01.md), acht Szenen, Commit dd56dd816a1d61f8855765dc11e8995317bb053a, Selbstprüfung 12/16. Nächster Schritt vollständige Gegenfassung und verbleibende Quellenabschnitte.
+
+## Die rote Lampe – Gegenfassung (09.12.2026)
+[Fassung B](../tests/integrated-hierarchy-radio-final.md), acht Szenen, Budget- und Entscheidungskette, Selbstbewertung 13/16 gegenüber 12/16. Commit cd9158cdf2b11458b83375d45d68607fdd59d626. Nächster Schritt kritische Gegenprüfung und tatsächliche Quellenprüfung Kant/Norman.
