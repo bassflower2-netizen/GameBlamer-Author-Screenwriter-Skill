@@ -59,12 +59,12 @@ Den Plan hat damals ein Zauberkünstler gestiftet. Immer flach lassen, wenn was 
 LUTZ
 Den Bus könntest du gleich mitnehmen. Ist jetzt vorgeführt.
 
-Jan stellt den Bus in die Archivkiste. Vera legt zwei schwere Aktenordner auf die beiden äußeren Faltfelder. Der mittlere Marktplatz liegt zwischen ihnen. Die Faltfelder bleiben flach.
+Jan stellt den Bus in die offene Archivkiste auf dem Tresen. Vera legt zwei schwere Aktenordner auf die beiden äußeren Faltfelder. Der mittlere Marktplatz liegt zwischen ihnen. Die Faltfelder bleiben flach.
 
 VERA
 Morgen holt das Archiv den ab. Wir lassen den liegen.
 
-Nora nimmt die Aufnahme wieder auf, diesmal auf die Ente gerichtet.
+Nora filmt kurz die Ente und stoppt die Aufnahme.
 
 ### 3. INT./EXT. TOURISTENINFORMATION, EINGANG – SPÄTER
 Lutz telefoniert mit einer Interessentin.
@@ -116,7 +116,7 @@ Wir haben noch eine kleine organisatorische Frage.
 ## Akt II – Eine Stadt aus Papier
 
 ### 4. INT. TOURISTENINFORMATION – 17 UHR
-Nora stellt die Kamera auf einen niedrigen Tisch, richtet sie auf den Plan.
+Nora stellt die Kamera auf einen niedrigen Tisch, richtet sie auf den Plan und startet die Aufnahme.
 
 NORA
 Ein letztes Bild vom alten Stadtplan.
@@ -222,10 +222,10 @@ Lutz steht auf und sieht die Ente. Ein Stück gelbe Farbe ist am Entenfuß abges
 LUTZ
 Was habt ihr denn mit der gemacht?
 
-Jan öffnet den Mund. Lutz sieht den gefalteten Plan.
+Jan öffnet den Mund. Lutz sieht den gefalteten Plan. Er schaut zu Nora, dann auf den Entenfuß.
 
 LUTZ
-Ach so.
+Ach so. Gut. Vierzig.
 
 ## Akt III – Abholung
 
@@ -252,7 +252,7 @@ Den hab ich auch noch.
 
 Jan sagt nichts.
 
-Nora löscht den Clip. Sie stoppt beim Clip vom Plan.
+Nora löscht den Clip mit Jan. Sie blättert bis zum Clip vom Plan.
 
 NORA
 Den auch?
