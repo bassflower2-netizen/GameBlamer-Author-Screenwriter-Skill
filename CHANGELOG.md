@@ -466,3 +466,6 @@
 
 ## 2026-12-09 — Beziehungsdialog über mehrere Tage (Version 0.3.122 unverändert)
 - Tschechow, Die Dame mit dem Hündchen III–IV, und Scriptnotes 360/609 in dokumentierten Textabschnitten ausgewertet. D-VOICE-01/02 in Kern, Dialogmodul und drei Exporten präzisiert. Mittwoch ist zu: zwei vollständige Sieben-Szenen-Fassungen über fünf Tage; Vergleich von Gesprächsreaktionen, Anwesenheit Dritter, direkter Rede und beobachtbarer Vertrauensänderung. Quellenregister, Agenda und redaktionelle Prüfung ergänzt. Vorherige CI 48222353183 erfolgreich. Keine neue Regel-ID, unabhängige Lesung oder Modellprüfung. Kein Eingriff in Filmprojekt oder H3 Director.
+
+## 2026-12-09 — Sprachregister im Familienbetrieb (0.3.122 unverändert)
+- [Die zweite Lieferung](tests/integrated-register-baeckerei-01.md): sieben Szenen, lokale Dialoggegenprobe, redaktionelle Selbstevaluation; Testcommit df2dcda136d2ef5df41f8251823f229825850c7e. Agenda nachgeführt. Keine neue Regel, Quellenlektüre oder Exportänderung; keine unabhängige Prüfung.
