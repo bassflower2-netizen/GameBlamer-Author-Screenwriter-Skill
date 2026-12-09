@@ -580,3 +580,6 @@
 
 ## 2026-12-09 — Die Antwort von nebenan A (0.3.123 unverändert)
 - Neun zusammenhängende Horrorszenen mit asymmetrischem Figurenwissen, Entscheidungsfolgen und kritischer Selbstprüfung.
+
+## 2026-12-09 — Die Antwort von nebenan B (0.3.123 unverändert)
+- Vollständige Gegenfassung mit konkreten Entscheidungsfolgen, stärkerer Wissensgegenprobe und offener Schlusswendung; Grenzen dokumentiert.
