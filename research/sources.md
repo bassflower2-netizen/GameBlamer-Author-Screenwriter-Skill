@@ -209,3 +209,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-CHEKHOV-LADY-III-IV / R-SN-REL-360-609: Tschechow, Die Dame mit dem Hündchen (1899), historische englische Garnett-Übersetzung, ausgewählte Abschnitte III–IV; August/Mazin, Scriptnotes 360 (2018) und 609 (2023), ausgewählte Transkriptpassagen. Gelesen 09.12.2026; 609 ist Kompilation älterer Episoden, keine unabhängige Zweitquelle für deren Aussagen. URLs und genaue Zeilenbereiche in [Analyse](analyses/chekhov-scriptnotes-dialogue-over-time.md). Keine vollständige Werklektüre, Audioanalyse oder empirische Validierung.
 
 - R-BORDWELL-HITCH-2013 / R-BORDWELL-HEIST-2017: David Bordwell, öffentliche englische Webartikel vom 29.11.2013 und 12.10.2017, ausgewählte Abschnitte gelesen 09.12.2026. Geschützte Texte, keine vollständige Buchlektüre. URLs, Zeilen und Grenzen: [Analyse](analyses/bordwell-information-spotlight.md).
+
+- R-DRURY-2019: Drury et al., Frontiers in Public Health 7:141, DOI 10.3389/fpubh.2019.00141, CC BY; Response Phase Z.634–652 gelesen 09.12.2026. Korrekturhinweis nicht geprüft. [Analyse](analyses/drury-emergency-communication.md).
