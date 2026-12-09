@@ -3,7 +3,7 @@
 
 ### 1. INT. MÖBELHAUS, MUSTERWOHNUNG – ABEND
 
-Ein Wohnzimmer ohne vierte Wand. Zwölf Sofakissen. Eine Kommode mit einem roten Aufkleber: ABHOLUNG MORGEN.
+Ein Wohnzimmer ohne vierte Wand. Zwölf Sofakissen. Auf dem Sessel liegt ein einzelnes gelbes Zierkissen. Eine Kommode mit einem roten Aufkleber: ABHOLUNG MORGEN.
 
 HANNES stellt ein altes Foto auf die Kommode: zwei Kinder unter einem viel zu großen Regenschirm. Er rückt den Rahmen einen Fingerbreit nach links.
 
@@ -97,7 +97,7 @@ keiner rückt vom Fleck.
 Was ich einmal hingestellt hab,
 nimmt mir keiner weg.
 
-Pracht setzt ein Kissen auf Hannes' Schoß. Hannes lässt es herunterrutschen. Pracht hebt es wieder auf. Ina zieht ein Sofakissen weg; Pracht legt es augenblicklich zurück.
+Pracht setzt das gelbe Zierkissen vom Sessel auf Hannes' Schoß. Hannes lässt es herunterrutschen. Pracht hebt es auf und legt es wieder auf seinen Schoß. Ina zieht ein Sofakissen weg; Pracht legt es augenblicklich zurück.
 
 [Strophe]
 Keine Kratzer, keine Flecken,
@@ -121,7 +121,7 @@ Hannes schaut auf den leeren Rahmen.
 HANNES
 Ina. Pack das Foto ein.
 
-Sie legt es in den Karton. Pracht greift nach dem Karton. Hannes wirft das Kissen von seinem Schoß in die andere Richtung. Pracht wendet sich reflexartig dem Kissen zu.
+Sie legt es in den Karton. Pracht greift nach dem Karton. Hannes wirft das Kissen von seinem Schoß in die andere Richtung. Pracht wendet sich reflexartig dem gelben Kissen zu, hebt es auf und legt es auf das Verkaufspult.
 
 ### 3. INT. MUSTERWOHNUNG – FORTLAUFEND
 
@@ -193,4 +193,4 @@ Er schaut auf die beiden Kissen hinter seinem Rücken. Er beginnt erneut zu zäh
 ENDE.
 
 ## Redaktioneller Freigabevermerk
-C erhält die aufgemalte Toilette, den Zollstock, die körperliche Ablenkung und den Kissen-Zählgag aus A sowie Foto, konkrete Vorgeschichte und gesungenen Refrain aus B. Prachts Entscheidung bleibt aus seiner etablierten Fixierung motiviert: keine plötzliche Einsicht, kein freiwilliges Freilassen. Hannes handelt selbst und akzeptiert den Verkauf; Ina löst die Verriegelung durch den vorgeführten Schildwechsel, Edi beobachtet und ermöglicht die Flucht. Das Foto ist von 2 bis Ende im Karton; Ina übergibt ihn in Szene 4 an Hannes, Edis Zollstock bleibt bei ihm; Prachts Schlüssel steckt im Schloss, bis Ina öffnet. Kissen: 12 zu Beginn, Ina entnimmt 1, Pracht bringt 1 aus dem Nebenraum, Ina legt ihr Kissen auf die Kommode. Pracht legt das geworfene Kissen zurück und hebt das von Ina versteckte Kissen von der Kommode: zwölf auf dem Sofa, eines in der Hand. Die Bedrohung endet nur lokal; der Anruf ist keine bestätigte Sicherung des Hauses. Keine bestätigte Laufzeit, Komposition, Zuschauerwirkung oder unabhängige Lesung. 
+C erhält die aufgemalte Toilette, den Zollstock, die körperliche Ablenkung und den Kissen-Zählgag aus A sowie Foto, konkrete Vorgeschichte und gesungenen Refrain aus B. Prachts Entscheidung bleibt aus seiner etablierten Fixierung motiviert: keine plötzliche Einsicht, kein freiwilliges Freilassen. Hannes handelt selbst und akzeptiert den Verkauf; Ina löst die Verriegelung durch den vorgeführten Schildwechsel, Edi beobachtet und ermöglicht die Flucht. Das Foto ist von 2 bis Ende im Karton; Ina übergibt ihn in Szene 4 an Hannes, Edis Zollstock bleibt bei ihm; Prachts Schlüssel steckt im Schloss, bis Ina öffnet. Kissen: separates gelbes Sessel-Zierkissen am Ende auf dem Verkaufspult, nicht mitgezählt. Sofakissen: 12 zu Beginn, Ina entnimmt 1, Pracht bringt 1 aus dem Nebenraum, Ina legt ihr Kissen auf die Kommode. Pracht legt das geworfene Kissen zurück und hebt das von Ina versteckte Kissen von der Kommode: zwölf auf dem Sofa, eines in der Hand. Die Bedrohung endet nur lokal; der Anruf ist keine bestätigte Sicherung des Hauses. Keine bestätigte Laufzeit, Komposition, Zuschauerwirkung oder unabhängige Lesung. 
