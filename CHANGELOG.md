@@ -478,3 +478,6 @@
 
 ## 2026-12-09 — Horror-Komödie mit Wissensvorsprung (0.3.122 unverändert)
 - Bitte nicht abholen: acht Szenen, Wissensprüfung, lokale Revision und redaktionelle Selbstbewertung. Agenda ergänzt. Keine neue Quelle, Regel oder unabhängige Prüfung.
+
+## 2026-12-09 — Horror-Komödie Gegenfassung (0.3.122 unverändert)
+- Vollständige Fassung B, fünf Kontinuitätskorrekturen, korrigierte A-Bewertung und Vergleichsgrenzen dokumentiert.
