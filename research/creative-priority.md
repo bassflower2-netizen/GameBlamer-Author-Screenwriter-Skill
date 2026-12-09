@@ -208,3 +208,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Die Auflage (09.12.2026)
 [Originalkomödie](../tests/integrated-comedy-community-print-01.md), acht Szenen, Commit b198c927a4b3ebabbcd7bfc5772301ef6c8935ec, Selbstbewertung 11/16. Meyer-PDF erneuter Zugriff fehlgeschlagen. Regelabgleich D-SOC-01/C-SEQ-01/C-VIS-01 ohne neue Regel. Nächster Schritt vollständige B.
+
+## Die Auflage – Fassung B (09.12.2026)
+[Überarbeitung](../tests/integrated-comedy-community-print-final.md), acht Szenen, Commit 046b60efe1b99c3b5c71d625c63960e687c34a19. Papierbilanz, Fotokonflikt, wortlose Komik, vorläufig 14/16. Nächster Schritt Gegenprüfung, danach Genrewechsel.
