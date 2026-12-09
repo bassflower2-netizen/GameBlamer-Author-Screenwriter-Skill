@@ -87,7 +87,7 @@ Mina blieb stehen.
 ## II – Ein Platz an der Sonne
 
 ### 4. Mina
-Mina ging die Liste durch. Der Brunnen, die Sockel, die neuen Pflanzkübel. Die Bank musste frei bleiben, weil sie ab halb zwölf mit einem kleinen Hebegerät entfernt werden sollte. Die restliche Fläche war für die Zeremonie und danach für Besucher vorgesehen; die Bank war nicht für die Last des erstarrten Mannes ausgelegt. Der einzige für den schweren Stadtgründer ausgelegte Platz war seine breite Fundamentplatte. Auf dieser stand ein niedriger Sockel mit vier breiten Stufen. Die oberste Stufe war fast so tief wie die Standfläche.
+Mina ging die Liste durch. Der Brunnen, die Sockel, die neuen Pflanzkübel. Die Bank musste frei bleiben, weil sie ab halb zwölf mit einem kleinen Hebegerät entfernt werden sollte. Die restliche Fläche war für die Zeremonie und danach für Besucher vorgesehen; die Bank war nicht für die Last des erstarrten Mannes ausgelegt. Der einzige für den schweren Stadtgründer ausgelegte Platz war seine breite Fundamentplatte. Auf dieser stand ein massiver Sockel, dessen vier breite Stufen zum selben tragfähigen Bauwerk gehörten. Die oberste Stufe war fast so tief wie die Standfläche.
 
 Sie zeigte ihm die Stufe.
 
@@ -262,11 +262,11 @@ Er ließ den Arm wieder sinken.
 
 Tilo wartete. Auf dem Bild sollte nicht die Stadt so aussehen, als hätte sie ihren Gründer zufällig bei einer Pause erwischt. Er ging einen Schritt zur Seite. Ein Kind im Papierhut blieb neben dem Sockel stehen, sein Vater zog es sanft zurück. Tilo senkte die Kamera, bis die beiden aus dem Bild waren.
 
-Dann fotografierte er den Stadtgründer. Er zeigte ihm das Bild auf dem Display. Der Mann tippte auf die Urkunde auf seinem Schoß und nickte. Tilo schickte das Foto noch nicht ab.
+Als der Stadtgründer die linke Hand von der Urkunde löste und sie langsam neben sich auf die Stufe legte, fotografierte Tilo ihn. Er zeigte ihm das Bild auf dem Display. Der Mann tippte auf die Urkunde auf seinem Schoß und nickte. Tilo schickte das Foto noch nicht ab.
 
-Als die Rathausuhr zwölf schlug, bewegte sich die linke Hand des Mannes noch ein letztes Mal. Er legte sie auf die freie Stufe neben sich.
+Als die Rathausuhr zwölf schlug, drehte der Mann die linke Hand noch einmal. Die offene Handfläche lag nun auf der freien Stufe neben ihm.
 
-Das Metall wurde still. Tilo nahm dasselbe Bild ein zweites Mal auf, diesmal von der endgültigen Haltung. Die vorläufige Aufnahme ließ er unveröffentlicht; das zweite Bild schickte er mit der Beschreibung der tatsächlichen Sitzposition an die Redaktion.
+Das Metall wurde still. Tilo nahm dasselbe Bild ein zweites Mal auf, diesmal von der endgültigen Haltung. Er schickte beide Bilder an die Redaktion: die gewählte Bewegung und die endgültige Haltung. Dazu schrieb er, dass die Aufnahme auf der Bank nicht zur Veröffentlichung bestimmt war.
 
 ### 12. Bo
 Der Bürgermeister hielt seine Rede. Er hatte ursprünglich sagen wollen, dass der Stadtgründer wie immer den Weg in die Zukunft weise. Er schaute auf den sitzenden Mann, räusperte sich und sagte, die Stadt biete Raum zum Verweilen.
@@ -283,7 +283,7 @@ Sie drehte ihn um. Der Arm zeigte nach links.
 
 „Die allerletzte.“
 
-Sie nahm ihn. Tilo zeigte ihr auf dem Display das neue Foto. Der Stadtgründer saß darin, als hätte er sich gerade entschieden, noch ein bisschen zuzuhören.
+Sie nahm ihn. Tilo zeigte ihr auf dem Display das zweite Foto. Der Stadtgründer saß darin, als hätte er sich gerade entschieden, noch ein bisschen zuzuhören.
 
 Mina blickte zum Sockel. Die offene Hand lag auf der Stufe.
 
