@@ -183,12 +183,12 @@ Die geht sowieso falsch.
 
 Ina holt ihr Telefon heraus, ruft die auf dem Aushang neben dem Eingang vermerkte Rufnummer der Hausverwaltung an. Es klingelt. Edi hält Abstand zum Eingang.
 
-Im Schaufenster sieht man Pracht. Er hält das dreizehnte Kissen vor die Kommode, legt es aufs Sofa. Sein Blick wandert von der leeren Kommode zum Sofa.
+Im Schaufenster sieht man Pracht. Er hält das dreizehnte Kissen vor die Kommode, legt es aufs Sofa. Dann nimmt er zwei Kissen weg und hält sie hinter seinem Rücken. Sein Blick wandert von der leeren Kommode zum Sofa.
 
 PRACHT
 Elf.
 
-Er beginnt erneut zu zählen.
+Er schaut auf die beiden Kissen hinter seinem Rücken. Er beginnt erneut zu zählen.
 
 ENDE.
 
