@@ -1,0 +1,29 @@
+# Bitte wenden — redaktionelle Abschlussprüfung für 0.3.120
+09.12.2026 · [Erstfassung](integrated-stadtplan-01.md), [vollständige konsolidierte Lesefassung](integrated-stadtplan-final.md). Beide tatsächlich geschrieben, jeweils 10 Szenen, drei Akte. Gemeinsame Prämisse und Auflösung, keine kontrollierte Modellablation und kein unabhängiger Lesertest. Diese Iteration konsolidiert die vorangegangene Forschung; keine neue externe Lektüre behauptet.
+
+## Konkrete Befunde und Revisionen
+| Befund | Szenen | Änderung und Folgen |
+|---|---|---|
+| Hoftür erscheint in A erst bei Abholung; die Ente könnte schon früher herausgebracht werden. | 1, 3, 9, 10 | Hoftür und blockierende Archivkisten früh zeigen. Lutz lehnt Jans Angebot zur gemeinsamen Räumung zunächst ab. Nach der Rettung bittet er selbst um Hilfe. Transportlösung und Nebenstrangabschluss dadurch vorbereitet. |
+| Rotes Pflaster zunächst erst in der Rettungsszene. | 1, 5–7 | Pflaster beim ersten Auftritt; riesiger Finger und Auge zunächst aus Innenperspektive; Außenperspektive erklärt die Deutung. Nora erkennt das Pflaster und ruft gezielt zur Brücke. |
+| Zwei unterschiedliche Faltfelder, unklare freie Hände und Gefahr beim Herausziehen. | 2, 4, 6, 8 | Zwei äußere Felder und mittlerer Marktplatz etabliert. Vera beschwert links mit der Ente, Jan hält rechts mit beiden Händen. Lutz zieht Nora vom Marktplatz; erst danach entfernt Vera die Ente und Jan lässt los. Kein Körper bleibt auf dem Plan. |
+| Vera behauptet in A den Auslöser, obwohl sie im Abstellraum war. | 4, 6, 9 | Sie entdeckt kleine Figuren im Spalt; genaue Ursache wird später aus Noras Eingeständnis und Aufnahme zugänglich. |
+| Unklarer Zeitpunkt des Sichtens und Löschens der Kameraaufnahmen. | 1, 2, 4, 6, 9, 10 | Aufnahmen explizit starten/stoppen; Jan sieht die beiden relevanten Clips nach der Rettung. Nora löscht die unerwünschte Aufnahme, zeigt Vera den Vorfallsclip und respektiert am Ende Jans ausdrücklichen Bildausschnitt. |
+| Beschädigte Ente ohne sichtbare Ursache. | 8–10 | Papierkante schabt am Entenfuß; Lutz reduziert den Preis von 50 auf 40 Euro, weist die Käuferin auf die Stelle hin. Die Rettung hat eine eigenständige Folge für seinen Verkaufsplan. |
+
+## Zusammenspiel der fünf Entwicklungsbereiche
+- F-LONG-04: Die Ente ist zunächst eine eigenständige Verkaufsaufgabe. Lutz' Platzproblem, Maße, Käuferin und Termin entstehen vor der Bedrohung. Die Rettung verändert den Verkauf, löscht aber das Transportproblem nicht. Auch ohne den Verkaufsschluss wäre die Rettung kausal möglich; der komische Nebenbogen würde offen bleiben.
+- F-TWIST-02: Der riesige Finger ist Jans Hand, nicht ein selbständiges Monster. Publikum erfährt dies durch Perspektivwechsel spätestens in 6, Nora in 7. Die eigentliche Gefahr (Faltung) bleibt bestehen. Kein garantierter Überraschungseffekt; bereits der frühe Pflasterhinweis kann die Umdeutung vorwegnehmen. Bei Wiederlektüre funktionieren die physische Bedrohung und der komische Maßstab weiterhin.
+- D-LOYAL-01: Rettung und Zuneigung beseitigen den Konflikt ums Filmen nicht. Jan spricht die Aufnahme danach an; Nora löscht nur den betreffenden Clip und respektiert die nächste Entscheidung. Keine Behauptung, dass dauerhaftes Vertrauen wiederhergestellt ist.
+- C-ENS-02: Jan arbeitet erst trotz Noras Grenzüberschreitung mit ihr zusammen; die letzte gemeinsame Handlung bleibt ein Angebot, keine erzwungene Aussprache. Lutz verändert seine Haltung gegenüber Jan bei der Abholung. Kein Langfilm- oder Mehrmonatsnachweis durch diesen eintägigen Kurzfilm; dafür ist Die zweite Überfahrt der separate Testfall.
+- C-ENS-01: Lutz trägt komische Verkaufs- und Papierweltbeats, erkennt aber die Warnung in 4 und rettet Nora beim Ausstieg. Jan erscheint aus Noras Sicht zunächst bedrohlich, handelt tatsächlich als Helfer. Vera hat Kenntnis des Gegenstands, aber keine magische Allmacht.
+
+## Gegenproben und kreative Kosten
+1. Ohne Nebenhandlung: Man könnte irgendein vorhandenes Gewicht einsetzen. Die Rettung bliebe möglich, aber die absurde Ente, die Transportpointe und Lutz' Entscheidung verlören ihre Verbindung. Keine beliebige zusätzliche Nebenfigur nötig.
+2. Frühere Offenlegung: Zeige Jan schon vor dem ersten Finger aus der Außenperspektive. Die Bedrohung wird zur dramatischen Ironie statt zum kurzen Schock. Handlung bleibt verständlich. Nur gedachte Gegenprobe, nicht als dritter vollständiger Text ausgegeben.
+3. Ohne Kamera-Streit: Der Film würde schneller und leichter. Das Risiko der Neufassung ist, eine einfache Zauberposse mit einem Beziehungskonflikt zu überfrachten. Der Streit bleibt bewusst kurz und wird durch zwei sichtbare Entscheidungen getragen, nicht durch eine lange Aussprache.
+4. Die erste Fassung besitzt bereits die stärksten Pointen (Bus platt, drei Sterne ohne Tür, blinzelndes Auge, Ente passt nicht durch die Tür). Alle bleiben in der Lesefassung erhalten. Keine zusätzliche Pointe in jedem Beat.
+5. Restunsicherheit: Die stärkere Faltkraft bei zwei Figuren wird in 6 beobachtet, aber nicht erklärt. Das ist innerhalb der fantastischen Prämisse plausibel, kein empirisch bestätigtes physikalisches Modell. Falls Zuschauer die Magieregel nicht verstehen, wäre eine stärkere visuelle Vorführung vor Szene 4 sinnvoll. Die kurze Laufzeit und Lesbarkeit sind nicht praktisch gemessen. Keine unabhängige Lesung, kein Puppenspieltest, keine Musik oder Filmsichtung.
+
+## Ergebnis
+Die konsolidierte Fassung ist redaktionell vorzuziehen, weil die räumliche Vorbereitung, Wissenszugänge und Handlungsfolgen expliziter sind und die wesentlichen Gags erhalten bleiben. Kein neuer numerischer Qualitätswert: Die Korrekturen sind konkrete Textbefunde, keine unabhängige Messung des erzählerischen Effekts oder Skill-Fortschritts. Die bestehenden Regeln genügen für diesen Test; kein neues Regelmodul. Nächste Entwicklung soll längere, abwechslungsreichere vollständige Geschichten priorisieren und nicht immer weitere Regeltexte akkumulieren.
