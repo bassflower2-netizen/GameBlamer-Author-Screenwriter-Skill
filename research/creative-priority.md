@@ -196,3 +196,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Die rote Lampe – konsolidierte Fassung (09.12.2026)
 [Fassung C](../tests/integrated-hierarchy-radio-consolidated.md), Commit 32ad075153eb00cfea3dd24a79b59d7910c6045f. Neun Auditbefunde bearbeitet, vorläufig 13/16. Nächster Schritt Quellenprüfung Kant/Norman.
+
+## Humor und soziale Grenzverschiebung (09.12.2026)
+[Schlussprüfung und Originalgegenprobe](analyses/kant-norman-humor-hierarchy.md), Commit 0bf8de88b11ce7bacb7ace3f6712086fe0fde922. Lizenz CC BY bestätigt. Nächster Schritt Meyer 2000, kommunikative Humorfunktionen.
