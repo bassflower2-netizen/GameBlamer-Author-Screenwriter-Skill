@@ -568,3 +568,6 @@
 
 ## 2026-12-09 — Meyer Primärlektüre (0.3.123 unverändert)
 - PDF-Abschnitte und neueres Kapitelabstract geprüft, Originalgegenprobe ergänzt; keine neue Regel.
+
+## 2026-12-09 — Die Auflage A (0.3.123 unverändert)
+- Acht Szenen zur sozialen Humorfunktion mit kritischer Prüfung; erneuter PDF-Zugriff fehlgeschlagen, keine neue Quellenlektüre.
