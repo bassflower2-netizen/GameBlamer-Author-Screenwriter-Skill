@@ -574,3 +574,6 @@
 
 ## 2026-12-09 — Die Auflage B (0.3.123 unverändert)
 - Vollständige Gegenfassung mit Ressourcenbilanz, körperlicher Komik und konkreten Beziehungsfolgen; Restschwächen dokumentiert.
+
+## 2026-12-09 — Die Auflage Audit (0.3.123 unverändert)
+- Acht Befunde, alternative visuelle Schlusspointe, korrigierte Selbstbewertung und Horrortransfer dokumentiert.
