@@ -127,3 +127,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Ensemble-Tragikomödie (09.12.2026)
 [Der letzte Samstag](../tests/integrated-ensemble-market-01.md): zehn Szenen, drei Hauptfiguren, kausale Perspektivwechsel, lokale Revision und offene Schwächen. Commit 03267bba7b342946afd8f4f7f7f5f010f90a3bcf. Nächster Schritt: vollständige Gegenfassung mit stärkerem Interessenkonflikt.
+
+## Der letzte Samstag – Gegenfassung (09.12.2026)
+[Fassung B](../tests/integrated-ensemble-market-final.md): zehn Szenen, konkrete Verluste und bedingte politische Unterstützung, Wissensprüfung und A/B-Vergleich. Commit 2db3113f5ae6e8524d88dc7635b475e435264fa5. Nächster Schritt: Regelmodule auf Entscheidungskosten prüfen und Genretransfer.
