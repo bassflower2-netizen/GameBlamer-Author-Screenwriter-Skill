@@ -4,7 +4,7 @@
 ## A – konzentrierte Situationskomik
 
 ### 1. INT. GEMEINDEHAUS, AUSLEIHE – TAG
-MARTA sitzt hinter einem Tresen. Vor ihr steht ein Korb mit Schlüsseln. ELMAR kommt mit einem Rückgabezettel und einem zusammengeklappten Notenständer herein.
+MARTA sitzt hinter einem Tresen. Vor ihr steht ein Korb mit Schlüsseln. Neben den Formularen liegt ein Klemmbrett. ELMAR kommt mit einem Rückgabezettel und einem zusammengeklappten Notenständer herein.
 ELMAR
 Ich wollte den zurückgeben.
 MARTA
@@ -61,7 +61,7 @@ MARTA
 Nein.
 ELMAR
 Schade. Hätte ich ihm gegönnt.
-Er setzt sich. Der Stuhl quietscht.
+Er setzt sich auf einen Stuhl vor dem Tresen. Der Stuhl quietscht.
 ELMAR
 Guten Tag.
 Marta sieht ihn an.
@@ -122,7 +122,7 @@ Er steht auf, blickt zum Stuhl und nickt ihm zu. Er geht.
 Kolja nimmt die Tasse und trinkt. Marta setzt sich auf Elmars Stuhl. Der Stuhl quietscht.
 MARTA
 Ja, ich weiß.
-Kolja sieht zu ihr. Marta nimmt ihr Klemmbrett und beginnt zu schreiben.
+Kolja sieht zu ihr. Marta steht wieder auf, nimmt ihr Klemmbrett vom Tresen und beginnt zu schreiben.
 ENDE.
 
 ## Prüfung und Gegenproben
