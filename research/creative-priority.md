@@ -124,3 +124,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Bordwell-Quellenlektüre (09.12.2026)
 [Analyse und Originalminiatur](analyses/bordwell-information-spotlight.md), zwei tatsächlich gelesene Artikelabschnitte, Commit a7341c4412844aa763df7aabb8881e5dc8cf35c7. Nächster Schritt: längere Ensemblegeschichte mit kausal verbundenen Perspektivwechseln und vollständiger Revision.
+
+## Ensemble-Tragikomödie (09.12.2026)
+[Der letzte Samstag](../tests/integrated-ensemble-market-01.md): zehn Szenen, drei Hauptfiguren, kausale Perspektivwechsel, lokale Revision und offene Schwächen. Commit 03267bba7b342946afd8f4f7f7f5f010f90a3bcf. Nächster Schritt: vollständige Gegenfassung mit stärkerem Interessenkonflikt.
