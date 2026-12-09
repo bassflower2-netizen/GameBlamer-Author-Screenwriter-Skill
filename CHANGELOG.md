@@ -442,3 +442,6 @@
 
 ## 2026-12-09 — Mr. Bean und Helge Schneider als Forschungsprioritäten (Version 0.3.121 unverändert)
 - Nutzerhinweis zur visuellen und albernen Puppenkomik aufgenommen. Atkinson-Interview (2007), Schneider-Interview (2020) und redaktionellen DLF-Gesprächsauszug (2019) in dokumentierten Abschnitten gelesen. Erste Transferfragen und kleine originale Entwurfsskizzen festgehalten; noch keine vollständige Vergleichsprobe, Film-/Audiosichtung oder unabhängige Wirkungsprüfung. Keine neue Regel, keine Änderung an Kern/Exporten, Puppets oder H3 Director.
+
+## 2026-12-09 — Mr. Bean: Objektkomik und selbstverursachte Komplikationen (Version 0.3.121 unverändert)
+- PBS-Dokumentation The Story of Mr. Bean (ausgewählte Transkriptpassagen) sowie Atkinson-Interviews bei The Arts Desk und Netflix Tudum gelesen. C-VIS-01 im Comedy-Modul, Skill und drei Exporten präzisiert. Die schönste Schleife: zwei vollständige Originalminiaturen (3 bzw. 4 Szenen), wortlose Komik aus Alltagsobjekten, Gesichtsrettung und Kooperation; konkrete Korrektur der Objekt-/Handkontinuität, qualitative Gegenprobe. Keine neue Regel-ID. Quellenregister und Agenda ergänzt. Vorherige GitHub-Prüfung zu 9b9ab34 erfolgreich; keine tatsächliche Filmsichtung, unabhängige Lesung, Puppenspiel- oder Timingprüfung. Keine Änderung an Filmprojekt oder H3 Director.
