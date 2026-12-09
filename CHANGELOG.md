@@ -475,3 +475,6 @@
 
 ## 2026-12-09 — Das leere Deck, Gegenfassung (0.3.122 unverändert)
 - Vollständige Fassung B mit elf Szenen und A/B-Redaktionsvergleich gespeichert. Agenda ergänzt. Keine neue Regel, Quellenlektüre oder unabhängige Prüfung.
+
+## 2026-12-09 — Horror-Komödie mit Wissensvorsprung (0.3.122 unverändert)
+- Bitte nicht abholen: acht Szenen, Wissensprüfung, lokale Revision und redaktionelle Selbstbewertung. Agenda ergänzt. Keine neue Quelle, Regel oder unabhängige Prüfung.
