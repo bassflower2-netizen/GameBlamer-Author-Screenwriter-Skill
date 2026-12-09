@@ -523,3 +523,6 @@
 
 ## 2026-12-09 — Originale Horrorkomödie (0.3.123 unverändert)
 - Zehn Szenen mit Handlungskomik und kausaler Bedrohung samt kritischer Erstfassungsprüfung ergänzt. Keine redundante Regel.
+
+## 2026-12-09 — Horrorkomödie Revision (0.3.123 unverändert)
+- Vollständige Gegenfassung von Bitte nicht bügeln mit vorbereiteten Requisiten, sichtbaren Konsequenzen und dokumentierten Restschwächen ergänzt.
