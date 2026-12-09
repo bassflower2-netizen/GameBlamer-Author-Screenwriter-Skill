@@ -148,3 +148,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## 0.3.123 – situativer Gruppenzusammenhalt (09.12.2026)
 D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) und [Vergleichssequenzen](../tests/group-relationship-threat-01.md) präzisiert. Keine neue Regel-ID. Nächster Schritt: vollständige längere Originalgeschichte mit entstehender und wieder veränderter Gemeinschaft; keine unabhängige Validierung.
+
+## 0.3.123 – situativer Gruppenzusammenhalt (09.12.2026)
+D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) und [Vergleichssequenzen](../tests/group-relationship-threat-01.md) präzisiert. Keine neue Regel-ID. Nächster Schritt: vollständige längere Originalgeschichte mit entstehender und wieder veränderter Gemeinschaft; keine unabhängige Validierung.
