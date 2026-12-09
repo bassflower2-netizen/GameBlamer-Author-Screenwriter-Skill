@@ -3,7 +3,7 @@
 
 ## 1. Ein günstiger Nachmittag
 
-Der Regen für Samstag stand in sechs Einmachgläsern auf Mettes Schreibtisch. Fünf waren beschriftet, im sechsten blitzte es. Sie stellte ihre Kaffeetasse etwas weiter weg.
+Der Regen für Samstag stand in sechs Einmachgläsern auf Mettes Schreibtisch. Alle sechs trugen die Namen ihrer Abnehmer. Sie stellte ihre Kaffeetasse etwas weiter weg.
 
 „Das ist jetzt aber nicht alles für mich“, sagte der Mann vom Schützenverein.
 
@@ -25,7 +25,7 @@ Um halb zwölf kam ihre Tochter Jule herein. Unter dem Arm trug sie einen Geigen
 
 „Ich hab's im Kalender.“
 
-Jule drehte den Kalender zu sich. Samstag, 15 bis 16 Uhr. Schulkonzert, Marktplatz. Mette hatte die Zeile am Dienstag eingetragen.
+Jule drehte den Kalender zu sich. Samstag, 15 bis 16 Uhr. Schulkonzert, Marktplatz. Mette hatte die Zeile am Dienstag als Vormerkung eingetragen.
 
 „Du kommst auch, ja? Nicht nur das Wetter.“
 
@@ -67,7 +67,7 @@ Mette zeigte auf die Warteschlange.
 
 „Hinten anstellen.“
 
-Am Nachmittag, als die letzten Kunden gegangen waren, nahm sie den großen Schlüssel zur Rückgabekammer. Der Raum befand sich hinter einer schweren Glastür. Die Gemeinde hatte ihn ursprünglich für einen Kühlschrank gebaut, dessen Temperaturanzeige noch immer an der Wand hing. Darunter standen inzwischen die Wetterregale, in denen die verschobenen Stunden bis zur Abholung aufbewahrt wurden.
+Am Freitagnachmittag, als die letzten Kunden gegangen waren, nahm sie den großen Schlüssel zur Rückgabekammer. Der Raum befand sich hinter einer schweren Glastür. Die Gemeinde hatte ihn ursprünglich für einen Kühlschrank gebaut, dessen Temperaturanzeige noch immer an der Wand hing. Darunter standen inzwischen die Wetterregale, in denen die verschobenen Stunden bis zur Abholung aufbewahrt wurden.
 
 Der Wecker klingelte. Mette sah auf den Kalender. Eine Rückgabe für Freitag, sechzehn Uhr, Marktplatz. Sie fand das zugehörige Glas. Auf dem Deckel stand BRUNS.
 
@@ -85,11 +85,11 @@ Mette rief ihn an.
 
 „Dann machen Sie es doch. Sie sind näher.“
 
-Mette sah zu ihrer Jacke. Noch zehn Minuten bis zur nächsten Abholung.
+Mette sah zur Uhr. Noch zehn Minuten bis zur nächsten Abholung.
 
 „Fahren Sie zurück.“
 
-Sie stellte das Glas neben die Tür der Rückgabekammer. Im Inneren prasselte es gegen den Deckel. Hinter ihm antwortete ein zweites Glas. Dann ein drittes.
+Sie stellte das Glas innen neben die Tür der Rückgabekammer. Im Inneren prasselte es gegen den Deckel. Hinter ihm antwortete ein zweites Glas. Dann ein drittes.
 
 Sie hatte das schon oft gehört. Meistens beruhigte sich der Regen, sobald man das Glas bewegte.
 
@@ -119,7 +119,7 @@ Nicht angenehm still. Es war die Art von Stille, die entsteht, wenn in einer Woh
 
 Auf dem hintersten Regal stand ein Glas ohne Etikett. Dahinter noch eines.
 
-Mette zog den Wandkalender heran. In der Zeile von Freitag befand sich eine Korrektur: eine Eins war zu einer Sieben überschrieben worden. Sie selbst hatte die Sieben am Sonntag geschrieben, als sie für das Jubiläum des Musikvereins zusätzliche Trockenheit freigegeben hatte. Sechs Stunden hatte sie zur Rückgabe eingetragen; die siebte fehlte. Das erste Glas gehörte also zum Jubiläum. Das zweite war kein Glas. Es war seine Spiegelung in der Scheibe des Kühlschranks.
+Mette zog den Wandkalender heran. In der Buchungszeile für das Jubiläum vom Sonntag befand sich eine Korrektur: eine Sechs war zu einer Sieben überschrieben worden. Sie selbst hatte die Sieben am Sonntag geschrieben, als sie für das Jubiläum des Musikvereins zusätzliche Trockenheit freigegeben hatte. Sechs Stunden hatte sie zur Rückgabe eingetragen; die siebte fehlte. Das erste Glas gehörte also zum Jubiläum. Das zweite war kein Glas. Es war seine Spiegelung in der Glastür.
 
 Sie nahm das einzelne Glas vorsichtig herunter.
 
@@ -139,11 +139,11 @@ Mette schloss die Rückgabekammer. Sie rief die Frau vom Musikverein an.
 
 „Dann passt das doch.“
 
-Mette legte den Hörer auf. Der Kalender passte nicht. Sie nahm den roten Stift, mit dem sie sonst verspätete Kunden markierte, und kreiste ihre eigene Sieben ein.
+Mette legte den Hörer auf. Der Kalender passte nicht. Sie nahm den roten Stift, mit dem sie sonst verspätete Kunden markierte, und kreiste ihre eigene Sieben ein. Dann rief sie den Bereitschaftsdienst des Bauhofs an. Der Platz war bereits für das Schulkonzert mit Bühne und Technik belegt; die Räumung konnte der Dienst erst am Samstagmorgen organisieren. Bis dahin blieb die Kammer gesperrt.
 
 ## 4. Regen auf Bestellung
 
-Am Samstagmorgen zeigte die Wettervorhersage Sonne. Vor der Kasse sammelten sich Menschen mit Picknickdecken. Jule stand zwischen ihnen und wartete auf Mette.
+Am Samstagmorgen war der Himmel über dem Ort noch wolkenlos. Vor der Kasse sammelten sich Menschen mit Picknickdecken. Jule stand zwischen ihnen und wartete auf Mette.
 
 „Ich kann dich jetzt nicht hinbringen“, sagte Mette.
 
@@ -181,7 +181,7 @@ Mette blieb neben dem Eimer stehen. Draußen zog der Schützenverein mit seinen 
 
 Mette rief die Musiklehrerin an. Die wusste von einem Saal in der ehemaligen Feuerwache, dort probte der Chor am Vormittag. Der Schlüssel lag im Vereinsheim. Der Saal war frei ab zwei. Die Bühne konnte dort nicht aufgebaut werden, aber es gab ein Klavier und vierzig Stühle.
 
-Dann rief sie den Bauhof an. Der Platz musste für die Rückgabe gesperrt und die Bühnentechnik abgebaut werden. Der Mitarbeiter fragte nach der Nummer des Verursachers.
+Dann rief sie den Bauhof erneut an. Der Platz musste für die Rückgabe gesperrt und die Bühnentechnik abgebaut werden. Der Mitarbeiter fragte nach der Nummer des Verursachers.
 
 „Meine.“
 
@@ -211,7 +211,7 @@ Er sah sie an. „Das war jetzt nicht sehr serviceorientiert.“
 
 Der Bauhof meldete Mette, dass die Technik abgebaut und der Platz geräumt war. Mette stellte den Eimer auf das Pflaster und öffnete das Glas. Der erste Donner ließ den Boden vibrieren. Die Wolke kam so schnell heraus, dass Mette den Eimer stehen ließ und unter den Torbogen lief, der außerhalb der abgesperrten Fläche lag. Ein Gewitter entfaltete sich über dem leeren Platz. Am Brunnen sprang das Wasser plötzlich nach oben. Die Fahnen vor dem Rathaus drehten sich um ihre Stangen.
 
-Dann sah Mette Bruns. Er hatte den Eiswagen längst zur Feuerwache geschoben. Er stand mit einem Fuß auf dem Trittbrett und sah der Wolke zu, als hätte er sich ein besonders schlechtes Produkt bestellt.
+Dann sah Mette Bruns jenseits der Absperrung. Er hatte den Eiswagen längst zur Feuerwache geschoben. Er stand mit einem Fuß auf dem Trittbrett und sah der Wolke zu, als hätte er sich ein besonders schlechtes Produkt bestellt.
 
 „Erdbeere ist aus!“, rief er ihr zu.
 
@@ -247,7 +247,7 @@ Jule zog die Lippen zusammen, um nicht zu lachen. „Das war Absicht.“
 
 „Natürlich.“
 
-Sie aßen. Der Regen hörte auf, und die ersten Leute gingen über den noch nassen Marktplatz. Mette sah zu ihrem Eimer, der mitten auf dem Pflaster stand. Sie würde ihn später holen. Sie würde auch den roten Kreis im Kalender stehen lassen.
+Sie aßen. Der Regen hörte auf, und die ersten Leute gingen über den noch nassen Marktplatz. Mette sah zu ihrem Eimer, der mitten auf dem Pflaster stand. Die Mitarbeiter des Bauhofs warteten noch, bis das Gewitter ganz abgezogen war; sie würde den Eimer erst nach der Freigabe holen. Für die Konzertstunde musste sie keine weitere Trockenheit buchen: Die Vormerkung für das Konzert hatte sie bei der Verlegung storniert, bevor die Stunde eingefangen wurde. Sie würde auch den roten Kreis im Kalender stehen lassen.
 
 Jule zeigte auf Mettes Becher.
 
