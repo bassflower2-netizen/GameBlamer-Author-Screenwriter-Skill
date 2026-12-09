@@ -109,6 +109,10 @@ Sandra betrachtet ihn.
 RUDI
 War ein guter Preis.
 Er hängt ein Schild um den Hals des Flamingos: 40 EURO.
+KAI
+Kann der fliegen?
+RUDI
+Nicht für vierzig Euro.
 Kai prüft mit dem Daumen den Griff der Wohnwagentür.
 SANDRA
 Nora kommt um zehn. Du zeigst ihr das Fenster?
@@ -145,7 +149,7 @@ Kai klappt das Fenster sofort wieder zu.
 NORA
 Ist das dicht?
 KAI
-Ja. Mama hat immer gesagt, bei Regen hört man hier drin besser, wann man wieder schlafen kann.
+Ja. Mama hat immer gesagt, bei dem Regen auf dem Dach schläft sie am besten.
 Sandra sieht ihn an. Nora wartet.
 SANDRA
 Wir müssen kurz reden.
@@ -229,13 +233,13 @@ Er nickt. Sandra geht zur Tür und winkt Nora heran.
 
 ### 6. EXT. FLOHMARKT – MITTAG, KURZ VOR EINS / SPÄTER
 Nora hat den Wohnwagen noch vor eins nach gemeinsamer Unterschrift und bestätigtem Zahlungseingang angekoppelt. Kai reicht ihr die Unterlagen. Sie fährt ab.
-SPÄTER, NACH MARKTSCHLUSS: Rudi schiebt den Flamingo auf der Sackkarre zum Anhänger, kippt ihn vorsichtig auf die vorbereitete Polsterung und befestigt ihn. Das VERKAUFT-Schild verrutscht vor sein eigenes Gesicht.
+SPÄTER, NACH MARKTSCHLUSS: Rudi schiebt den Flamingo auf der Sackkarre zum Anhänger, schiebt ihn über die Rampe auf die vorbereitete Polsterung und befestigt ihn. Das VERKAUFT-Schild verrutscht vor sein eigenes Gesicht.
 Sandra hebt es an.
 SANDRA
 Jetzt musst du ihn doch noch wegbringen.
 RUDI
 Ist das erste Mal, dass mir einer Geld fürs Wegtragen gibt.
-Kai und Sandra sind noch da; sie haben ihren Stand abgebaut. Kai nimmt seine Tasche, sieht zum leeren Stellplatz. Sandra hält das Foto hoch.
+Kai und Sandra sind noch da; sie haben ihre Sachen gepackt. Kai nimmt seine Tasche, sieht zum leeren Stellplatz. Sandra hält das Foto hoch.
 SANDRA
 Bei dir oder bei mir?
 KAI
@@ -248,6 +252,6 @@ ENDE.
 - Nebenstrang A hat lokale Funktion (visueller Gegenpol, Händlerwitz, gescheiterter Verkauf). B besitzt eigene Ursache, Hindernis, Planänderung, Entscheidung und Konsequenz: Rudi muss Platz schaffen, will zunächst nicht liefern, findet eine zahlende Käuferin und übernimmt dafür eine unangenehme Aufgabe. Keine Rettung des Hauptkonflikts durch Flamingo.
 - Schnittpunkt B4: Rudis Bitte bietet Kai eine Gelegenheit, die unangenehme Entscheidung aufzuschieben. Kai sagt erstmals selbst ab. Dadurch verändert der Nebenstrang eine Wahl, ohne dass Rudi psychologischer Ratgeber wird. Beide Verkaufsabschlüsse bleiben verschieden: materielle Erleichterung und Trauer können nebeneinander bestehen.
 - Gegenprobe: Szene B2 streichen. Der spätere Transporthinweis und Rudis Widerwillen wären nicht vorbereitet; man könnte beide in B4 knapp etablieren, verlöre aber die Schiebedachpointe. B2 vollständig behalten, wenn dieser Rhythmus zum Film passt. Gegenprobe: B4 als reinen Gag nach der Unterschrift platzieren. Die eigenständige Handlung bleibt, die Gelegenheit für Kais Entscheidung entfällt. Keine Pflicht zu mechanischer Konvergenz.
-- A hat den besseren knappen Dialog über Flugfähigkeit und eine stärkere trockene Schlussbemerkung des Händlers. B differenziert die Geschwisterbeziehung, braucht aber mehr Szenen. Beide Schlüsse sind plausibel; der komische Nebenstrang könnte bei einem ernsteren Stoff entfallen. Kein Qualitätsgewinn allein durch Länge.
+- Der knappe Dialog über Flugfähigkeit aus A bleibt nach der Gegenprobe auch in B erhalten; A hat weiterhin eine stärkere trockene Schlussbemerkung des Händlers. B differenziert die Geschwisterbeziehung, braucht aber mehr Szenen. Beide Schlüsse sind plausibel; der komische Nebenstrang könnte bei einem ernsteren Stoff entfallen. Kein Qualitätsgewinn allein durch Länge.
 - Kontinuität: Preis A/B gleich; Nora braucht in B bis 13 Uhr eine Entscheidung, Kai sagt bei 12:40 ab, danach Gespräch, Vertragsabschluss und bestätigter Zahlungseingang. Die Abfahrt wird ausdrücklich vor 13 Uhr gezeigt. Rudis Käuferin vereinbart ausdrücklich Lieferung nach Marktschluss; diese wird nicht als bereits abgeschlossen ausgegeben. Kein neuer Käufer des Wohnwagens. Kai trägt das Foto, Sandra seine Tasche. Keine juristische Vertragsberatung.
 - Selbstbewertung A/B (Rubrik v1): Kausalität 2/2, Agency 1/2, Dialog 1/2, Genrewirkung 1/2, Tempo 2/1, Originalität 1/1, Kontinuität 2/2, Medienpassung 2/2: 12/16 bzw. 14/16. Keine unabhängige Lesung, reale Laufzeit oder Publikumswirkung. B als bevorzugte Lesefassung für den Nebenstrangtest; A bleibt eine gültige kürzere Variante.
