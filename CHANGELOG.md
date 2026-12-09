@@ -385,3 +385,6 @@
 
 ## 2026-12-09 — Muppet-Forschung: körperliche Komik (Version 0.3.118 unverändert)
 - Bailey-Interview, Juhls veröffentlichte Transkriptionsszene aus Fraggle Rock, Termine-Workshopbericht sowie Henson-Interview und Filmarchiv ausgewertet; Umfang und Zugriff dokumentiert. C-VIS-01 präzisiert, Vollexporte und Kompaktfassung synchronisiert, keine neue Regel-ID. Originaltest Die Kleiderprobe in zwei vollständigen Fassungen, Selbstbewertung 11/16 vs 15/16; keine Filmsichtung, Bewegungsprobe oder unabhängige Publikumsprüfung. Keine autorisierte Vollfassung eines Muppet-Filmdrehbuchs verifiziert. Keine Änderung am Filmprojekt oder H3 Director.
+
+## 2026-12-09 — Muppets Haunted Mansion: persönliche Bedrohung und Rhythmus (Version 0.3.118 unverändert)
+- Interviews mit Kelly Younger und Alexandra Amick in konkreten Abschnitten ausgewertet; keine Drehbuchvollfassung oder Filmsichtung. HC-TONE-02 im Comedy-Modul, Skill und drei Exporten präzisiert, keine neue Regel-ID. Fundsache 17 als zwei vollständige Originalsequenzen mit Parallelhandlung und Revisionsgegenproben, Selbstbewertung 11/16 vs 15/16; keine unabhängige Lesung, gespielte Timingprobe oder Modellmessung. Quellenregister und Entwicklungsagenda ergänzt, Filmprojekt und H3 Director nicht verändert.
