@@ -481,3 +481,6 @@
 
 ## 2026-12-09 — Horror-Komödie Gegenfassung (0.3.122 unverändert)
 - Vollständige Fassung B, fünf Kontinuitätskorrekturen, korrigierte A-Bewertung und Vergleichsgrenzen dokumentiert.
+
+## 2026-12-09 — Isolierter Enthüllungsvergleich (0.3.122 unverändert)
+- Zwei vollständige, bis auf eine Einstellung identische Drehbuchvarianten mit Vergleichsgrenzen und Leserfragen ergänzt.
