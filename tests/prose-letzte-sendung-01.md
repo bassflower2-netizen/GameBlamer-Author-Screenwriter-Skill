@@ -66,7 +66,7 @@ Britta nahm ihren Ablaufzettel. Tatsächlich stand dort fünf. Die Abschiedssend
 
 Rolf sah sie an. „Das ist jetzt nicht deine Lösung.“
 
-Cem setzte sich auf den leeren Blumentopf, bemerkte dessen Rand und stand wieder auf.
+Cem setzte sich auf den umgedrehten leeren Blumentopf, bemerkte dessen knirschenden Rand und stand wieder auf. Rolf stellte den Topf wieder richtig herum.
 
 „Ich muss um halb sechs den Transporter zurückgeben. Morgen ist der schon verplant.“
 
@@ -83,7 +83,7 @@ Cem hörte zehn Sekunden zu.
 „Nein.“
 
 ## 4. Fünf Minuten Berühmtheit
-Britta bat die Briefmarkenredaktion, die nächste Stunde ausfallen zu lassen. Der Moderator bot ihr stattdessen an, seinen letzten Beitrag über einen falsch herum gedruckten Schwan zu kürzen. Mehr nicht. Er hatte seinem einzigen angekündigten Anrufer versprochen, dessen Sammlung zu besprechen.
+Britta bat die Briefmarkenredaktion, die laufende Sendung vorzeitig zu beenden. Der Moderator bot ihr stattdessen an, seinen letzten Beitrag über einen falsch herum gedruckten Schwan zu kürzen. Mehr nicht. Er hatte seinem einzigen angekündigten Anrufer versprochen, dessen Sammlung zu besprechen.
 
 Rolf lehnte im Flur an der Wand, die Schallplatten unter dem Arm.
 
@@ -110,7 +110,7 @@ Rolf schaute durch das Studiofenster. Der Moderator hielt eine Briefmarke hoch. 
 „Das ist doch jetzt Absicht“, sagte Rolf.
 
 ## 5. Die Probe
-Cem entdeckte auf dem Tisch im Nebenraum ein kleines Aufnahmegerät. Es hatte zwei Mikrofone und einen Kopfhörerausgang. Neben ihm lag der Laptop, mit dem Britta die Beiträge für den Senderechner vorbereitet hatte.
+Um Viertel nach vier entdeckte Cem auf dem Tisch im Nebenraum ein kleines Aufnahmegerät. Es hatte zwei Mikrofone und einen Kopfhörerausgang. Neben ihm lag der Laptop, mit dem Britta die Beiträge für den Senderechner vorbereitet hatte.
 
 „Können wir damit aufnehmen?“, fragte er.
 
@@ -118,19 +118,19 @@ Cem entdeckte auf dem Tisch im Nebenraum ein kleines Aufnahmegerät. Es hatte zw
 
 Britta kam herein. Sie sah das Gerät, dann Rolf.
 
-„Du könntest vorproduzieren. Wir spielen die Datei von fünf bis sechs ab.“
+„Du könntest die Moderationen vorproduzieren. Deine Musik haben wir doch schon in der Sendebibliothek.“
 
 Cem zeigte ins Studio. „Dafür muss das Mischpult aber trotzdem angeschlossen bleiben.“
 
 Britta schwieg.
 
-Anouk stellte die Kiste ab. „Das Sendegerät kann die vorbereitete Datei auch ohne das Pult abspielen. Ihr habt das beim Umbau im März getestet.“
+Anouk stellte die Kiste ab. „Der Senderechner kann die fertige Abspielliste auch ohne das Pult ausgeben. Ihr habt das beim Umbau im März getestet.“
 
 Britta sah sie an. Dann ging sie ins Studio, prüfte am Senderechner die vorgesehene direkte Wiedergaberoute und kam zurück. Der Test war im Betriebsordner dokumentiert. Sie würde sie nach der laufenden Sendung umschalten können.
 
 „Geht.“
 
-Rolf hielt seine Platten etwas fester.
+Rolf hielt seine Platten etwas fester. Er hatte Britta die digital verfügbaren Titel am Vortag geschickt; die Platten hatte er für die Live-Sendung als Anschauungsstücke und Erinnerungen mitgebracht.
 
 „Das ist dann nicht live.“
 
@@ -142,7 +142,7 @@ Britta nickte.
 
 Er betrachtete seine Liste. Cem zog einen Stuhl heran und stellte ihn neben das Aufnahmegerät.
 
-„Ich kann dir beim Aufnehmen helfen. Bis fünf.“
+„Ich kann dir die Wortbeiträge aufnehmen. Du suchst die Titel aus der vorbereiteten Liste. Bis fünf.“
 
 Rolf sagte nichts. Dann setzte er sich.
 
@@ -163,7 +163,7 @@ Aus dem Nebenraum kam Rolfs Stimme. Er las einen Satz dreimal. Beim dritten Mal 
 
 Anouk hörte weiter. Es war keine vollständige Sendung, sondern eine Probe. Am Ende sagte ihre Mutter, sie müsse los, ihre Tochter warte vor der Schule.
 
-Anouk spulte nicht zurück. Sie nahm die Kassette heraus und legte sie in den roten Karton für ungeklärte Freigaben. Sie würde später mit ihrer Familie und dem Rechteverantwortlichen sprechen. Auf einen Zettel schrieb sie: PROBE, NICHT SENDEN.
+Anouk spulte nicht zurück. Sie nahm die Kassette heraus und legte sie in den roten Karton für ungeklärte Freigaben. Sie würde später mit ihrer Familie und der für die Rechte zuständigen Person sprechen. Auf einen Zettel schrieb sie: PROBE, NICHT SENDEN.
 
 Dann ging sie zu Rolf.
 
@@ -177,16 +177,16 @@ Sie setzte sich neben Cem. Rolf begann den nächsten Versuch.
 
 Er schaute auf die Uhr.
 
-„Gut. Neunundvierzig Minuten.“
+„Gut. Neunundvierzig Minuten Musik und elf Minuten ich.“
 
 Anouk lachte. Rolf hörte auf zu lesen.
 
 „Das lass ich drin.“
 
 ## 7. Die Stunde
-Kurz vor fünf übertrug Cem die fertig geschnittene Datei an den Senderechner. Rolf hatte seine Musikauswahl auf die verfügbare Zeit gekürzt; Britta kontrollierte Anfang, Ende, Lautstärke und die Freigaben für die Sendung. Der Briefmarkenmoderator verabschiedete sich von seinem Anrufer und wünschte allen einen schönen Abend.
+Kurz vor fünf übertrug Cem die wenigen aufgezeichneten Wortbeiträge an den Senderechner. Rolf hatte seine bereits vorbereitete Musikauswahl gekürzt und zusammen mit Britta zu einer Abspielliste von knapp einer Stunde geordnet. Britta prüfte die Laufzeit einschließlich Schlusskennung, die Lautstärke und die dokumentierten Sendefreigaben. Der Briefmarkenmoderator verabschiedete sich von seinem Anrufer und wünschte allen einen schönen Abend.
 
-Britta schaltete auf die vorbereitete Wiedergabe. Aus dem Kontrolllautsprecher erklang Rolfs Stimme. Sie prüfte, dass die Sendung tatsächlich weiterlief, bevor das Mischpult vom übrigen Gerät getrennt wurde.
+Um fünf schaltete Britta auf die vorbereitete Wiedergabe. Aus dem Kontrolllautsprecher erklang Rolfs Stimme. Sie prüfte, dass die Sendung tatsächlich weiterlief, bevor das Mischpult vom übrigen Gerät getrennt wurde.
 
 Cem und Rolf schoben das Pult auf den Transportwagen. Anouk hielt die Tür auf.
 
@@ -211,11 +211,11 @@ Er hatte sich vorgestellt, dass dieser Moment anders aussehen würde. Er hätte 
 Er ging wieder hinein.
 
 ## 8. Sendeschluss
-Anouk hatte ihre blauen Kisten im Archivwagen verladen. Der rote Karton stand getrennt im abschließbaren Schrank; Britta hatte vereinbart, ihn bis zur Klärung an die Geschäftsstelle des Vereins zu bringen. Anouk klebte einen Zettel an die Schranktür und gab Britta den Schlüssel.
+Anouk hatte ihre blauen Kisten im Archivwagen verladen. Den roten Karton holte Anouk aus dem abschließbaren Schrank. Britta hatte vereinbart, ihn bis zur Klärung an die Geschäftsstelle des Vereins zu bringen. Anouk reichte ihr die versiegelte Kiste und den Schrankschlüssel. Britta stellte die Kiste zu ihrer Tasche an die Tür.
 
 Sie setzten sich auf die beiden letzten Stühle. Rolf kam mit drei Pappbechern Kaffee.
 
-Aus dem Lautsprecher lief sein letzter Titel. Er hatte die Liste nicht bis zum Ende retten können. Zwei Lieblingsplatten lagen noch neben dem leeren Pultplatz.
+Kurz vor sechs lief aus dem Lautsprecher sein letzter Titel. Er hatte die Liste nicht bis zum Ende retten können. Zwei Lieblingsplatten lagen noch neben dem leeren Pultplatz.
 
 „Die beim nächsten Mal“, sagte Britta.
 
@@ -237,7 +237,7 @@ Sie stand auf.
 
 „Schlüssel.“
 
-Anouk nahm ihre Tasche. Rolf griff nach dem Blumentopf. Er sah hinein.
+Anouk nahm ihre Tasche. Britta hob den roten Karton an. Rolf griff nach dem Blumentopf. Er sah hinein.
 
 „Ich hab noch Basilikum auf der Fensterbank.“
 
@@ -247,6 +247,6 @@ Britta hielt ihm die Tür auf.
 
 „Kann ja noch kommen.“
 
-Draußen begann es zu dämmern. Rolf trug den Topf unter dem Arm. Anouk schloss die Tür ab und reichte Britta den Schlüssel. Britta steckte ihn nicht wie gewohnt in die Jackentasche. Sie hielt ihn in der Hand, bis der Vermieter kam.
+Draußen begann es zu dämmern. Rolf trug den Topf unter dem Arm. Britta gab Anouk den Studioschlüssel, damit sie abschließen konnte. Anouk reichte ihn ihr zurück. Britta stellte die Kiste neben ihre Füße. Den Schlüssel steckte sie nicht wie gewohnt in die Jackentasche. Sie hielt ihn in der Hand, bis der Vermieter kam.
 
 ENDE.
