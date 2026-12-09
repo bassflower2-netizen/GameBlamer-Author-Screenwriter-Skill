@@ -46,7 +46,7 @@ Der kommt ins Archiv. Nicht wegwerfen.
 ### 2. INT. TOURISTENINFORMATION – WENIG SPÄTER
 Vera und Jan breiten den überdimensionalen Stadtplan auf der freien Bodenfläche aus. Aufgedruckte Häuser, ein Fluss, ein Marktplatz. Mehrere Faltfelder. Eine aufgemalte Brücke verläuft genau über einen Falz.
 
-Lutz stellt einen kleinen Holzbus auf den Marktplatz, um ihn für ein Verkaufsfoto neben die Betonente zu halten. Der hochstehende Rand eines Faltfeldes klappt zu. Der Bus ist verschwunden. Auf der Papierstraße ist jetzt ein winziger roter Bus zu sehen.
+Lutz stellt einen kleinen Holzbus auf den Marktplatz, um beide Souvenirs anschließend als Größenvergleich zu fotografieren. Der hochstehende Rand eines Faltfeldes klappt zu. Der Bus ist verschwunden. Auf der Papierstraße ist jetzt ein winziger roter Bus zu sehen.
 
 LUTZ
 Vera. Der Bus ist platt.
@@ -66,7 +66,7 @@ Morgen holt das Archiv den ab. Wir lassen den liegen.
 
 Nora nimmt die Aufnahme wieder auf, diesmal auf die Ente gerichtet.
 
-### 3. EXT. TOURISTENINFORMATION – SPÄTER
+### 3. INT./EXT. TOURISTENINFORMATION, EINGANG – SPÄTER
 Lutz telefoniert mit einer Interessentin.
 
 LUTZ
@@ -144,7 +144,7 @@ Lutz klopft an eine gemalte Tür. Sie biegt sich weg.
 LUTZ
 Drei Sterne. Keine Tür.
 
-Über den Dächern erscheint ein riesiger dunkler Finger. Er drückt gegen den Himmel. Die Häuser kippen, der Boden schiebt sich unter Noras Füßen zusammen. Beide springen zur Brücke. Der Finger verschwindet. Die Stadt bleibt schief.
+Nach einer Weile erscheint über den Dächern ein riesiger dunkler Finger. Er greift an den Rand des Himmels. Die Häuser kippen, der Boden schiebt sich unter Noras Füßen zusammen. Beide springen zur Brücke. Der Finger verschwindet. Die Stadt bleibt schief.
 
 Nora ruft nach Jan. Die Stimme hallt durch die Papiergassen.
 
@@ -153,25 +153,25 @@ Ein riesiges Auge erscheint im hellen Spalt zwischen zwei Papierdächern. Lutz r
 LUTZ
 Wenn der blinzelt, wird's windig.
 
-Das Auge verschwindet. Eine weitere Falte rückt auf die Brücke zu.
+Das Auge verschwindet. Das andere Faltfeld rückt auf die Brücke zu.
 
 ### 6. INT. TOURISTENINFORMATION – GLEICHZEITIG
-Jan kommt zurück. Vera steht am Plan. Zwei kleine Figuren sind auf dem Papier zu sehen.
+Jan kommt zurück. Vera kniet neben dem Plan und hält das linke Feld einen Spalt offen. Zwei kleine Figuren sind auf dem sichtbaren Teil des Marktplatzes zu erkennen.
 
 VERA
-Die waren drauf, als er zugeklappt ist.
+Guck. Die beiden sind da drin.
 
 Jan wirft einen Blick auf den Camcorder. Die rote Aufnahmeanzeige leuchtet. Er stoppt die Aufnahme.
 
 JAN
 Nora!
 
-Er zieht am Rand. Er öffnet den linken Falz ein Stück und beugt sich darüber. Die beiden Figuren bewegen sich. Er hält das Feld mit der linken Hand; am Zeigefinger klebt das rote Pflaster.
+Er übernimmt den Rand von Vera und öffnet den linken Falz ein Stück weiter. Er beugt sich darüber. Die beiden Figuren bewegen sich. Er hält das Feld mit der linken Hand; am Zeigefinger klebt das rote Pflaster.
 
 VERA
 Nicht drücken. Du musst ihn ganz aufkriegen.
 
-Der andere Rand klappt hoch. Jan weicht mit der Hand aus. Vera versucht einen Aktenordner auf das bereits geöffnete Feld zu stellen. Der Plan schiebt ihn weg. Ein zweiter Ordner rutscht zu Boden.
+Das rechte Feld drückt weiter gegen den Spalt. Jan muss das linke Feld kurz loslassen. Jan öffnet das linke Feld erneut. Vera versucht einen Aktenordner darauf zu stellen. Der Plan schiebt ihn weg. Ein zweiter Ordner rutscht zu Boden.
 
 JAN
 Der ist stärker als vorhin.
@@ -232,7 +232,7 @@ Ach so.
 ### 9. INT. TOURISTENINFORMATION – KURZ VOR 18 UHR
 Die Ente steht wieder auf ihrer Rollplatte neben dem Fenster. Vera sperrt den Bereich um den zusammengefalteten Plan ab und ruft das Archiv an: Der Gegenstand wird nicht ohne fachkundige Abholung bewegt.
 
-Nora sitzt auf einem Stuhl. Jan stellt ihr ein Glas Wasser hin.
+Nora sitzt auf einem Stuhl. Jan hat auf dem Camcorder die beiden Aufnahmen geprüft. Er stellt ihr ein Glas Wasser hin.
 
 NORA
 Ich hab die Ordner weggenommen.
@@ -260,7 +260,9 @@ Den auch?
 JAN
 Den zeig Vera. Aber nicht ins Netz.
 
-Nora nickt, zeigt Vera den Clip, als sie vom Telefon zurückkommt, und legt die Kamera neben Veras Schlüssel. VERA
+Nora nickt, zeigt Vera den Clip, als sie vom Telefon zurückkommt, und legt die Kamera auf den Tisch.
+
+VERA
 Die holen den Plan erst ab, wenn sie jemanden dafür haben. Wir bleiben heute nicht länger hier.
 
 Lutz sieht zur Uhr. Es klopft an der Tür. Die Käuferin steht draußen. Er blickt zur zugestellten Hoftür und nimmt die erste Kiste auf.
@@ -284,7 +286,7 @@ Vierzig. Wegen der Stelle.
 
 Sie nickt. Vera öffnet die breite hintere Doppeltür zum Hof, nachdem Jan und Lutz gemeinsam die letzten Kisten in den Wagen gestellt haben. Lutz rollt die Ente hinaus. Die Käuferin bezahlt, und sie sichern die Ente gemeinsam auf ihrem Anhänger.
 
-Nora nimmt die Kamera vom Tisch an der offenen Hoftür, schaut zu Jan und lässt sie wieder sinken.
+Nora kommt mit der Kamera vom Tisch zur offenen Hoftür, schaut zu Jan und lässt sie wieder sinken.
 
 NORA
 Foto von dir und der Ente?
@@ -300,7 +302,7 @@ Den Bus hast du noch.
 LUTZ
 Der ist klein.
 
-Jan nimmt die Archivkiste mit dem Holzbus. Nora greift das andere Ende.
+Jan holt die letzte Archivkiste mit dem Holzbus vom Tresen. Nora greift das andere Ende.
 
 JAN
 Geht auch allein.
