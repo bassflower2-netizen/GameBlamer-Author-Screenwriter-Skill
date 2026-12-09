@@ -499,3 +499,6 @@
 
 ## 2026-12-09 — Horror-Ensemble (0.3.122 unverändert)
 - Neun Original-Szenen mit Zustandschronik und redaktioneller Prüfung ergänzt. Keine neue Quelle oder Regel.
+
+## 2026-12-09 — Horror-Ensemble-Gegenfassung (0.3.122 unverändert)
+- Vollständige Fassung B mit veränderter Bedrohung, Figurenentscheidungen und Zustandsprüfung ergänzt. Keine neue Quelle oder Regel.
