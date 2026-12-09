@@ -38,7 +38,7 @@ Mika nimmt den Umschlag am Schalter entgegen, prüft die Frankierung und legt ih
 Rita atmet aus.
 RITA
 Danke.
-Ole hält das große leere Pappschild mit den Öffnungszeiten vor seinen Bauch.
+Ole hält das große Pappschild mit den Öffnungszeiten vor seinen Bauch.
 OLE
 Bin ich jetzt auch versandfertig?
 Mika nimmt ihm das Schild ab und stellt es zurück. Rita winkt Ole zur Tür.
@@ -53,7 +53,7 @@ Ole tritt heran. Mit zwei Fingern zieht er an der fremden Ecke. Sie reißt ab. E
 Rita hält ihm ihre offene Hand hin. Ole legt das Stück hinein. Rita reicht es ihm zurück und zeigt auf den Papierkorb neben dem Laden. Ole wirft es ein. Er kommt zurück und hebt beide Hände, als wolle er Ritas Umschlag übernehmen. Sie dreht ihren Körper mitsamt dem Umschlag von ihm weg. Ole zieht die Hände zurück.
 ### 2. EXT. POSTLADEN – FORTLAUFEND
 Mika kommt mit einem Schlüsselbund und einer Sammeltasche aus dem Laden. Er hebt eine Hand zu Ole. Ole hält die Hände wieder hoch und bleibt stehen. Mika zeigt auf den blockierten Schlitz. Rita tritt einen Schritt zurück.
-Mika schließt die Leerungsklappe auf. Er zieht den leeren, eingerissenen Fremdumschlag heraus. Er hält ihn hoch, zeigt auf den Riss. Ole steckt die Hände in die Taschen. Mika legt den Fremdumschlag in eine mitgebrachte Sammeltasche und schließt die Klappe.
+Mika schließt die Leerungsklappe auf. Er zieht den leeren, eingerissenen Fremdumschlag heraus. Er hält ihn hoch, zeigt auf den Riss. Ole steckt die Hände in die Taschen. Mika legt den Fremdumschlag in seine Sammeltasche und schließt die Klappe.
 Rita hält ihren Umschlag wieder vor den Schlitz. Mika vergleicht seine Breite mit den Schlitzrändern. Er streckt beide Hände seitlich bis zu den Kanten des Umschlags aus; die Hände liegen deutlich weiter auseinander als der Schlitz breit ist. Rita nimmt den Umschlag zurück.
 Mika zeigt zur offenen Ladentür und geht hinein. Ole schaut zur Haltestelle. Der Bus fährt ein. Er macht einen Schritt in dessen Richtung. Rita schaut ihm nach. Ole hält an, schaut auf ihre ausgestreckten Arme, kehrt um. Er öffnet ihr die Ladentür ganz. Rita geht hinein, ohne den Umschlag zu neigen. Der Bus fährt ab.
 ### 3. INT. POSTLADEN – KURZ DARAUF
@@ -67,5 +67,5 @@ ENDE.
 - B1: Rita schützt den Umschlag mit dem ganzen Körper; Ole handelt impulsiv und unterbricht dann seine Bewegung; Mika kontrolliert mit kleinen zielgerichteten Handlungen. B2: Ole muss nicht dauerhaft der Störenfried bleiben. Die gleiche Geste (Hände ausstrecken) bedeutet zunächst Übernahme, später ein Angebot. B3: Oles Imitation von Ritas Vorsicht ist ein Beziehungsgag, kein plötzlicher Rollenwechsel ohne Anlass.
 - A und B haben dieselbe zentrale Lösung (Schalter statt zu enger Schlitz). B bietet eine zweite Lesart der wiederholten Geste, A ist schneller und macht die Situation unmissverständlich. Kein pauschales Qualitätsurteil gegen Dialoge.
 - Gedankliche Gegenprobe: Entferne Oles Rückkehr vor der Ladentür — die Sendung gelingt weiterhin, aber seine freiwillige Entscheidung für Rita entfällt. Entferne die Schlussimitation — der Plot bleibt, aber der spielerische Beziehungsabschluss fehlt. Lasse alle gleichzeitig heftig gestikulieren — die entscheidende Rückkehr und Ritas Reaktion werden weniger deutlich. Keine dieser Proben als weitere vollständige Fassung ausgegeben.
-- Kontinuität: Rita behält ihren Umschlag bis zur Übergabe. Ole wirft nur die abgerissene Ecke weg; Mika holt den leeren Fremdumschlag aus dem Kasten. Mika schließt die Klappe, bevor er ins Geschäft geht. Die Tür ist geöffnet; Ole hält sie vollständig auf. Der Bus fährt ohne beide ab. Mika legt die Sendung in die Ablage; keine bestätigte Zustellung. Die Stofftasche ist bei Rita (B: über der Schulter, siehe Anfang). Schild bleibt am Schalter. Keine mechanischen Puppenspielparameter.
+- Kontinuität: Rita behält ihren Umschlag bis zur Übergabe. Ole wirft nur die abgerissene Ecke weg; Mika holt den leeren Fremdumschlag aus dem Kasten. Mika schließt die Klappe, bevor er ins Geschäft geht. Die Tür ist geöffnet; Ole hält sie vollständig auf. Der Bus fährt ohne beide ab. Mika legt die Sendung in die Ablage; keine bestätigte Zustellung. Die Stofftasche hängt in B von Beginn an über Ritas Schulter. Schild bleibt am Schalter. Keine mechanischen Puppenspielparameter.
 - Grenzen: Die wortlose Variante benötigt eine gut sichtbare Schlitzbreite und eine lesbare Beschriftung. Die tatsächliche Wirksamkeit der Bewegungen, Gesten, Pausen und Blickziele ist ohne Aufführung unbestätigt. Für Hörbuch müsste das sichtbare Geschehen sprachlich vermittelt werden. Keine unabhängige Lesung, kein numerischer Qualitätsgewinn, keine tatsächliche Muppet-Sichtung.
