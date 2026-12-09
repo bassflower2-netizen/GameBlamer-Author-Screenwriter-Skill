@@ -176,10 +176,10 @@ Letzten Samstag hast du genau dasselbe gesagt.
 Nils nimmt sein Handy. Legt es wieder hin.
 
 NILS
-Die Miete wird nächste Woche abgebucht.
+Die Miete wird nächste Woche abgebucht. Mein Anteil fehlt noch.
 
 ELLA
-Das weiß ich. Ich hab sie überwiesen.
+Das weiß ich. Ich hab gestern meinen Anteil aufs Geschäftskonto überwiesen.
 
 Ein Moment Stille.
 
