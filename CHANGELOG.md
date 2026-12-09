@@ -463,3 +463,6 @@
 
 ## 0.3.122 — 2026-12-09
 - Konsolidiert die dokumentierten kreativen Schritte seit 0.3.121: Mr. Bean, Helge Schneider, kombinierte Puppenkomik, psychologischer Horror, schwierige Entscheidungen, eigenständige Antagonisten. Die Nacht im Papiermuseum: zwei vollständige Acht-Szenen-Fassungen, redaktioneller Vergleich und konsolidierte Lesefassung. Keine neue Regel-ID. Skill, README und drei aktive Exporte auf 0.3.122 synchronisiert. Vorherige CI 48221783447 erfolgreich; neue CI separat prüfen. Keine unabhängige Leser-, Aufführungs-, Modell- oder Langfilmprüfung. Keine Änderung am Filmprojekt oder H3 Director.
+
+## 2026-12-09 — Beziehungsdialog über mehrere Tage (Version 0.3.122 unverändert)
+- Tschechow, Die Dame mit dem Hündchen III–IV, und Scriptnotes 360/609 in dokumentierten Textabschnitten ausgewertet. D-VOICE-01/02 in Kern, Dialogmodul und drei Exporten präzisiert. Mittwoch ist zu: zwei vollständige Sieben-Szenen-Fassungen über fünf Tage; Vergleich von Gesprächsreaktionen, Anwesenheit Dritter, direkter Rede und beobachtbarer Vertrauensänderung. Quellenregister, Agenda und redaktionelle Prüfung ergänzt. Vorherige CI 48222353183 erfolgreich. Keine neue Regel-ID, unabhängige Lesung oder Modellprüfung. Kein Eingriff in Filmprojekt oder H3 Director.
