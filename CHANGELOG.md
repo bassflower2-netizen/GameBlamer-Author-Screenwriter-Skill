@@ -496,3 +496,6 @@
 
 ## 2026-12-09 — Ensemble-Regelabgleich (0.3.122 unverändert)
 - Bestehende Dramaturgie- und Revisionsregeln abgeglichen; B-Selbstbewertung auf 14/16 korrigiert; Horror-Transferminiatur dokumentiert. Keine neue Regel oder Quelle.
+
+## 2026-12-09 — Horror-Ensemble (0.3.122 unverändert)
+- Neun Original-Szenen mit Zustandschronik und redaktioneller Prüfung ergänzt. Keine neue Quelle oder Regel.
