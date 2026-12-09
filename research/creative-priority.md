@@ -160,3 +160,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Horrorkomödie mit Handlungskomik (09.12.2026)
 [Bitte nicht bügeln](../tests/integrated-horror-comedy-laundry-01.md), zehn Szenen, Commit 0e7467758773cb97dee39c7a6d953376f1199b58. C-VIS-01/C-SEQ-01 decken die bisherigen Erkenntnisse ab. Nächster Schritt vollständige Revision der dokumentierten Schwächen.
+
+## Horrorkomödie – Gegenfassung (09.12.2026)
+[Bitte nicht bügeln B](../tests/integrated-horror-comedy-laundry-final.md), zehn Szenen, Commit ad77a01e4c6184f52b62c24473a6b98aa9166bab. Sichtbare Vorbereitung und Zustandsübergänge verbessert. Nächster Schritt kritische räumliche und motivationale Gegenprüfung, danach Fachlektüre.
