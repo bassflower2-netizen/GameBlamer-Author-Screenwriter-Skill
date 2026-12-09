@@ -53,14 +53,13 @@ ERNA
 Über den Bus kann ich dir was erzählen.
 Kira lacht. Erna nicht.
 BEN
-Wer hat damals den Pokal gewonnen?
-Erna schaut auf die Namensplatte.
+Hast du noch die Ergebnisliste von damals?
 ERNA
 Steht hinten in der Mappe. In dem grünen Ordner.
 Kira sieht zur Uhr. Durch die Tür kommen die ersten Gäste.
 KIRA
 Die kommt gleich auf den Tisch. Ben, bitte.
-Ben geht ins Archiv.
+Ben geht ins Archiv. Kira schreibt auf eine Karte: HANS BERGER – ERSTER TURNIERSIEG. Sie stellt sie neben den Pokal.
 
 ### 3. INT. CLUBRAUM – WENIG SPÄTER
 Kira begrüßt drei Vereinsmitglieder. Einer stellt einen Teller direkt vor den Pokal. Sie rückt ihn zur Seite.
@@ -126,7 +125,7 @@ KIRA
 Dein anderes Links.
 BEN
 Ich hab nur eins.
-Kira stellt den Pokal auf einen Sockel. Darauf eine kleine Platte: HANS BERGER.
+Er steigt herunter. Kira stellt den Pokal auf einen Sockel. Darauf eine kleine Platte: HANS BERGER.
 KIRA
 Den stellen wir in die Mitte. Papa mit seinem ersten Pokal.
 Ben betrachtet einen Zeitungsausschnitt: Hans hält den Pokal über dem Kopf. Neben ihm mehrere Frauen in Sportkleidung, darunter ihre Mutter ERNA.
@@ -168,15 +167,14 @@ ERNA
 Über den Bus kann ich dir was erzählen.
 Kira lacht. Erna nicht.
 BEN
-Wer hat damals den Pokal gewonnen?
-Erna schaut auf die Namensplatte.
+Hast du noch die Ergebnisliste von damals?
 ERNA
 Steht hinten in der Mappe. In dem grünen Ordner.
 Kira sieht zur Uhr. Die ersten Gäste kommen herein.
 KIRA
 Die kommt gleich auf den Tisch. Ben, bitte.
 Ben geht ins Archiv.
-Kira nimmt einen Filzstift und schreibt auf eine Karte: HANS BERGER – ERSTER TURNIERSIEG. Sie legt sie neben den Pokal. Erna sieht ihr zu.
+Kira nimmt einen Filzstift und schreibt auf eine Karte: HANS BERGER – ERSTER TURNIERSIEG. Sie legt sie neben den Pokal. Erna sieht die Rückseite der Karte.
 ERNA
 Schreibst du auch auf, wer den Bus bezahlt hat?
 KIRA
@@ -238,7 +236,7 @@ ENDE.
 
 ## Prüfung und Gegenproben
 - Gleicher objektiver Sachverhalt: Hans nimmt den Pokal als Turnierleiter entgegen und bestellt den Sockel. Die Mannschaft gewinnt. Die Namensplatte ist kein Beweis eines Sieges; die Fotografie ist echt und unverändert. Kein versteckter Bösewicht, keine unterstellte absichtliche Täuschung des Vaters.
-- A: Kira und Publikum erhalten die Bestätigung in Szene 3. B: Publikum sieht die Mannschaftsliste bereits in B2; Kira und Ben nicht. Der Archivhelfende kennt möglicherweise den Inhalt, hat keinen Anlass zur Warnung (Kartenentwurf und Konflikt sind ihm nicht bekannt). Erna weiß es und verweist offen auf die Unterlagen; sie wird nicht künstlich zum Schweigen gebracht. Ihre indirekte Antwort passt zu ihrem trockenen Umgang und lässt den Geschwistern eine überprüfbare Quelle; sie könnte ebenso direkt antworten. Gegenprobe: Erna sagt den Sieg unmittelbar. Dann bleibt die Entscheidung, ob Kira öffentlich korrigiert, erhalten; der spätere Archivfund verliert Überraschungsfunktion.
+- A: Kira und Publikum erhalten die Bestätigung in Szene 3. B: Publikum sieht die Mannschaftsliste bereits in B2; Kira und Ben nicht. Der Archivhelfende kennt möglicherweise den Inhalt, hat keinen Anlass zur Warnung (Kartenentwurf und Konflikt sind ihm nicht bekannt). Erna weiß es und beantwortet Bens Frage nach der Ergebnisliste direkt. Sie sieht die falsche Beschriftung in B3 nur von hinten; die Geschichte verlangt kein künstliches Verschweigen einer Antwort auf die Siegerfrage. Gegenprobe: Ben fragt Erna unmittelbar nach dem Sieger, und sie antwortet direkt. Dann bleibt die Entscheidung, ob Kira öffentlich korrigiert, erhalten; der spätere Archivfund verliert Überraschungsfunktion.
 - Ohne Twist (B) bleibt eine emotionale Frage offen: wird Kira das Bild ihres Vaters korrigieren, ohne ihn zu entwerten? Die Szene mit der Dose und die wiederkehrende Bannerpointe haben lokale komische Funktion. B3 fügt eine klarere Reibung zwischen Mutter und Tochter hinzu. B ist daher nicht rein identischer Text mit umsortierten Szenen, sondern eine alternative Revision; keine isolierte experimentelle Variable.
 - Stärken A: schneller, enger an Kiras Perspektive, Entdeckung fällt mit ihrer Entscheidung zusammen. Schwäche: sehr aufmerksame Leser können schon an der Formulierung der Bildunterschrift ahnen, dass sie sich irrt; das ist kein Logikfehler. B: Zuschauerwissen kann Erwartung und Spannung erzeugen, die separate Archivszene ist aber etwas konstruiert und unterbricht das Tempo. Eine kürzere Vorabinformation in einer ohnehin nötigen Archivszene wäre möglich. Keine Aussage über tatsächlich gemessene Überraschung.
 - Kontinuität: Banner schief, Pokal auf Sockel, echte Unterlagen in der grünen Mappe, Ben holt sie; Kira tauscht die Karte, nicht die Geschichte oder die Beweismittel. Foto des Pokals auf dem Ergebnisblatt in B2 identifiziert denselben Gegenstand; das Foto der Übergabe bleibt im Clubraum. Erna verteilt Frikadellen vor und nach der Enthüllung. Der Vater bleibt als Turnierleiter gewürdigt. Keine behauptete historische Vorlage.
