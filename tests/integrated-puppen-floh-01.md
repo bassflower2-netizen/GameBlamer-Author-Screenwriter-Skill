@@ -43,7 +43,7 @@ Gert hebt den Glaswürfel. Darin sitzt ein winziges schwarzes Filzknötchen an e
 GERT
 Wenn die größer ist, ist es kein Floh mehr. Dann ist es ein Herr.
 
-Ada zeigt auf den Klappspiegel am Bühnenrand und auf eine fest auf den Requisitentisch gerichtete Vorführkamera. Ihr Bild kann auf der Leinwand hinter der Bühne stark vergrößert werden. Nils schaltet die Bildübertragung kurz ein: Ein Staubkorn erscheint riesig auf der Leinwand. Gert wischt es vom Tisch. Nils schaltet das Bild wieder aus.
+Ada zeigt auf den Klappspiegel am Bühnenrand und auf eine kleine Vorführkamera am Rand des Requisitentischs, die den Bereich des Podests von der Seite erfasst. Ihr Bild kann auf der Leinwand hinter der Bühne stark vergrößert werden. Nils schaltet die Bildübertragung kurz ein: Ein Staubkorn erscheint riesig auf der Leinwand. Gert wischt es vom Tisch. Nils schaltet das Bild wieder aus.
 
 ADA
 Nimm die Vorführkamera. Und zeig mir in zehn Minuten eine vollständige Nummer. Du hast zwei Minuten Spielzeit.
@@ -219,16 +219,16 @@ Ada zeigt auf Gert.
 ADA
 Noch nicht.
 
-Lena sieht den kleinen schwarzen Punkt auf dem Podest. Sie nimmt ihren Hut ab und betrachtet die Stelle, an der er gehangen hat.
+Lena sieht den kleinen schwarzen Punkt auf dem Podest. Gert zeigt auf ihre Hutkrempe und auf den losen Faden. Sie nimmt ihren Hut ab und untersucht die Krempe.
 
 LENA
 Ach. Der war das.
 
-Gert nickt. Er zeigt auf den losen Faden.
+Gert nickt.
 
 Lena hält die gelbe Innenseite ihres Huts hinter das Podest. Vor dem gelben Hintergrund hebt sich der schwarze Punkt deutlich ab.
 
-Nils schaltet die Vorführkamera ein. Auf der Leinwand erscheint der schwarze Punkt vor einem riesigen gelben Kreis. Gert tritt zur Seite, damit er das Bild sehen kann. Er hebt den Arm. Auf der Leinwand schiebt sich sein gewaltiger Ärmel ins Bild. Er zieht ihn zurück und verbeugt sich vor dem Floh.
+Nils schaltet die Vorführkamera ein. Auf der Leinwand erscheint der schwarze Punkt vor einem riesigen gelben Kreis. Gert tritt zur Seite, damit er das Bild sehen kann. Er hebt den Arm. Auf der Leinwand schiebt sich sein gewaltiger Ärmel ins Bild. Er zieht ihn zurück. Er verbeugt sich so tief vor dem Floh, dass sein Kopf das Bild ausfüllt. Er richtet sich wieder auf.
 
 Lena führt den Hut seitlich um das Podest herum. Als sie ihn zwischen die Kamera und den Floh hält, verdeckt die gelbe Krempe das Bild. Sie zieht ihn zurück. Der Floh erscheint wieder.
 
@@ -270,7 +270,7 @@ Lena schaut zu Gert.
 LENA
 Aber den Hut trag ich. Und ich geh nicht auf die Knie.
 
-Gert schiebt das Podest mittig auf den Requisitentisch. Nils schaltet das Bild aus.
+Gert schiebt das Podest mittig auf den Requisitentisch. Nils schaltet das Bild aus. Ada legt Gerts Ablaufzettel auf den Requisitentisch.
 
 GERT
 Einverstanden.
@@ -279,7 +279,7 @@ Einverstanden.
 
 Der Zuschauerraum ist besetzt. Gert steht am kleinen Tisch. Der Floh liegt auf dem Podest, ohne Faden. Der umgedrehte Glaswürfel steht daneben. Die Vorführkamera zeigt das Podest vergrößert auf der Leinwand.
 
-Lena tritt mit aufgesetztem Hut auf. Sie nimmt ihn ab und hält ihn vor ihrem Bauch wie eine aufgehende Sonne. Gert deutet auf Horst.
+Gert steckt seinen Programmzettel vom Requisitentisch in die Tasche. Lena tritt mit aufgesetztem Hut auf. Sie nimmt ihn ab und hält ihn vor ihrem Bauch wie eine aufgehende Sonne. Gert deutet auf Horst.
 
 GERT
 Meine Damen und Herren. Horst hat heute einen sehr großen Tag.
@@ -296,7 +296,7 @@ Lena hält den Hut still. Auf der Leinwand ist der Floh zu sehen, der sich nicht
 GERT
 Zwei Krümel. Ohne Kruste.
 
-Nils legt zwei winzige Papierstücke neben den Würfel. Gert schiebt eines mit dem Zeigefinger zu Nils zurück. Der Finger erscheint groß auf der Leinwand. Nils nimmt den Krümel und hält ihn sich probeweise unter die Nase. Er steckt ihn in seine Jackentasche.
+Nils legt zwei winzige Papierstücke auf das Podest neben den Würfel. Gert schiebt eines mit dem Zeigefinger zu Nils zurück. Der Finger erscheint groß auf der Leinwand. Nils nimmt den Krümel und hält ihn sich probeweise unter die Nase. Er steckt ihn in seine Jackentasche.
 
 GERT
 Der andere ist von gestern.
@@ -318,7 +318,7 @@ Er verbeugt sich. Er zeigt auf Lena.
 GERT
 Und jetzt die Sonne in voller Größe.
 
-Lena setzt ihren Hut auf, hebt die gelben Ärmel und geht in ihre eigene Tanznummer über. Gert stülpt den Würfel wieder über den Floh, hebt das Podest mit beiden Händen und trägt es ab. Nils schaltet die Vorführkamera aus, räumt den verbliebenen Papierkrümel weg und zieht den Requisitentisch an den Bühnenrand. Die Tanzfläche ist frei.
+Lena setzt ihren Hut auf, hebt die gelben Ärmel und geht in ihre eigene Tanznummer über. Nils nimmt den verbliebenen Papierkrümel vom Podest. Gert stülpt den Würfel wieder über den Floh, hält ihn mit einer Hand fest und trägt das Podest mit der anderen ab. Nils schaltet die Vorführkamera aus und zieht den Requisitentisch an den Bühnenrand. Die Tanzfläche ist frei.
 
 ## 8. INT. VARIETÉ, GARDEROBENFLUR – SPÄTER
 
@@ -346,7 +346,7 @@ Nils und Ada gehen. Lena legt den Hut flach auf den Tisch neben das Podest. Gert
 LENA
 Damit er nicht friert.
 
-Gert schiebt den Hut ein Stück näher zum Podest. Die Krempe beschattet den Floh, ohne ihn zu verdecken. Er nimmt seinen eigenen Programmzettel aus der Tasche, faltet ihn und stellt ihn wie einen Paravent zwischen den Floh und die Tür.
+Gert schiebt den Hut ein Stück näher zum Podest. Die Krempe beschattet den Floh, ohne ihn zu verdecken. Er nimmt den Programmzettel, den er vor dem Auftritt eingesteckt hat, faltet ihn und stellt ihn wie einen Paravent zwischen den Floh und die Tür.
 
 Lena schüttelt den Kopf. Sie zieht den Zettel ein Stück zur Seite, damit Horst wieder zu sehen ist.
 
