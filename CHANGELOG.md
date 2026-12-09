@@ -487,3 +487,6 @@
 
 ## 2026-12-09 — Bordwell-Quellenlektüre (0.3.122 unverändert)
 - Zwei Artikelabschnitte zur Informationssteuerung ausgewertet, Originalminiatur und Grenzen dokumentiert; Quellenregister und Agenda ergänzt. Keine neue verbindliche Regel.
+
+## 2026-12-09 — Ensemble-Tragikomödie (0.3.122 unverändert)
+- Zehn Szenen mit kausal gekoppelten Figurensträngen, Wissensprüfung und lokaler Revision ergänzt. Keine neue Quelle oder Regel.
