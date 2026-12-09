@@ -388,3 +388,6 @@
 
 ## 2026-12-09 — Muppets Haunted Mansion: persönliche Bedrohung und Rhythmus (Version 0.3.118 unverändert)
 - Interviews mit Kelly Younger und Alexandra Amick in konkreten Abschnitten ausgewertet; keine Drehbuchvollfassung oder Filmsichtung. HC-TONE-02 im Comedy-Modul, Skill und drei Exporten präzisiert, keine neue Regel-ID. Fundsache 17 als zwei vollständige Originalsequenzen mit Parallelhandlung und Revisionsgegenproben, Selbstbewertung 11/16 vs 15/16; keine unabhängige Lesung, gespielte Timingprobe oder Modellmessung. Quellenregister und Entwicklungsagenda ergänzt, Filmprojekt und H3 Director nicht verändert.
+
+## 2026-12-09 — Antagonistenfinale und thematischer Payoff (Version 0.3.118 unverändert)
+- Baum, The Wonderful Wizard of Oz, Kapitel XV vollständig und XVI Z.50–78, sowie Brian Hensons TheaterMania-Interview vom 11.07.2025 in konkreten Abschnitten gelesen. A-STEV-04 im Dialogmodul, Skill und drei Exporten präzisiert. Zwei vollständige alternative Originalfinalsequenzen Das Wachsarchiv; redaktionelle Selbstbewertung 13/16 und 15/16, keine unabhängige Lesung oder gemessene Wirkung. Quellenregister und Entwicklungsagenda ergänzt. Keine Muppet-Filmsichtung, keine Drehbuchvollfassung, keine Änderung an Puppets oder H3 Director.
