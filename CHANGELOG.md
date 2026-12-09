@@ -472,3 +472,6 @@
 
 ## 2026-12-09 — Mehrsträngiges Beziehungsdrama (0.3.122 unverändert)
 - Das leere Deck: elf Szenen, Wissensprüfung, Kausalitätsprüfung und lokale Revision. Keine vollständige A/B-Fassung, neue Quelle oder unabhängige Prüfung. Agenda ergänzt.
+
+## 2026-12-09 — Das leere Deck, Gegenfassung (0.3.122 unverändert)
+- Vollständige Fassung B mit elf Szenen und A/B-Redaktionsvergleich gespeichert. Agenda ergänzt. Keine neue Regel, Quellenlektüre oder unabhängige Prüfung.
