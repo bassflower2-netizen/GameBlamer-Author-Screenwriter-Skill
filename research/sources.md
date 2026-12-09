@@ -225,3 +225,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-HCDIST Vertiefung Kant/Norman (09.12.2026): Verlagsvolltext Abstract bis Beginn Joke-Listener and Joke, HTML-Z.330–392; konzeptionelle Analyse, restliche Abschnitte und Lizenzdetails offen. [Analyse](analyses/kant-norman-humor-hierarchy.md).
 
 - Kant/Norman 2019 Vertiefung (09.12.2026): HTML-Z.394–494 tatsächlich eingesehen; theoretische Erweiterung, Rest und Lizenzprüfung offen. [Analyse](analyses/kant-norman-humor-hierarchy.md).
+
+- Kant/Norman 2019: Schlussabschnitte Z.491–515 und Lizenz Z.869–872 am 09.12.2026 direkt geprüft, CC BY. [Analyse](analyses/kant-norman-humor-hierarchy.md).
