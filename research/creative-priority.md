@@ -106,3 +106,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Sprachregister im Familienbetrieb (09.12.2026)
 [Die zweite Lieferung](../tests/integrated-register-baeckerei-01.md): sieben Szenen über fünf Tage, lokale Dialoggegenprobe und redaktionelle Selbstbewertung. D-VOICE, D-SOC, D-FACE und D-EMCONT angewendet; keine neue Regel. Auftragsverlust bleibt trotz Annäherung bestehen. Testcommit df2dcda136d2ef5df41f8251823f229825850c7e verifiziert. Keine neue Quellenlektüre, unabhängige Lesung oder Modellprüfung. Nächster Schritt: mehrsträngige Beziehungsgeschichte mit ungleichen Wissensständen, neue Quellenlektüre und vollständige Revision.
+
+## Mehrsträngiges Beziehungsdrama (09.12.2026)
+[Das leere Deck](../tests/integrated-knowledge-ferry-01.md): elf Szenen über acht Kalendertage, Wissens- und Kausalitätsprüfung, lokale Revision. Testcommit 6fbcb76628a7b66cbfffa0b54e3336089764ea98. Keine neue Regel oder Quellenlektüre; vollständige Gegenfassung mit früher Offenlegung und vertiefter Ausschussentscheidung als nächster Schritt.
