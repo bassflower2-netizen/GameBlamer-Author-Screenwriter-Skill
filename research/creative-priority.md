@@ -178,3 +178,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Humorpsychologie – Distanz und Schwere (09.12.2026)
 [Analyse](analyses/humor-distance-severity-2012.md), Commit c634692115105bd92f5c179c0e2e1ff4bd1bd2e7. Theorie und vier Schreibvarianten. Nächster Schritt Methoden und Ergebnisse der fünf Studien prüfen.
+
+## Humorpsychologie – Methodenprüfung (09.12.2026)
+[Analyse](analyses/humor-distance-severity-2012.md), Commit 04df6f80c9bb3ed98a081d162d32cfc0ee639425. Fünf Studien, nichtsignifikante Einzelkontraste und originale Gegenprobe dokumentiert. Nächster Schritt Kant/Norman 2019.
