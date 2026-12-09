@@ -205,3 +205,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Meyer – Primärlektüre (09.12.2026)
 [Vertiefung](analyses/meyer-humor-functions.md), Commit c7aff7343fbc0a3991365e4fafd7f3fd1070163e. Nächster Schritt Regelabgleich und längere Ensemblegeschichte; fehlende Zwischenabschnitte nachlesen.
+
+## Die Auflage (09.12.2026)
+[Originalkomödie](../tests/integrated-comedy-community-print-01.md), acht Szenen, Commit b198c927a4b3ebabbcd7bfc5772301ef6c8935ec, Selbstbewertung 11/16. Meyer-PDF erneuter Zugriff fehlgeschlagen. Regelabgleich D-SOC-01/C-SEQ-01/C-VIS-01 ohne neue Regel. Nächster Schritt vollständige B.
