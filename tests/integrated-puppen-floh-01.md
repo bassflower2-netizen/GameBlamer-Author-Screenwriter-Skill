@@ -3,7 +3,7 @@
 
 ## 1. INT. KLEINES VARIETÉ, BÜHNE – NACHMITTAG
 
-Eine Stoffpuppe namens GERT verbeugt sich vor dem leeren Zuschauerraum. Auf einem winzigen roten Podest steht ein gläserner Würfel. Gert deutet hinein.
+Eine Stoffpuppe namens GERT verbeugt sich vor dem leeren Zuschauerraum. Auf einem winzigen roten Podest auf dem Requisitentisch steht ein gläserner Würfel. Gert deutet hinein.
 
 GERT
 Meine Damen und Herren. Der einzige Floh der Welt, der das Seepferdchen hat.
@@ -43,10 +43,10 @@ Gert hebt den Glaswürfel. Darin sitzt ein winziges schwarzes Filzknötchen an e
 GERT
 Wenn die größer ist, ist es kein Floh mehr. Dann ist es ein Herr.
 
-Ada zeigt auf den Klappspiegel am Bühnenrand, den sie für die Nummer mitgebracht hat.
+Ada zeigt auf den Klappspiegel am Bühnenrand und auf eine fest auf den Requisitentisch gerichtete Vorführkamera. Ihr Bild kann auf der Leinwand hinter der Bühne stark vergrößert werden. Nils schaltet die Bildübertragung kurz ein: Ein Staubkorn erscheint riesig auf der Leinwand. Gert wischt es vom Tisch. Nils schaltet das Bild wieder aus.
 
 ADA
-Nimm den Spiegel. Ein bisschen mehr Licht. Und zeig mir in zehn Minuten eine vollständige Nummer.
+Nimm die Vorführkamera. Und zeig mir in zehn Minuten eine vollständige Nummer. Du hast zwei Minuten Spielzeit.
 
 Sie geht in den Flur. Nils legt die Glocke ab.
 
@@ -76,20 +76,20 @@ Dann geht sie heute etwas zügiger auf.
 
 Lena schiebt den Hut nach hinten. Ein dünner Stoffvorhang hängt vor der Garderobennische.
 
-Gert trägt den gläsernen Würfel durch den Flur. Er drängt sich an ihr vorbei. Der rote Faden bleibt kurz an ihrem Hut hängen. Gert hält den Würfel fest. Der Deckel hebt sich einen Spalt. Lena hält inne. Der Faden löst sich. Gert drückt den Deckel zurück und geht weiter.
+Gert trägt den gläsernen Würfel und holt ein Putztuch aus seiner Garderobennische. Er drängt sich an Lena vorbei. Das freie Fadenende bleibt an der rauen Filzkrempe ihres Huts hängen. Der Faden zieht den lose aufliegenden Deckel ein Stück hoch und das winzige Filzknötchen aus dem Würfel. Gert hält den Würfel fest und löst den Faden vom Hut. Dabei reißt die dünne Verbindung zum Knötchen. Gert drückt den Deckel zurück, steckt das Tuch in seine Tasche und geht zur Bühne. Das Filzknötchen hängt weiter an der rauen Krempe.
 
-Lena nimmt den Hut ab. Am Hutrand klebt ein schwarzes Filzknötchen. Sie sieht es nicht. Sie hängt den Hut an einen Haken.
+Lena nimmt den Hut ab. Sie sieht das schwarze Knötchen nicht und hängt den Hut an einen Haken.
 
 ## 3. INT. VARIETÉ, BÜHNE – WENIG SPÄTER
 
-Gert stellt den Würfel auf den roten Sockel. Er dreht ihn so, dass die Öffnung für den Faden hinten liegt. Er zieht am Faden. Er kommt ohne Knötchen heraus.
+Gert stellt den Würfel auf das rote Podest am Requisitentisch. Er putzt das Glas mit dem Tuch. Er zieht am Faden durch das Loch im Deckel. Der Faden kommt ohne Knötchen heraus. Er legt Tuch und Faden auf den Tisch.
 
 Gert schaut in den Würfel. Er schaut unter den Würfel.
 
 NILS
 Soll ich mal klingeln?
 
-Gert schüttelt den Kopf. Er hebt den Sockel an. Nichts. Er hält den Klappspiegel flach unter den Würfel und beugt sich darüber. Nun sieht er seinen eigenen Mund im Spiegel. Er schließt den Mund.
+Gert schüttelt den Kopf. Er hebt das Podest an. Nichts. Er stellt es wieder ab. Er hebt den Würfel an und schiebt den flach aufgeklappten Spiegel darunter. Als er sich über den Spiegel beugt, sieht er nur sein eigenes weit geöffnetes Auge. Er kneift es zu. Jetzt sieht er gar nichts. Er klappt den Spiegel wieder zusammen.
 
 Nils stellt sich daneben. Gert hält einen Finger vor die Lippen und zeigt auf den leeren Würfel.
 
@@ -119,7 +119,7 @@ Gert blickt auf die Tür zum Garderobenflur.
 
 ## 4. INT. VARIETÉ, GARDEROBENFLUR – FORTLAUFEND
 
-Gert sucht am Boden. Er kniet neben Lenas Hut.
+Gert sucht am Boden unter dem Haken mit Lenas Hut.
 
 Lena kommt mit zwei langen gelben Stoffärmeln aus der Garderobe. Sie bleibt vor ihm stehen.
 
@@ -153,11 +153,11 @@ Lena nimmt den Hut wieder ab und legt ihn auf den Garderobentisch.
 LENA
 Ich muss die Ärmel noch festmachen.
 
-Sie geht hinter den Vorhang. Gert löst den Floh vorsichtig vom Hutrand. Ein Stück schwarzer Filz bleibt an seinem Daumen hängen. Er legt den Floh auf seine offene Hand, schaut zufrieden und geht zur Bühne.
+Sie geht hinter den Vorhang. Gert löst den Floh vorsichtig vom Hutrand. Ein Stück schwarzer Filz bleibt an seinem Daumen hängen. Er rollt das lose Filzstück mit dem Knötchen zwischen zwei Fingern zusammen, legt den Floh auf seine offene Hand, schaut zufrieden und geht zur Bühne.
 
 ## 5. INT. VARIETÉ, BÜHNE – KURZ DARAUF
 
-Gert setzt den Floh in den Würfel. Er zieht am abgerissenen Faden. Der Floh bleibt sitzen.
+Gert nimmt den Deckel ab, legt den Floh hinein und hält ihm das abgerissene Fadenende hin. Der Floh bleibt sitzen.
 
 Nils kommt mit seiner Glocke.
 
@@ -169,9 +169,9 @@ Gert hält den abgerissenen Faden hoch.
 NILS
 Hat er gekündigt?
 
-Gert nimmt ein Stück transparentes Klebeband vom Requisitentisch. Er versucht, das Fadenende am Floh zu befestigen. Der Floh klebt am Finger. Er schüttelt die Hand. Der Floh fällt auf das rote Podest.
+Gert nimmt ein Stück transparentes Klebeband vom Requisitentisch. Er versucht, das Fadenende am Floh zu befestigen. Der Floh klebt am Finger. Gert streift das Klebeband ab und legt es auf den Tisch. Er schüttelt die Hand. Der Floh fällt auf das rote Podest. Gert stellt den Deckel und den losen Faden beiseite.
 
-Gert stülpt den leeren Würfel darüber. Jetzt ist der Floh eingeschlossen, aber unbeweglich.
+Gert dreht den leeren Würfel um und stülpt ihn darüber. Jetzt ist der Floh eingeschlossen, aber unbeweglich.
 
 Ada kommt mit dem Programmheft zurück.
 
@@ -226,11 +226,11 @@ Ach. Der war das.
 
 Gert nickt. Er zeigt auf den losen Faden.
 
-Lena hält den Hut hinter das Podest. Vor dem gelben Hintergrund hebt sich der schwarze Punkt deutlich ab.
+Lena hält die gelbe Innenseite ihres Huts hinter das Podest. Vor dem gelben Hintergrund hebt sich der schwarze Punkt deutlich ab.
 
-Nils klappt den Spiegel auf und richtet ihn so aus, dass Ada den Floh aus ihrem Platz besser sehen kann.
+Nils schaltet die Vorführkamera ein. Auf der Leinwand erscheint der schwarze Punkt vor einem riesigen gelben Kreis. Gert tritt zur Seite, damit er das Bild sehen kann. Er hebt den Arm. Auf der Leinwand schiebt sich sein gewaltiger Ärmel ins Bild. Er zieht ihn zurück und verbeugt sich vor dem Floh.
 
-Lena bewegt den Hut langsam zur Seite. Der schwarze Punkt verschwindet hinter der Hutkrempe und erscheint wieder.
+Lena führt den Hut seitlich um das Podest herum. Als sie ihn zwischen die Kamera und den Floh hält, verdeckt die gelbe Krempe das Bild. Sie zieht ihn zurück. Der Floh erscheint wieder.
 
 Ada betrachtet den Effekt.
 
@@ -263,23 +263,23 @@ So. Sonnenuntergang.
 Ada nimmt ihr Programmheft.
 
 ADA
-Lena, würdest du mit ihm anfangen und danach deine Nummer spielen? Deine drei Minuten bleiben.
+Lena, würdest du bei seinen zwei Minuten mitmachen und danach deine Nummer spielen? Deine drei Minuten bleiben.
 
 Lena schaut zu Gert.
 
 LENA
 Aber den Hut trag ich. Und ich geh nicht auf die Knie.
 
-Gert stellt das Podest auf den kleinen Requisitentisch.
+Gert schiebt das Podest mittig auf den Requisitentisch. Nils schaltet das Bild aus.
 
 GERT
 Einverstanden.
 
 ## 7. INT. VARIETÉ, BÜHNE – ABEND
 
-Der Zuschauerraum ist besetzt. Gert steht am kleinen Tisch. Der Floh liegt auf dem Podest, ohne Faden. Der Glaswürfel steht daneben.
+Der Zuschauerraum ist besetzt. Gert steht am kleinen Tisch. Der Floh liegt auf dem Podest, ohne Faden. Der umgedrehte Glaswürfel steht daneben. Die Vorführkamera zeigt das Podest vergrößert auf der Leinwand.
 
-Lena tritt auf. Sie hält den gelben Hut vor ihrem Bauch wie eine aufgehende Sonne. Gert deutet auf Horst.
+Lena tritt mit aufgesetztem Hut auf. Sie nimmt ihn ab und hält ihn vor ihrem Bauch wie eine aufgehende Sonne. Gert deutet auf Horst.
 
 GERT
 Meine Damen und Herren. Horst hat heute einen sehr großen Tag.
@@ -291,40 +291,45 @@ Gert stellt den Würfel über Horst. Er legt die Hände flach auf den Tisch. Len
 GERT
 Er möchte erst frühstücken.
 
-Lena hält den Hut still.
+Lena hält den Hut still. Auf der Leinwand ist der Floh zu sehen, der sich nicht bewegt.
 
 GERT
 Zwei Krümel. Ohne Kruste.
 
-Nils legt zwei winzige Papierstücke neben den Würfel. Gert schiebt eines zurück.
+Nils legt zwei winzige Papierstücke neben den Würfel. Gert schiebt eines mit dem Zeigefinger zu Nils zurück. Der Finger erscheint groß auf der Leinwand. Nils nimmt den Krümel und hält ihn sich probeweise unter die Nase. Er steckt ihn in seine Jackentasche.
 
 GERT
 Der andere ist von gestern.
 
-Lena dreht den Hut. Nils erzeugt mit dem Fächer ein kurzes Rascheln. Gert hebt den Würfel und deckt Horst mit beiden Händen ab. Stille.
+Lena dreht den Hut. Nils erzeugt mit dem Fächer ein kurzes Rascheln. Gert hebt den Würfel und stellt ihn abseits des Podests ab. Dann deckt er Horst mit beiden Händen ab. Auf der Leinwand sind seine Hände zu sehen. Stille.
 
 Er nimmt die Hände weg. Horst liegt unverändert da.
 
 GERT
 Ein Salto rückwärts.
 
-Ein paar Zuschauer lachen. Gert verbeugt sich. Er zeigt auf Lena.
+Ein paar Zuschauer lachen. Gert schaut auf den Floh, dann ins Publikum. Er deutet auf sein Ohr.
+
+GERT
+Nee, Zugabe ist heute schlecht.
+
+Er verbeugt sich. Er zeigt auf Lena.
 
 GERT
 Und jetzt die Sonne in voller Größe.
 
-Lena setzt ihren Hut auf, hebt die gelben Ärmel und geht in ihre eigene Tanznummer über. Gert nimmt das Podest samt Floh und den Würfel vom Tisch. Nils räumt die Papierstücke weg. Die Bühne bleibt frei.
+Lena setzt ihren Hut auf, hebt die gelben Ärmel und geht in ihre eigene Tanznummer über. Gert stülpt den Würfel wieder über den Floh, hebt das Podest mit beiden Händen und trägt es ab. Nils schaltet die Vorführkamera aus, räumt den verbliebenen Papierkrümel weg und zieht den Requisitentisch an den Bühnenrand. Die Tanzfläche ist frei.
 
 ## 8. INT. VARIETÉ, GARDEROBENFLUR – SPÄTER
 
-Lena hängt ihren Hut an den Haken. Gert stellt den Würfel auf den Garderobentisch. Nils kommt mit dem Papierfächer.
+Lena trägt ihren Hut in der Hand. Gert stellt das Podest mit dem umgedrehten Würfel auf den Garderobentisch. Nils kommt mit dem Papierfächer.
 
 Ada erscheint mit dem Programmheft.
 
 ADA
 Die Sonne bleibt drin. Horst auch. Aber morgen bitte ohne lose Fäden.
 
-Gert nickt. Er nimmt den Floh heraus und setzt ihn auf das Podest.
+Gert nickt. Er hebt den Würfel vom Podest und stellt ihn daneben.
 
 Nils hält ihm die Glocke hin.
 
@@ -341,9 +346,9 @@ Nils und Ada gehen. Lena legt den Hut flach auf den Tisch neben das Podest. Gert
 LENA
 Damit er nicht friert.
 
-Gert schiebt den Floh unter die Krempe, bis nur noch der schwarze Punkt hervorschaut. Er faltet das Programmheft, stellt es wie einen Paravent zwischen den Floh und die Tür.
+Gert schiebt den Hut ein Stück näher zum Podest. Die Krempe beschattet den Floh, ohne ihn zu verdecken. Er nimmt seinen eigenen Programmzettel aus der Tasche, faltet ihn und stellt ihn wie einen Paravent zwischen den Floh und die Tür.
 
-Lena schüttelt den Kopf. Sie zieht das Heft ein Stück zur Seite, damit Horst wieder zu sehen ist.
+Lena schüttelt den Kopf. Sie zieht den Zettel ein Stück zur Seite, damit Horst wieder zu sehen ist.
 
 Gert schiebt es zurück.
 
@@ -351,7 +356,7 @@ Lena schiebt es wieder zur Seite.
 
 Beide schauen einander an.
 
-Gert nimmt das Heft weg und setzt sich neben Lena auf die Bank. Nils ruft aus dem Flur:
+Gert nimmt den Zettel weg und setzt sich neben Lena auf die Bank. Nils ruft aus dem Flur:
 
 NILS (O.S.)
 Hat jemand meine Glocke?
