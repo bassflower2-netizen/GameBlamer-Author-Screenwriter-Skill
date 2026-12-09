@@ -202,3 +202,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Kommunikative Humorfunktionen (09.12.2026)
 [Analyse und Originalsequenz](analyses/meyer-humor-functions.md), Commit 29d946846662108300f27e609db68e05da83d72f. Nächster Schritt Volltextzugang und Regelabgleich.
+
+## Meyer – Primärlektüre (09.12.2026)
+[Vertiefung](analyses/meyer-humor-functions.md), Commit c7aff7343fbc0a3991365e4fafd7f3fd1070163e. Nächster Schritt Regelabgleich und längere Ensemblegeschichte; fehlende Zwischenabschnitte nachlesen.
