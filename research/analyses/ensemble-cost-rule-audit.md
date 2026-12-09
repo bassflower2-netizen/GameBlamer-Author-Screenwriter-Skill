@@ -1,0 +1,16 @@
+# Regelabgleich: Ensemblekosten und Informationsverteilung
+09.12.2026. Interne redaktionelle Prüfung, keine neue Fachquelle. Gelesen: SKILL.md, rules/dramaturgy.md (F-ENS-01, F-ARC-01, F-LINK-01, F-LONG-06), rules/revision.md (QA-INTEGRATED-01). Bezug: [A](../../tests/integrated-ensemble-market-01.md), [B](../../tests/integrated-ensemble-market-final.md), [Bordwell](bordwell-information-spotlight.md).
+## Befunde
+- F-ENS-01 erfasst bereits gemeinsam genutzte Ressourcen, Zeit, Zusagen, Beziehungen und konkrete Reaktionen. Kein Bedarf an neuer Regel-ID.
+- F-ARC-01 unterscheidet erwartete und tatsächliche Kosten, Reparatur und Verlust. B zeigt dies durch den verlorenen Käseverkauf und die strittige Rechnung.
+- F-LINK-01 verfolgt Setup, Wissen, Entscheidung und spätere Folge. B zeigt die Weitergabe der bedingten Unterschriften an das Sitzungsbüro.
+- F-LONG-06 und die Kernregeln erfassen Informationsänderung und emotionalen Nachhall. Keine Pflicht zur Rotation.
+- QA-INTEGRATED-01 verlangt vergleichbare vollständige Fassungen; A/B liegen vor, aber mehrere Änderungen verhindern isolierte Wirkungszuschreibung.
+## Konkrete Schwachstellen der eigenen B-Fassung
+Szene 8: Die vorherige Drei-Minuten-Zusage wird nur rückblickend behauptet; sie ist nicht in Szene 7 gezeigt. Kein bestätigter Widerspruch, aber schwächerer Setup. Szene 9: Die Kundin kehrt zurück, obwohl sie in Szene 4 keine Zusage erhielt; plausibel, doch eine vereinbarte Rückfrage würde den Anlass stärken. Szene 10: Die Lagerbuchzeit bleibt ungenannt, daher ist die Einhaltung der Frist nicht überprüfbar. Die bisherige Kontinuitätswertung 2 ist zu großzügig: 1/2, Gesamt B 14/16 statt 15/16. A bleibt vorläufig 14/16; keine nachgewiesene numerische Verbesserung. B besitzt dennoch konkretere Entscheidungskosten.
+## Genretransfer: Originalminiatur, Horror
+Ein Nachtarchivar muss eine feuchte Akte vor dem Zerfall retten; eine Restauratorin benötigt denselben trockenen Raum für ein beschädigtes Gemälde. Ein Wachmann hat den Raum wegen eines unerklärlichen Klopfens gesperrt. Der Archivar bittet um fünf Minuten Zugang. Die Restauratorin widerspricht, weil die Tür danach nicht erneut geöffnet werden darf (etablierte Quarantäneregel der fiktiven Sammlung). Der Wachmann bietet den Nebenraum an; dort ist die Luft zu feucht. Der Archivar entscheidet sich für den Nebenraum und verliert eine lesbare Seite. Die Restauratorin erhält den trockenen Raum erst nach Freigabe; das Klopfen setzt hinter der Nebenraumwand ein.
+Dialog: „Sie haben doch noch einen Raum.“ – „Ich habe einen Raum. Trocken ist er deshalb nicht.“ – „Dann entscheiden Sie, was Sie hineintragen.“ 
+Gegenprobe: Wenn der Wachmann die Sperre ohne Anlass aufhebt, verschwinden Kosten und etablierte Bedrohung. Wenn beide Objekte ohne Verlust gerettet werden können, darf Kooperation gewinnen; kein Zwang zur Tragik. Miniatur ist kein vollständiger Test; Quarantäneregel und räumliche Verbindung müssten im Langentwurf vorbereitet werden.
+## Entscheidung
+Keine Änderung verbindlicher Regeln oder Exporte: vorhandene Regeln decken die Befunde ab. Nächster Schritt: vollständige Horror-Ensemblegeschichte mit nachvollziehbaren Voraussetzungen und einer unabhängig vom Schreibeindruck überprüfbaren Zustandschronik.
