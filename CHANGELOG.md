@@ -402,3 +402,6 @@
 
 ## 2026-12-09 — Komische Nebenstränge und eigenständige Folgen (Version 0.3.119 unverändert)
 - Shakespeare, Twelfth Night II.3/II.5/III.4/V.1 in ausgewählten Folger-Textpassagen gelesen, genauer Umfang dokumentiert. F-LONG-04 im Dramaturgiemodul, Skill und drei Exporten präzisiert. Zwei vollständige Originalfassungen Der letzte Flamingo, Alltagstragikomödie mit selbstständiger komischer Nebenhandlung, Gegenproben und erhaltener Ausgangspointe; redaktionelle Selbstbewertung 12/16 bzw. 14/16. Keine unabhängige Lesung, vollständige Stücklektüre, Aufführungssichtung oder Modellmessung. Quellenregister und Entwicklungsagenda ergänzt; keine Änderung an Filmprojekt oder H3 Director.
+
+## 2026-12-09 — Wendungen ohne Abhängigkeit vom Überraschungseffekt (Version 0.3.119 unverändert)
+- Scriptnotes 143, 579 (Rian Johnson) und 641 in dokumentierten Originalabschnitten gelesen. F-TWIST-02 präzisiert, Dramaturgiemodul, Skill und drei Exporte synchronisiert. Der Wanderpokal: zwei vollständige Originalkurzfilme mit gleichem Sachverhalt und unterschiedlicher Verteilung von Zuschauerwissen, qualitative Gegenprobe und Erhalt der Ausgangspointen. Erste Fassung als knappere Lesefassung bevorzugt; keine neue numerische Wirkungsbehauptung. Keine vollständige Drehbuchlektüre, Filmsichtung, unabhängige Lesung oder Modellablation. Keine Änderung an Puppets oder H3 Director.
