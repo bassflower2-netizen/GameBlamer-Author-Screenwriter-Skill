@@ -556,3 +556,6 @@
 
 ## 2026-12-09 — Radio-Audit (0.3.123 unverändert)
 - Neun Befunde zu Budget, Motivation, Requisiten und Übergängen dokumentiert; B-Selbstbewertung auf 11/16 korrigiert. Keine neue Regel.
+
+## 2026-12-09 — Radio C (0.3.123 unverändert)
+- Konsolidierte acht Szenen nach neun Auditbefunden; verbleibende Schwächen dokumentiert.
