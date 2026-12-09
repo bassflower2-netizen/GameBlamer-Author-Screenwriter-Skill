@@ -95,9 +95,9 @@ VATER (STIMME)
 Rufst du zurück?
 Lene schaut in die schwarze Öffnung. Ihr freier Arm tastet nach Arnos Hand. Sie greift zu und stemmt einen Fuß gegen die Wand.
 INT. NEBENRAUMTÜR – GLEICHZEITIG
-Erster blauer Schlüssel. Passt nicht. Zweiter. Passt nicht. Pia schluckt. Sie sieht den dritten an; an ihm hängt eine kleine Nummer 2, passend zum Schild an der Tür. Sie steckt ihn ein. Das Schloss öffnet.
+Erster blauer Schlüssel. Passt nicht. Zweiter. Passt nicht. Pia schluckt. Sie sieht den dritten an; an ihm hängt eine kleine Nummer 2, passend zum Schild an der Tür. Sie steckt ihn ein. Das Schloss öffnet. Sie zieht den Schlüssel wieder heraus, hält alle drei in der linken Hand und tritt ein.
 INT. NEBENRAUM – FORTLAUFEND
-An der Rückseite der Fächer stehen Nummern. Pia findet 17, drückt den Auswurfhebel. Er bleibt unten.
+An der Rückseite der Fächer stehen Nummern. Pia findet 17 und drückt mit der freien rechten Hand den Auswurfhebel. Er bleibt unten.
 INT. FUNDHALLE – GLEICHZEITIG
 Die Klappe springt vollständig auf. Die Stoffarme fallen schlaff aus der Öffnung. Lene und Arno taumeln zurück. Er setzt sie vorsichtig auf den Boden.
 Lene atmet. Arno hält noch ihre Hand. Aus dem Fach kommt nichts.
