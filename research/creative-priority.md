@@ -175,3 +175,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Humorpsychologie – Distanzexperiment (09.12.2026)
 [Primärlektüre ergänzt](analyses/benign-violation-primary-reading.md), Commit e320510b301701a86fc186ac0d1c8669c7c85086. Studie 5 und Diskussion, originale Gegenprobe, keine neue Regel. Nächster Schritt McGraw et al. 2012: Distanz und Schwere.
+
+## Humorpsychologie – Distanz und Schwere (09.12.2026)
+[Analyse](analyses/humor-distance-severity-2012.md), Commit c634692115105bd92f5c179c0e2e1ff4bd1bd2e7. Theorie und vier Schreibvarianten. Nächster Schritt Methoden und Ergebnisse der fünf Studien prüfen.
