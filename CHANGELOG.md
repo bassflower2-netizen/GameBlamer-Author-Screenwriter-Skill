@@ -532,3 +532,6 @@
 
 ## 2026-12-09 — Konsolidierte Horrorkomödie (0.3.123 unverändert)
 - Dritte vollständige Fassung nach kritischem Audit ergänzt; räumliche Vorbereitung, Ressourcenverfügbarkeit und Figurenmotivation konkretisiert.
+
+## 2026-12-09 — Humorpsychologie (0.3.123 unverändert)
+- Primärlektüre McGraw/Warren 2010 S.1141–1145, methodische Grenzen und originale Gegenprobe dokumentiert; keine redundante Regel.
