@@ -118,3 +118,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Bitte nicht abholen – Gegenfassung (09.12.2026)
 [Fassung B](../tests/integrated-horror-comedy-lost-property-final.md): acht Szenen, wahrnehmungsgebundene Enthüllung, fünf konkrete Kontinuitätskorrekturen und korrigierte A-Bewertung. Commit d4a7524e590cbbcc87ef5bb2bd7fd130ea21a013. Keine neue Quelle oder Regel. Nächster Schritt: Quellenlektüre und isolierter Vergleich der ersten drei Szenen.
+
+## Isolierter Enthüllungsvergleich (09.12.2026)
+[Zwei vollständige Varianten](../tests/isolated-horror-information-timing.md), identisch bis auf eine sichtbare Bewegung in Szene 1. Vergleichsgrenzen und Leserfragen dokumentiert. Commit 155cf052b13b4ec3a1601fe980b9ab8474cf6b03. Keine neue Quelle oder Regel; Quellenlektüre als nächster Schritt.
