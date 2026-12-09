@@ -559,3 +559,6 @@
 
 ## 2026-12-09 — Radio C (0.3.123 unverändert)
 - Konsolidierte acht Szenen nach neun Auditbefunden; verbleibende Schwächen dokumentiert.
+
+## 2026-12-09 — Humor und soziale Grenzverschiebung (0.3.123 unverändert)
+- Kant/Norman Schlussabschnitte und Lizenz direkt geprüft, Originalgegenprobe ergänzt; keine neue Regel.
