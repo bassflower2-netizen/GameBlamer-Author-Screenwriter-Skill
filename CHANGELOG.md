@@ -520,3 +520,6 @@
 
 ## 2026-12-09 — Handlungskomik (0.3.123 unverändert)
 - Drei originale Szenenpaare mit Gegenstandsgebrauch, nonverbalem Konflikt und visuellem Payoff ergänzt; Grenzen dokumentiert.
+
+## 2026-12-09 — Originale Horrorkomödie (0.3.123 unverändert)
+- Zehn Szenen mit Handlungskomik und kausaler Bedrohung samt kritischer Erstfassungsprüfung ergänzt. Keine redundante Regel.
