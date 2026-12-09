@@ -1,5 +1,5 @@
 # Das Musterzimmer — integrierter kreativer Vergleich für 0.3.119
-09.12.2026 · Originale deutsche Puppen-Horror-Komödie mit kurzer Musicalnummer. Zwei vollständige Kurzfilmfassungen, keine Adaption. Gemeinsamer Schreibauftrag: drei menschlich handelnde Stoffpuppen, ein fantastischer Gegenspieler, ein Möbelhaus nach Ladenschluss; körperliche Komik, eine persönliche Angst, eine nachvollziehbare Rettung und ein vollständiger lokaler Handlungsbogen. Keine Produktionsprompts. Bezug: [Puppets-Praxisbenchmark](../benchmarks/puppets-project-comparison.md) und die vier kreativen Vertiefungen seit 0.3.118. Keine fremden Liedtexte oder Figuren.
+09.12.2026 · Originale deutsche Puppen-Horror-Komödie mit kurzer Musicalnummer. Zwei vollständige Kurzfilmfassungen, keine Adaption. Konsolidierte dritte Lesefassung: [Das Musterzimmer C](integrated-musterzimmer-final.md). Gemeinsamer Schreibauftrag: drei menschlich handelnde Stoffpuppen, ein fantastischer Gegenspieler, ein Möbelhaus nach Ladenschluss; körperliche Komik, eine persönliche Angst, eine nachvollziehbare Rettung und ein vollständiger lokaler Handlungsbogen. Keine Produktionsprompts. Bezug: [Puppets-Praxisbenchmark](../benchmarks/puppets-project-comparison.md) und die vier kreativen Vertiefungen seit 0.3.118. Keine fremden Liedtexte oder Figuren.
 
 ## Fassung A — eigenständige Erstfassung
 
@@ -28,7 +28,7 @@ Aus dem Nachbarzimmer kommt Herr PRACHT, eine Puppe aus gemustertem Polsterstoff
 PRACHT
 Letzte Beratung. Nehmen Sie Platz.
 
-Hannes setzt sich auf einen Sessel. Pracht zieht ein Preisschild aus seiner Tasche und hängt es an die Lehne. Zwei Polsterarme schlingen sich um Hannes. Er versucht aufzustehen. Der Sessel hält ihn fest.
+Hannes setzt sich auf einen Sessel. Pracht zieht ein Schild AUSSTELLUNG aus seiner Tasche und hängt es an die Lehne. Zwei Polsterarme schlingen sich um Hannes. Er versucht aufzustehen. Der Sessel hält ihn fest.
 
 INA
 Machen Sie das weg.
@@ -58,7 +58,7 @@ Pracht lächelt und schlägt eine kleine Verkaufsglocke an.
 PRACHT
 Sie wollen doch, dass er es gemütlich hat?
 
-Hannes schaut auf das Familienfoto. Ina hält es noch in der Hand.
+Hannes schaut auf das Familienfoto. Ina hält es noch in der Hand. Sie stellt es auf der Kommode ab, um beide Hände frei zu haben.
 
 MUSICAL – „ALLES PASST“ (kurze Originalnummer, Pracht allein; die drei anderen singen nicht)
 
@@ -92,14 +92,14 @@ Edi holt den zusammengeklappten Zollstock vom Boden. Er hält ihn wie einen Zeig
 EDI
 Wenn Sie die als Set verkaufen, fehlt eins.
 
-Pracht zählt. Ina hat ein Kissen hinter ihrem Rücken. Er zählt noch einmal. Edi deutet auf das Nachbarzimmer.
+Pracht zählt. Ina hat erneut ein Kissen vom Sofa genommen und hinter ihrem Rücken versteckt. Er zählt noch einmal. Edi deutet auf das Nachbarzimmer.
 
 EDI
 Da steht ein Sofa mit elf.
 
-Pracht stürzt zum Nachbarzimmer. Der Schlüssel bleibt in der Schublade stecken. Ina legt das Kissen auf die Kommode, schließt auf, nimmt ein VERKAUFT-Schild und hängt es an den Sessel. Die Polsterarme erschlaffen. Hannes steht auf. Edi schiebt den Sessel einen halben Meter vor, sodass die Kissen herunterfallen. Pracht kommt zurück und beginnt reflexartig, sie aufzuheben.
+Pracht stürzt zum Nachbarzimmer. Der Schlüssel bleibt in der Schublade stecken. Ina legt das Kissen auf die Kommode, schließt auf, nimmt ein VERKAUFT-Schild und ersetzt damit das AUSSTELLUNG-Schild am Sessel. Die Polsterarme erschlaffen. Hannes steht auf. Edi schiebt den Sessel gegen das Sofa, sodass mehrere gestapelte Kissen herunterfallen. Pracht kommt zurück und beginnt reflexartig, sie aufzuheben.
 
-Ina greift den Karton, Hannes nimmt das Foto von der Kommode und legt es hinein. Ina zieht Hannes zur Tür. Edi folgt. Alle drei laufen den Flur zum Ausgang entlang. Pracht bleibt bei seinen Kissen.
+Ina legt das Foto, das sie vorher auf der Kommode abgestellt hat, in ihren Karton. Ina zieht Hannes zur Tür. Edi folgt. Alle drei laufen den Flur zum Ausgang entlang. Pracht bleibt bei seinen Kissen.
 
 ### 4. EXT. MÖBELHAUS – NACHT
 
@@ -317,7 +317,7 @@ Der wird nicht zurückgenommen.
 EDI
 Das ist bei mir auch so.
 
-Pracht gibt Edi das Schild nicht. Er hängt es selbst an die Lehne. Die Polsterarme erschlaffen. Hannes steht vorsichtig auf und tritt zurück. Pracht streicht die Sitzfläche glatt.
+Pracht gibt Edi das Schild nicht. Er ersetzt das AUSSTELLUNG-Schild selbst durch das VERKAUFT-Schild. Die Polsterarme erschlaffen. Hannes steht vorsichtig auf und tritt zurück. Pracht streicht die Sitzfläche glatt.
 
 PRACHT
 Der Sessel bleibt hier bis zur Abholung.
