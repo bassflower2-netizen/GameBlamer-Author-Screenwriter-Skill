@@ -66,7 +66,7 @@ Es war keine ungewöhnliche Notiz. Aufträge wurden falsch erinnert, Abzüge zwi
 Sie schob den Beleg in die Ablage.
 
 ## 3. Mittwoch
-Für den Mittag hatte Marit ein Treffen mit ihrem Bruder Daniel vereinbart. Er brachte einen Karton aus der Wohnung ihres verstorbenen Vaters mit. Darin waren Umschläge, ein Taschenradio und drei kleine, stumpfe Silberlöffel.
+Für den Mittag hatte Marit ein Treffen mit ihrem Bruder Daniel vereinbart. Er brachte einen Karton aus der Wohnung ihres verstorbenen Vaters mit. Darin waren Umschläge, ein Taschenradio und ein flaches, mit Samt ausgeschlagenes Kästchen. In drei flachen Mulden lagen drei kleine, stumpfe Silberlöffel.
 
 „Für dich und Rika“, sagte er. „Teilt sie euch.“
 
@@ -188,11 +188,11 @@ Sie dachte an die drei Löffel. Sie holte den Karton aus dem Flur und legte das 
 
 Sie holte das Handy wieder hervor und rief dieselbe Nummer an. Diesmal kam eine Ansage, der Anschluss sei nicht erreichbar. Sie legte auf, bevor die Ansage sich wiederholte.
 
-Daniel blieb bei ihr. Marit suchte Rikas Adresse aus dem Kopf zusammen. In der Buchenstraße, hinter der kleinen Apotheke. Die Hausnummer bekam sie nicht mehr zusammen. Daniel bot an, mit ihr hinzufahren. Sie schickten zunächst eine Nachricht an die Nummer; sie wurde nicht zugestellt. Marit hatte plötzlich Schwierigkeiten, sich das Gesicht ihrer Schwester vorzustellen. Daniel rief den ärztlichen Bereitschaftsdienst an und schilderte die neu aufgetretenen Gedächtnisprobleme. Auf dessen Empfehlung ließ sich Marit noch am selben Abend untersuchen. Daniel begleitete sie. Während Daniel telefonierte, schrieb Marit auf einen Zettel: Rika. Schwester. Vier Jahre jünger als ich. Freitag Butter.
+Daniel blieb bei ihr. Marit suchte Rikas Adresse aus dem Kopf zusammen. In der Buchenstraße, hinter der kleinen Apotheke. Die Hausnummer bekam sie nicht mehr zusammen. Daniel bot an, mit ihr hinzufahren. Sie schickten zunächst eine Nachricht an die Nummer; sie wurde nicht zugestellt. Marit hatte plötzlich Schwierigkeiten, sich das Gesicht ihrer Schwester vorzustellen. Daniel organisierte eine umgehende ärztliche Untersuchung wegen der plötzlich aufgetretenen Gedächtnisprobleme. Während er telefonierte, schrieb Marit auf einen Zettel: Rika. Schwester. Vier Jahre jünger als ich. Freitag Butter.
 
 Sie legte den Zettel neben ihren Teller.
 
-Vor dem Aufbruch wollte sie den Zettel mitnehmen. Als sie ihn in ihre Jackentasche steckte, wusste sie nicht mehr, warum ihr das Wort Butter so wichtig gewesen war.
+Vor dem Aufbruch wollte sie den Zettel mitnehmen. Als sie ihn in ihre Jackentasche steckte, wusste sie nicht mehr, warum ihr das Wort Butter so wichtig gewesen war. Daniel begleitete sie zur Untersuchung.
 
 ## 6. Samstag
 Daniel hatte nach ihrer Rückkehr auf dem Sofa geschlafen. Bei der Untersuchung war keine unmittelbare Ursache festgestellt worden; weitere Abklärung war vereinbart. Marit fand ihn am Morgen in der Küche. Der dritte Teller stand noch auf dem Tisch.
@@ -207,7 +207,7 @@ Sie las den Zettel, den sie in der Jackentasche fand. Die Handschrift war ihre. 
 
 Sie rief an. Die Ansage war dieselbe. Daniel suchte in den alten Familienunterlagen auf seinem Handy. Er fand die Geburtsurkunden von Marit und sich selbst. Keine dritte. Das sagte zunächst nichts darüber aus, ob noch andere Unterlagen existierten. Sie beschlossen, am Montag beim Standesamt nach einer Auskunft zu fragen, soweit sie diese erhalten konnten.
 
-Marit holte die drei Löffel aus dem Karton. Daniel nahm einen hoch.
+Marit öffnete das Samtkästchen aus dem Karton. Daniel nahm einen der drei Löffel hoch.
 
 „Die sind von Oma“, sagte er.
 
@@ -227,7 +227,7 @@ Marit setzte sich. Sie fragte ihn, ob er sich an Freitag erinnern könne.
 
 Er dachte nach. „Irgendwas mit dem Strandfoto.“
 
-Marit faltete den Zettel und steckte ihn in die Hosentasche. Daniel fuhr mit ihr in die Buchenstraße. Die Apotheke war da. Daneben stand ein Wohnhaus. Am Klingelbrett erkannte sie keinen Namen. Sie hatte keine Hausnummer mehr und wollte nicht bei fremden Leuten klingeln. Auf der Rückfahrt bat sie Daniel, am Laden anzuhalten. Sie trug den Karton mit den Familienfotos und Löffeln hinein. Dort wollte sie die Auftragsdateien noch einmal prüfen.
+Daniel legte den Löffel in seine Mulde zurück. Marit schloss das Kästchen, faltete den Zettel und steckte ihn in die Hosentasche. Daniel fuhr mit ihr in die Buchenstraße. Die Apotheke war da. Daneben stand ein Wohnhaus. Am Klingelbrett erkannte sie keinen Namen. Sie hatte keine Hausnummer mehr und wollte nicht bei fremden Leuten klingeln. Auf der Rückfahrt bat sie Daniel, am Laden anzuhalten. Sie trug den Karton mit den Familienfotos und Löffeln hinein. Dort wollte sie die Auftragsdateien noch einmal prüfen.
 
 Sie öffnete die Bestellung von Ruth Enke. Die beiden ersten Bilder zeigten einen Mann allein an einem Gartentisch. Marit verglich sie mit dem Kontaktbogen. Die Bilder stimmten überein. Auf dem Beleg stand ihre Notiz. Sie las sie laut vor.
 
@@ -238,7 +238,7 @@ Daniel wartete.
 Marit schaute auf das Bild. Sie konnte sich nicht erinnern, was die Kundin auf dem Foto vermisst hatte. Sie hatte es auch nicht aufgeschrieben.
 
 ## 7. Sonntag
-Daniel blieb noch eine Nacht. Am Sonntagmorgen brachte er Marit zum Laden; er wollte in ihrer Wohnung auf ihren Anruf warten und sie später wieder abholen. Sie hatte den Zettel in ihrer Hosentasche und die Nummer auf ihrem Handy.
+Daniel blieb noch eine Nacht. Am Sonntagmorgen brachte er Marit zum Laden. Sie wollte die Nachrichten ausdrucken. Er bot an, dabei zu bleiben, doch sie bat ihn um eine halbe Stunde für sich. Er wartete im Auto vor dem Schaufenster. Sie hatte den Zettel in ihrer Hosentasche und die Nummer auf ihrem Handy.
 
 Sie druckte die Nachrichten aus. Die kurzen Sätze wirkten merkwürdig fremd, als hätte jemand mit ihrem Handy ein Gespräch geführt, das für eine andere Person bestimmt gewesen war.
 
@@ -256,7 +256,7 @@ Marit legte den Stift hin und sah durch das Schaufenster. Eine Frau mit einem bl
 
 Die Frau sah auf das Schild mit den Öffnungszeiten. Dann drehte sie sich um und ging.
 
-Marit nahm den Umschlag. Sie wollte ihn in den Karton mit den Familienfotos legen, den sie gestern im Laden gelassen hatte.
+Marit nahm den Umschlag. Sie wollte ihn in den Karton mit den Familienfotos legen, den sie gestern im Laden gelassen hatte. Sie öffnete das Samtkästchen.
 
 Darin lagen zwei Silberlöffel.
 
@@ -264,6 +264,10 @@ Sie zählte noch einmal.
 
 Zwei.
 
-Sie hob die beiden Löffel an. Auf dem Boden des Kartons waren im Staub drei saubere, schmale Stellen. Zwei passten zu den Löffeln in ihrer Hand. Die dritte war leer.
+Der Samt hatte drei Mulden. In jeder war der Stoff vom jahrelangen Liegen der Löffel platt gedrückt.
+
+Die dritte war leer.
+
+Sie hielt den Umschlag darüber. Sie wusste, dass sie ihn aufheben sollte. Aber für wen?
 
 ENDE.
