@@ -514,3 +514,6 @@
 
 ## 2026-12-09 — Genretransfer D-SOC-01 (0.3.123 unverändert)
 - Zehn Original-Szenen über situativen Gruppenzusammenhalt im tragikomischen Alltagsdrama ergänzt; redaktionelle Prüfung dokumentiert.
+
+## 2026-12-09 — Tragikomische Gegenfassung (0.3.123 unverändert)
+- Vollständige Fassung B mit früher Figurenetablierung, vorbereiteten Interessenkonflikten und Komikmotiven ergänzt; keine neue Quelle oder Regel.
