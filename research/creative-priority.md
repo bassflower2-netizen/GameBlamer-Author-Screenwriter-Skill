@@ -235,3 +235,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Der freie Tisch – Fassung A (09.12.2026)
 [Originaldrehbuch](../tests/integrated-horror-comedy-free-table-01.md), zehn Szenen, Commit 7ccb752b7f460f42dc454c44d4025b418f4aea4d. Visuelle Komik, Bewertungsdruck, fortbestehende Bedrohung, Selbstbewertung 12/16. Nächster Schritt vollständige B.
+
+## Der freie Tisch – Fassung B (09.12.2026)
+[Revision](../tests/integrated-horror-comedy-free-table-final.md), Commit 4d94e046856ad2ff22eff9ae50ad545549543ddc. Zehn Szenen, Hutmotiv und Schlussbild, Selbstbewertung 14/16. Nächster Schritt Gegenprüfung.
