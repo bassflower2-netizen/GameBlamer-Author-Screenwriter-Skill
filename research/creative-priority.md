@@ -154,3 +154,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Gemeinschaft im Alltag – Gegenfassung (09.12.2026)
 [Fassung B](../tests/integrated-community-bus-final.md), zehn Szenen, vorbereiteter Fotokonflikt und wiederkehrende Requisiten. Commit 56e708b1d0ee15a4706f673574897f62616deb31. Nächster Schritt Handlungskomik-Gegenprobe.
+
+## Handlungskomik-Gegenprobe (09.12.2026)
+[Drei Szenenpaare](../tests/isolated-community-physical-comedy.md), Commit 679630708820ddf707661955762b0684f7abeeaf. Dialog- und Handlungskomik verglichen, keine isolierte experimentelle Variable. Nächster Schritt Regelabgleich und sichtbare Vorbereitung.
