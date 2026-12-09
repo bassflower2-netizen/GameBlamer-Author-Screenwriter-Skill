@@ -544,3 +544,6 @@
 
 ## 2026-12-09 — Methodenprüfung Humor (0.3.123 unverändert)
 - McGraw et al. 2012 Haupttextprüfung abgeschlossen; methodische Grenzen und Gegenprobe ergänzt.
+
+## 2026-12-09 — Humor und Hierarchie (0.3.123 unverändert)
+- Kant/Norman 2019 vertieft (Teiltext), vierteilige originale Dialogsequenz und Grenzen dokumentiert.
