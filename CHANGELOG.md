@@ -484,3 +484,6 @@
 
 ## 2026-12-09 — Isolierter Enthüllungsvergleich (0.3.122 unverändert)
 - Zwei vollständige, bis auf eine Einstellung identische Drehbuchvarianten mit Vergleichsgrenzen und Leserfragen ergänzt.
+
+## 2026-12-09 — Bordwell-Quellenlektüre (0.3.122 unverändert)
+- Zwei Artikelabschnitte zur Informationssteuerung ausgewertet, Originalminiatur und Grenzen dokumentiert; Quellenregister und Agenda ergänzt. Keine neue verbindliche Regel.
