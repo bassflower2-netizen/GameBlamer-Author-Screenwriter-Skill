@@ -493,3 +493,6 @@
 
 ## 2026-12-09 — Ensemble-Gegenfassung (0.3.122 unverändert)
 - Vollständige Fassung B mit konkreten Entscheidungskosten und redaktionellem Vergleich ergänzt. Keine neue Quelle oder Regel.
+
+## 2026-12-09 — Ensemble-Regelabgleich (0.3.122 unverändert)
+- Bestehende Dramaturgie- und Revisionsregeln abgeglichen; B-Selbstbewertung auf 14/16 korrigiert; Horror-Transferminiatur dokumentiert. Keine neue Regel oder Quelle.
