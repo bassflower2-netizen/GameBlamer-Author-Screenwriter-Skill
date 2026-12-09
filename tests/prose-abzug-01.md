@@ -16,7 +16,7 @@ Die Frau lachte. Marit lachte mit. Als die Kundin gegangen war, legte sie die Fo
 
 Auf dem zweiten Bild war der leere Stuhl ein wenig nach hinten geschoben. Marit dachte, dort habe der Fotograf gesessen.
 
-Sie nummerierte die Bilder und legte sie zurück in die Tüte.
+Sie nummerierte die Bilder, druckte einen Kontaktbogen mit allen zwölf Scans zur Auftragskontrolle und legte die Originale zurück in die Tüte.
 
 Am Abend rief ihre Schwester Rika an. Sie wollte am Freitag zum Essen kommen.
 
@@ -106,12 +106,12 @@ Marit hörte, wie die Leitung unterbrochen wurde. Daniel griff nach dem Taschenr
 
 „Hast du eigentlich noch Batterien?“
 
-Marit brachte ihm zwei aus der Schublade. Sie ließ das Foto auf dem Tisch liegen.
+Marit brachte ihm zwei aus der Schublade. Sie schob das Foto zurück in den Umschlag. Am Abend nahm sie den Karton mit nach Hause.
 
 ## 4. Donnerstag
 Am Morgen sortierte Marit die Arbeitsaufträge. Die Bestellung der Frau mit dem Schal lag oben. Der Name war Ruth Enke, darunter eine Telefonnummer. Marit sah auf die handschriftliche Notiz. Sie wusste noch, warum sie sie geschrieben hatte, aber das Gesicht der Kundin fiel ihr nicht mehr ein.
 
-Sie öffnete die Auftragsdatei. Die zwölf digitalen Bilder waren da. Auf einem saß der Mann allein am Gartentisch. Zwei Tassen standen vor ihm.
+Sie öffnete die Auftragsdatei. Die zwölf digitalen Bilder waren da. Auf dem ersten saß der Mann allein am Gartentisch. Zwei Tassen standen vor ihm. Marit holte den Kontaktbogen aus der Ablage. Das gleiche Bild, derselbe Schatten, dieselbe Kanne. Nur ein Mensch. Sie hätte schwören können, dass sie am Montag zwei Menschen gesehen hatte.
 
 Marit rief Frau Enke an.
 
@@ -139,9 +139,9 @@ Die Frau schwieg kurz.
 
 Marit entschuldigte sich. Sie beendete das Gespräch.
 
-Sie sah die zwei Tassen auf dem Bildschirm an. Zwei Menschen, zwei Tassen. Einer davon musste die Kamera gehalten haben. Das war die einfachste Erklärung. Sie schloss das Fenster.
+Sie sah die zwei Tassen auf dem Bildschirm an. Zwei Menschen, zwei Tassen. Einer davon musste die Kamera gehalten haben. Auf dem Kontaktbogen war nichts, was ihrer Kundin widersprochen hätte. Vielleicht hatte sie beim Sortieren zwei Bilder verwechselt. Sie schrieb auf den Auftragsbeleg: Rückfrage Donnerstag, Kundin zufrieden. Die beiden Sätze standen jetzt untereinander, wie die Einträge zweier verschiedener Mitarbeiter. Sie schloss das Fenster.
 
-Dann ging sie zum Bäcker und kaufte Brot. Draußen war es kalt geworden. Sie blieb an der Ampel stehen und bemerkte, dass sie seit dem Telefonat zum ersten Mal wieder normal atmete.
+Dann ging sie zum Bäcker und kaufte Brot. Draußen war es kalt geworden. Sie blieb an der Ampel stehen. Die Bäckertüte war warm. Bis zu diesem Augenblick hatte sie die ganze Zeit die Schultern hochgezogen; nun ließ sie sie sinken.
 
 ## 5. Freitag
 Daniel kam um sechs. Er stellte eine Tüte Kartoffeln auf den Küchentisch.
@@ -182,22 +182,22 @@ Sie dachte an die drei Löffel. Sie holte den Karton aus dem Flur und legte das 
 
 „Da steht Papa.“
 
-„Dann müsste er hinter der Kamera stehen.“
+„Auf dem Foto sieht man doch nur einen Schatten. Woher willst du das wissen?“
 
 „Vielleicht jemand anderes.“
 
 Sie holte das Handy wieder hervor und rief dieselbe Nummer an. Diesmal kam eine Ansage, der Anschluss sei nicht erreichbar. Sie legte auf, bevor die Ansage sich wiederholte.
 
-Daniel blieb bei ihr. Er fragte, ob er jemanden anrufen solle. Sie bat ihn, nicht zu gehen. Er nahm die Kartoffeln aus der Tüte und begann sie zu schälen. Marit schrieb auf einen Zettel: Rika. Schwester. Vier Jahre jünger als ich. Freitag Butter.
+Daniel blieb bei ihr. Marit suchte Rikas Adresse aus dem Kopf zusammen. In der Buchenstraße, hinter der kleinen Apotheke. Die Hausnummer bekam sie nicht mehr zusammen. Daniel bot an, mit ihr hinzufahren. Sie schickten zunächst eine Nachricht an die Nummer; sie wurde nicht zugestellt. Marit hatte plötzlich Schwierigkeiten, sich das Gesicht ihrer Schwester vorzustellen. Daniel rief den ärztlichen Bereitschaftsdienst an und schilderte die neu aufgetretenen Gedächtnisprobleme. Auf dessen Empfehlung ließ sich Marit noch am selben Abend untersuchen. Daniel begleitete sie. Während Daniel telefonierte, schrieb Marit auf einen Zettel: Rika. Schwester. Vier Jahre jünger als ich. Freitag Butter.
 
 Sie legte den Zettel neben ihren Teller.
 
-Als sie später die Schublade mit den Messern öffnete, wusste sie nicht mehr, warum sie sich die vier Zeilen aufgeschrieben hatte.
+Vor dem Aufbruch wollte sie den Zettel mitnehmen. Als sie ihn in ihre Jackentasche steckte, wusste sie nicht mehr, warum ihr das Wort Butter so wichtig gewesen war.
 
 ## 6. Samstag
-Daniel hatte auf dem Sofa geschlafen. Marit fand ihn am Morgen in der Küche. Der dritte Teller stand noch auf dem Tisch.
+Daniel hatte nach ihrer Rückkehr auf dem Sofa geschlafen. Bei der Untersuchung war keine unmittelbare Ursache festgestellt worden; weitere Abklärung war vereinbart. Marit fand ihn am Morgen in der Küche. Der dritte Teller stand noch auf dem Tisch.
 
-Sie las den Zettel. Die Handschrift war ihre. Das Wort Schwester war unterstrichen.
+Sie las den Zettel, den sie in der Jackentasche fand. Die Handschrift war ihre. Sie strich das Wort Schwester mit einem Kugelschreiber an.
 
 „Hast du das gestern geschrieben?“, fragte Daniel.
 
@@ -227,9 +227,9 @@ Marit setzte sich. Sie fragte ihn, ob er sich an Freitag erinnern könne.
 
 Er dachte nach. „Irgendwas mit dem Strandfoto.“
 
-Marit faltete den Zettel und steckte ihn in die Hosentasche. Sie bat Daniel, mit ihr in den Laden zu fahren. Dort wollte sie die Auftragsdateien noch einmal prüfen.
+Marit faltete den Zettel und steckte ihn in die Hosentasche. Daniel fuhr mit ihr in die Buchenstraße. Die Apotheke war da. Daneben stand ein Wohnhaus. Am Klingelbrett erkannte sie keinen Namen. Sie hatte keine Hausnummer mehr und wollte nicht bei fremden Leuten klingeln. Auf der Rückfahrt bat sie Daniel, am Laden anzuhalten. Sie trug den Karton mit den Familienfotos und Löffeln hinein. Dort wollte sie die Auftragsdateien noch einmal prüfen.
 
-Sie öffnete die Bestellung von Ruth Enke. Die Bilder zeigten einen Mann allein in einem Garten. Auf dem Beleg stand ihre Notiz. Sie las sie laut vor.
+Sie öffnete die Bestellung von Ruth Enke. Die beiden ersten Bilder zeigten einen Mann allein an einem Gartentisch. Marit verglich sie mit dem Kontaktbogen. Die Bilder stimmten überein. Auf dem Beleg stand ihre Notiz. Sie las sie laut vor.
 
 Daniel wartete.
 
@@ -238,7 +238,7 @@ Daniel wartete.
 Marit schaute auf das Bild. Sie konnte sich nicht erinnern, was die Kundin auf dem Foto vermisst hatte. Sie hatte es auch nicht aufgeschrieben.
 
 ## 7. Sonntag
-Daniel blieb noch eine Nacht. Am Sonntagmorgen fuhr Marit allein zum Laden. Sie hatte den Zettel in ihrer Hosentasche und die Nummer auf ihrem Handy.
+Daniel blieb noch eine Nacht. Am Sonntagmorgen brachte er Marit zum Laden; er wollte in ihrer Wohnung auf ihren Anruf warten und sie später wieder abholen. Sie hatte den Zettel in ihrer Hosentasche und die Nummer auf ihrem Handy.
 
 Sie druckte die Nachrichten aus. Die kurzen Sätze wirkten merkwürdig fremd, als hätte jemand mit ihrem Handy ein Gespräch geführt, das für eine andere Person bestimmt gewesen war.
 
@@ -256,7 +256,7 @@ Marit legte den Stift hin und sah durch das Schaufenster. Eine Frau mit einem bl
 
 Die Frau sah auf das Schild mit den Öffnungszeiten. Dann drehte sie sich um und ging.
 
-Marit nahm den Umschlag. Sie wollte ihn in den Karton mit den Familienfotos legen, den Daniel im Laden gelassen hatte.
+Marit nahm den Umschlag. Sie wollte ihn in den Karton mit den Familienfotos legen, den sie gestern im Laden gelassen hatte.
 
 Darin lagen zwei Silberlöffel.
 
@@ -264,6 +264,6 @@ Sie zählte noch einmal.
 
 Zwei.
 
-Auf dem leeren Boden des Kartons war im Staub der Abdruck eines dritten zu sehen.
+Sie hob die beiden Löffel an. Auf dem Boden des Kartons waren im Staub drei saubere, schmale Stellen. Zwei passten zu den Löffeln in ihrer Hand. Die dritte war leer.
 
 ENDE.
