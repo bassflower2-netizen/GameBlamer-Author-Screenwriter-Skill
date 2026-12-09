@@ -583,3 +583,6 @@
 
 ## 2026-12-09 — Die Antwort von nebenan B (0.3.123 unverändert)
 - Vollständige Gegenfassung mit konkreten Entscheidungsfolgen, stärkerer Wissensgegenprobe und offener Schlusswendung; Grenzen dokumentiert.
+
+## 2026-12-09 — Die Antwort von nebenan C (0.3.123 unverändert)
+- Neun konsolidierte Szenen mit Zustimmungsmotiv, motivierter Dokumentation und redaktionellem Audit; keine neue Regel oder unabhängige Prüfung.
