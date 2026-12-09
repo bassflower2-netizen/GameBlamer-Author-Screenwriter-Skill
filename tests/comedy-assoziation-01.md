@@ -44,7 +44,7 @@ Hat die auch ein Gefrierfach?
 SCHWARZ.
 
 ### 3. EXT. SPORTPLATZ – TAG
-Zwei Läufer stehen an der Startlinie. Die STARTERIN hält eine Trillerpfeife.
+Zwei Läufer stehen an der Startlinie. Neben der Bahn liegt ein Sitzkissen auf dem Boden. Die STARTERIN hält eine Trillerpfeife.
 STARTERIN
 Wir laufen auf Zeit, aber ohne Lärm. Nebenan ist eine Probe.
 Sie hebt die Pfeife zum Mund, überlegt, steckt sie ein. Stattdessen hebt sie eine Fahne. Die Läufer starten nicht.
@@ -109,7 +109,7 @@ Er lässt die Hand sinken. Auf dem Tresen liegt eine kleine Karte: HÖRPROBE. Ei
 Er dreht die Karte zu sich. Die gezeichnete Stoppuhr füllt das Bild. Ihr Zeiger springt auf null.
 
 ### 3. EXT. SPORTPLATZ – TAG
-Eine echte rote Stoppuhr. Die STARTERIN drückt auf null. Zwei Läufer stehen an der Startlinie.
+Eine echte rote Stoppuhr. Die STARTERIN drückt auf null. Zwei Läufer stehen an der Startlinie. Neben der Bahn liegt ein Sitzkissen auf dem Boden.
 STARTERIN
 Wir laufen auf Zeit, aber ohne Lärm. Nebenan ist eine Probe.
 Sie hebt die Trillerpfeife zum Mund. Überlegt. Steckt sie ein.
@@ -122,17 +122,15 @@ Sie stellt sich vor die Läufer und hebt die Fahne erneut. Beide laufen los. Sie
 Die Starterin sieht auf die Stoppuhr.
 STARTERIN
 Persönliche Bestzeit.
-Ein Läufer kommt zurück. Er hält die Fahne.
+Ein Läufer kommt zurück. Die Starterin reicht ihm die Fahne, um aufzustehen.
 LÄUFER 2
 Sie sind dran.
 Die Starterin schüttelt den Kopf. Der Läufer hält die Fahne hoch. Sie steht auf.
-Ein Finger zeigt auf die Fahne. Sie beginnt zu flattern.
-Der Finger gehört dem Dirigenten. Seine Hand hält jetzt den Taktstock statt der Fahne.
+Die Starterin hebt die Hand. Der Läufer senkt die Fahne ruckartig. Ein ähnlicher Schwung: Der Taktstock des Dirigenten senkt sich.
 
 ### 4. INT. KONZERTSAAL – TAG
-Der Stuhl ist wieder aufgerichtet. Niemand trägt ein Jackett. Die sechs Musiker haben die Instrumente gehoben.
-Der Dirigent hebt den Taktstock.
-Von draußen hört man einen kurzen Jubel.
+Der Stuhl ist wieder aufgerichtet. Der Dirigent trägt sein Jackett nicht mehr. Die sechs Musiker haben die Instrumente gehoben.
+Der Dirigent hebt den Taktstock. Aus der Sportplatzszene ist noch ein kurzer Jubel zu hören.
 DIRIGENT
 Danke.
 Er verbeugt sich. Die Musiker schauen einander an.
@@ -142,7 +140,7 @@ SCHWARZ. ENDE.
 
 ## Redaktioneller Vergleich
 - A enthält drei selbständig endende Sketche. Das Ende der ersten Nummer hat eine klare Steigerung: die übertriebene Forderung nach Stille trifft auf unvermeidbare Alltagsgeräusche. Die Kühlschrankfrage am Ende der zweiten Nummer ist bewusst ein schwächerer Wortwitz, weil sie aus der Funktion der Speicherkarte wenig Neues gewinnt. Die Sportplatzpointe ist ein kurzer Wechsel des Erfolgskriteriums.
-- B ersetzt das erste Ende durch eine Wiederholung desselben Geräuschs mit neuer Quelle. Es verbindet den Archivraum über die grafische Stoppuhr mit der Sportanlage. Der letzte Jubel erreicht den Konzertsaal aus einer anderen Situation. Die Rückkehr ist ein assoziativer Abschluss, keine notwendige Erklärung einer gemeinsamen physischen Welt. Die gezeichnete und echte Stoppuhr sind verschiedene Gegenstände. Die Fahne wird nicht physisch zum Taktstock; der Wechsel ist ein offener Bildanschluss in einer ausdrücklich freien Sketchform. Der aufgerichtete Stuhl und abgelegte Kleidung zeigen, dass bei der Rückkehr Zeit verstrichen ist.
+- B ersetzt das erste Ende durch eine Wiederholung desselben Geräuschs mit neuer Quelle. Es verbindet den Archivraum über die grafische Stoppuhr mit der Sportanlage. Ein letzter Jubel wird als Tonanschluss aus der Sportplatzszene in den Konzertsaal getragen. Die Rückkehr ist ein assoziativer Abschluss, keine notwendige Erklärung einer gemeinsamen physischen Welt. Die gezeichnete und echte Stoppuhr sind verschiedene Gegenstände. Die Fahne wird nicht physisch zum Taktstock; der Wechsel ist ein offener Bildanschluss in einer ausdrücklich freien Sketchform. Der aufgerichtete Stuhl und abgelegte Kleidung zeigen, dass bei der Rückkehr Zeit verstrichen ist.
 - Die Figuren haben lokale Ziele: Dirigent möchte Stille, Archivarin möchte eine passende Aufnahme finden, Kunde vermisst das vertraute Geräusch, Starterin möchte einen geräuscharmen Wettkampf organisieren. Sie sprechen ihre jeweiligen absurden Situationen ernsthaft aus. Keine übernommenen Python-Dialoge oder Figuren.
 - B liefert mehr Vielfalt, aber auch zusätzliche Übergangszeit und eine Wiederholung des Anfangsorts. Die Kühlschrankhandlung hat keine starke abschließende Pointe; der stumme Versuch, die Karte zu hören, könnte ohne Übergang sogar besser funktionieren. Der direkte Schwarzschnitt aus A ist an manchen Stellen rhythmisch stärker.
 - Gegenproben: B mit Schwarzschnitten statt Verbindungen: Die Einzelsituationen bleiben verständlich, aber das Knall-Motiv verliert seinen Bedeutungswechsel. B ohne letzte Rückkehr: kürzer, keine komische Aneignung des Jubels. A mit weiteren störenden Geräuschen: leicht vorhersehbar. Keine dieser Gegenproben als dritte vollständige Fassung ausgegeben.
