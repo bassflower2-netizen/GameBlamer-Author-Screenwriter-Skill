@@ -505,3 +505,6 @@
 
 ## 2026-12-09 — Sozialpsychologie unter Bedrohung (0.3.122 unverändert)
 - Fachartikelabschnitt ausgewertet, Dialoggegenprobe und Grenzen dokumentiert, Quellenregister ergänzt. Keine neue verbindliche Regel.
+
+## 2026-12-09 — Gruppenbeziehungen unter Bedrohung (0.3.122 unverändert)
+- Drury-Korrekturprüfung nachgetragen; drei vollständige kurze Vergleichssequenzen mit Freunden, Fremden und vorbelasteten Beziehungen ergänzt. Keine neue Regel oder Quelle.
