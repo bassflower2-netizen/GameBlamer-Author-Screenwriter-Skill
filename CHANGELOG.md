@@ -562,3 +562,6 @@
 
 ## 2026-12-09 — Humor und soziale Grenzverschiebung (0.3.123 unverändert)
 - Kant/Norman Schlussabschnitte und Lizenz direkt geprüft, Originalgegenprobe ergänzt; keine neue Regel.
+
+## 2026-12-09 — Meyer Humorfunktionen (0.3.123 unverändert)
+- Abstracts und Einleitungsauszug ausgewertet, vierteilige Originalsequenz mit Gegenprüfung; Volltext offen.
