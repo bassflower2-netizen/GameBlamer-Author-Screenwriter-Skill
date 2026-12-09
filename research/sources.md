@@ -213,3 +213,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-DRURY-2019: Drury et al., Frontiers in Public Health 7:141, DOI 10.3389/fpubh.2019.00141, CC BY; Response Phase Z.634–652 gelesen 09.12.2026. Korrekturhinweis nicht geprüft. [Analyse](analyses/drury-emergency-communication.md).
 
 - R-DRURY-2019: Corrigendum DOI 10.3389/fpubh.2019.00181; Nachprüfung in der verlinkten Analyse dokumentiert, keine eigene Datenreanalyse.
+
+- R-HCDIST Vertiefung (09.12.2026): McGraw/Warren 2010, Autoren-PDF S.1141–1145, Theorie und Studien 1–4; keine vollständige Artikellektüre. [Primärlektüre und Grenzen](analyses/benign-violation-primary-reading.md).
