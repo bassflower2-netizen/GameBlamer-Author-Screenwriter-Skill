@@ -172,3 +172,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Humorpsychologie – Primärlektüre (09.12.2026)
 [Analyse](analyses/benign-violation-primary-reading.md), Commit 255a3c4f77f92dd921b7add21770099ded43abfd. Studien 1–4 und kreative Gegenprobe; HC-DIST-01 ausreichend. Nächster Schritt Studie 5 und Diskussion, anschließend Distanzforschung.
+
+## Humorpsychologie – Distanzexperiment (09.12.2026)
+[Primärlektüre ergänzt](analyses/benign-violation-primary-reading.md), Commit e320510b301701a86fc186ac0d1c8669c7c85086. Studie 5 und Diskussion, originale Gegenprobe, keine neue Regel. Nächster Schritt McGraw et al. 2012: Distanz und Schwere.
