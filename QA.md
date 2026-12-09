@@ -50,3 +50,6 @@ Zehn Ergänzungen thematisch integriert; manuelle Zuordnung in [Test](tests/comp
 
 ### Kompaktexport 0.3.91
 [Abdeckungsprüfung](tests/compact-consolidation-03.md); keine semantische Gleichwertigkeit oder Tokenmessung behauptet.
+
+## V0.3.122
+Vorheriger GitHub-Workflow 48221783447 zu 24798f4 erfolgreich. [Integrierter kreativer Vergleich](tests/integrated-papiermuseum-review.md) mit vollständiger A/B-Fassung; keine automatisierte semantische Prüfung und keine externe Wirkungsmessung. Versionskopf und explizite Regel-ID-Parität der Volltexte geprüft; neue CI separat bestätigen.

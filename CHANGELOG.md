@@ -460,3 +460,6 @@
 
 ## 2026-12-09 — Eigenständige Gegenspieler (Version 0.3.121 unverändert)
 - Ibsen, Ein Volksfeind II, und Scriptnotes 75/590 in dokumentierten Textabschnitten ausgewertet. A-STEV-04 in Skill, Dialogmodul und drei Exporten präzisiert. Der letzte freie Platz: zwei vollständige Originalkurzdrehbücher, Perspektivprobe und Vergleich unterschiedlicher Konfliktfolgen. Quellenregister und Agenda ergänzt. Keine neue Regel-ID, vollständige Quellenlektüre, unabhängige Lesung oder Modellprüfung. Keine Änderung am Filmprojekt oder H3 Director.
+
+## 0.3.122 — 2026-12-09
+- Konsolidiert die dokumentierten kreativen Schritte seit 0.3.121: Mr. Bean, Helge Schneider, kombinierte Puppenkomik, psychologischer Horror, schwierige Entscheidungen, eigenständige Antagonisten. Die Nacht im Papiermuseum: zwei vollständige Acht-Szenen-Fassungen, redaktioneller Vergleich und konsolidierte Lesefassung. Keine neue Regel-ID. Skill, README und drei aktive Exporte auf 0.3.122 synchronisiert. Vorherige CI 48221783447 erfolgreich; neue CI separat prüfen. Keine unabhängige Leser-, Aufführungs-, Modell- oder Langfilmprüfung. Keine Änderung am Filmprojekt oder H3 Director.
