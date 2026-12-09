@@ -181,3 +181,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Humorpsychologie – Methodenprüfung (09.12.2026)
 [Analyse](analyses/humor-distance-severity-2012.md), Commit 04df6f80c9bb3ed98a081d162d32cfc0ee639425. Fünf Studien, nichtsignifikante Einzelkontraste und originale Gegenprobe dokumentiert. Nächster Schritt Kant/Norman 2019.
+
+## Humor und Hierarchie (09.12.2026)
+[Analyse und vierteilige Dialogsequenz](analyses/kant-norman-humor-hierarchy.md), Commit f1d530daa613fed2bcd602f7048032c8b2d81ca3. Keine neue Regel. Nächster Schritt restliche Abschnitte und längere Originalgeschichte.
