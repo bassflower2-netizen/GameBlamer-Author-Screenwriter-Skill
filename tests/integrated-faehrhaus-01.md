@@ -122,7 +122,7 @@ MARTIN
 Ich kann nicht jedes Mal warten.
 Nora steigt von der untersten Leiterstufe herunter.
 NORA
-Martin, der Rahmen fehlt noch. Ich mach den.
+Martin, den Rahmen mach ich fertig.
 Uwe hält den reparierten Zollstock hin.
 UWE
 Hier.
@@ -176,10 +176,10 @@ Wenn ihr beide hier schon fertig seid mit Nichtreden, könntet ihr mir den Tisch
 Martin und Uwe greifen an die beiden Enden. Der Bierdeckel fällt herunter.
 NORA
 Den auch. Tragendes Bauteil.
-Uwe hebt ihn auf.
+Uwe hebt ihn auf und steckt ihn in seine Jackentasche.
 
 ### 5. EXT. FÄHRHAUS – OKTOBER, VORMITTAG
-Es regnet. Ein Tropfen läuft innen am Fenster herunter. Martin schließt die Tür und hängt ein Schild auf: HEUTE KEIN ZUTRITT – WASSERSCHADEN. Nora steht unter dem breiten Vordach. Es ist trocken, der Wind kommt von der anderen Seite.
+Es regnet. Ein Tropfen läuft innen am Fenster herunter. Martin schließt die Tür und hängt ein Schild auf: HEUTE KEIN ZUTRITT – WASSERSCHADEN. Nora steht unter dem breiten Vordach neben einem tragbaren Klapptisch mit Thermoskanne und Bechern. Es ist dort trocken, der Wind kommt von der anderen Seite.
 Uwe kommt mit der Fotokiste.
 MARTIN
 Das war's. Ich hab den Vorstand angerufen.
@@ -202,7 +202,7 @@ Uwe stellt die Kiste in seinen Wagen, holt eine Mappe mit Reproduktionen heraus.
 Martin trägt die Stühle. Uwe hilft dem Paar unter das Vordach.
 
 ### 6. EXT. FÄHRHAUS – NACHMITTAG
-Die Reproduktionen stehen auf den Ständern. Nora schenkt Kaffee ein. Die zwei älteren Besucher erzählen Uwe etwas über ein Bild. Martin hört kurz zu, holt dann einen weiteren Stuhl aus Noras Wagen.
+Die Reproduktionen stehen auf den Ständern. Nora schenkt Kaffee ein. Die zwei älteren Besucher erzählen Uwe etwas über ein Bild. Martin hört kurz zu. Nora reicht ihm ihren Autoschlüssel; er holt einen weiteren Stuhl aus ihrem Wagen und gibt ihr den Schlüssel zurück.
 Später sind die Besucher gegangen. Uwe nimmt die Reproduktionen ab.
 MARTIN
 Ich hab nicht gewusst, dass die Leute extra dafür kommen.
@@ -228,7 +228,7 @@ Das hier kannst du dir mitnehmen. Wenn du willst.
 Martin schaut darauf.
 MARTIN
 Die Jacke war wirklich furchtbar.
-Uwe lacht. Martin nimmt das Foto. Nora klappt den Tisch zusammen und hält den Bierdeckel hoch.
+Uwe lacht. Martin nimmt das Foto. Nora klappt den tragbaren Tisch zusammen. Uwe zieht den Bierdeckel vom September aus der Jackentasche und reicht ihn ihr. Nora hält ihn hoch.
 NORA
 Der bleibt im Verein.
 ENDE.
@@ -240,5 +240,5 @@ ENDE.
 - Oktober: die Außenlösung beruht auf einer vorher besprochenen Ausweichfläche, Noras Entscheidung, der Vorstandsauskunft und bereitgestellten Ständern, nicht auf einem plötzlich entdeckten Wunder. Uwe schützt Originale, Martin stellt Sitzplätze bereit. Die Freunde erkennen einen Beitrag des anderen an, ohne alle früheren Vorwürfe zu klären. Der konkrete Dienstagstermin ist ein begrenztes Angebot, noch keine nachgewiesene künftige Zuverlässigkeit.
 - Gegenproben: (1) Juni entfernen: Uwes Juli-Verhalten wirkt unverständlicher, sofern keine andere Information seine Belastung zeigt. (2) Martin die Nachricht samt Untersuchungsgrund von Anfang an wissen lassen: sein späterer Vorwurf müsste anders formuliert werden. (3) Oktober ohne Gespräch: gemeinsames Aufräumen und die Gabe des Fotos tragen einen Teil des Beziehungswandels, aber die künftige Grenze bleibt unsichtbar. (4) Uwe verspricht jeden Samstag zu kommen: würde die etablierte Verpflichtung ohne Vorbereitung ignorieren. Eine endgültige Trennung wäre bei anderer Zielwirkung ebenfalls gültig.
 - A ist für einen knappen, freundlichen Kurzfilm gut geeignet und besitzt die starke Zollstockpointe, die in B erhalten bleibt. B benötigt mehr Zeit, und die Erkrankung der Ehefrau wird nur als organisatorischer Umstand behandelt; keine Diagnose oder erzwungene Leidensgeschichte. Die Figur bleibt außerhalb der erzählten Handlung. Keine Behauptung, dass jeder Beziehungskonflikt durch getrennte Perspektiven besser wird.
-- Kontinuität: beschädigter Zollstock April, repariert Juni, Rückgabe Juli, erneutes Angebot Oktober. Fotokiste Juli wieder mitgenommen, im Oktober im Wagen, Reproduktionen draußen. Das Gebäude bleibt für Besucher gesperrt; keine Dachreparatur behauptet. Der Dienstag ist geplant, nicht gezeigt. Die tatsächliche Arbeitssicherheit eines Fährhauses ist nicht Gegenstand dieses fiktionalen Tests.
+- Kontinuität: beschädigter Zollstock April, repariert Juni, Rückgabe Juli, erneutes Angebot Oktober. Bierdeckel September eingesteckt, Oktober an Nora zurückgegeben; Fotokiste Juli wieder mitgenommen, im Oktober im Wagen, Reproduktionen draußen. Das Gebäude bleibt für Besucher gesperrt; keine Dachreparatur behauptet. Der Dienstag ist geplant, nicht gezeigt. Die tatsächliche Arbeitssicherheit eines Fährhauses ist nicht Gegenstand dieses fiktionalen Tests.
 - Redaktionelle Selbstbewertung A/B: Kausalität 2/2, Agency 1/2, Dialog 1/2, Genrewirkung 1/2, Tempo 2/1, Originalität 1/1, Kontinuität 2/2, Medienpassung 2/2. 12/16 bzw. 14/16; keine unabhängige Lesung, Laufzeitmessung oder kontrollierte Modellprüfung. B als bevorzugte Lesefassung für den Beziehungsbogen, A als knappe Gegenfassung.
