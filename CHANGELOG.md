@@ -553,3 +553,6 @@
 
 ## 2026-12-09 — Die rote Lampe B (0.3.123 unverändert)
 - Vollständige Gegenfassung mit sichtbarer Sponsorentscheidung, vorbereiteten Ressourcen und eigenständiger Grenzsetzung; Restschwächen dokumentiert.
+
+## 2026-12-09 — Radio-Audit (0.3.123 unverändert)
+- Neun Befunde zu Budget, Motivation, Requisiten und Übergängen dokumentiert; B-Selbstbewertung auf 11/16 korrigiert. Keine neue Regel.
