@@ -121,3 +121,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Isolierter Enthüllungsvergleich (09.12.2026)
 [Zwei vollständige Varianten](../tests/isolated-horror-information-timing.md), identisch bis auf eine sichtbare Bewegung in Szene 1. Vergleichsgrenzen und Leserfragen dokumentiert. Commit 155cf052b13b4ec3a1601fe980b9ab8474cf6b03. Keine neue Quelle oder Regel; Quellenlektüre als nächster Schritt.
+
+## Bordwell-Quellenlektüre (09.12.2026)
+[Analyse und Originalminiatur](analyses/bordwell-information-spotlight.md), zwei tatsächlich gelesene Artikelabschnitte, Commit a7341c4412844aa763df7aabb8881e5dc8cf35c7. Nächster Schritt: längere Ensemblegeschichte mit kausal verbundenen Perspektivwechseln und vollständiger Revision.
