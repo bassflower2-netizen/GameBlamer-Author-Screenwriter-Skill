@@ -454,3 +454,6 @@
 
 ## 2026-12-09 — Psychologischer Horror durch nachträgliche Erkenntnis (Version 0.3.121 unverändert)
 - Edith Wharton, Afterward (1910), ausgewählte englische Originalpassagen bei Gutenberg #306 gelesen; H-BASE-01 in Horror-Modul, Skill und drei Exporten präzisiert. Der fehlende Abzug: vollständige Originalprosa über sieben Tage, 1953 Wörter einschließlich Metadaten, Erstfassung im Git-Verlauf erhalten. Glaubwürdige Überprüfung und Unterstützung, vorübergehende Entlastung, Verlust vertrauter Bedeutung und Requisitenkontinuität geprüft. Quellenregister, separate Redaktionsprüfung und Agenda ergänzt. Keine neue Regel-ID. Vorherige GitHub-Prüfung zu d56ca9d erfolgreich. Keine vollständige Quellenlektüre, unabhängige Lesung, klinische Wirkungsbehauptung, Modellprüfung oder Langfilmvalidierung. Keine Änderung an Filmprojekt oder H3 Director.
+
+## 2026-12-09 — Schwierige Entscheidungen (Version 0.3.121 unverändert)
+- Scriptnotes 65/655/665 in dokumentierten Ausschnitten ausgewertet. F-ARC-01 in Kern, Dramaturgiemodul und drei Exporten präzisiert; Das letzte Tonband: zwei vollständige Originalfassungen mit gegensätzlichen Entscheidungen, nachvollziehbarer Ressourcenbegrenzung und bleibenden Folgen. Quellenregister und Agenda ergänzt. Keine neue Regel-ID, unabhängige Lesung oder Modellprüfung. Kein Eingriff in Filmprojekt oder H3 Director.
