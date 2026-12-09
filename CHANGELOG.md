@@ -526,3 +526,6 @@
 
 ## 2026-12-09 — Horrorkomödie Revision (0.3.123 unverändert)
 - Vollständige Gegenfassung von Bitte nicht bügeln mit vorbereiteten Requisiten, sichtbaren Konsequenzen und dokumentierten Restschwächen ergänzt.
+
+## 2026-12-09 — Kritische Gegenprüfung (0.3.123 unverändert)
+- Logik- und Requisitenfehler in Bitte nicht bügeln B dokumentiert; Selbstbewertung auf 12/16 korrigiert. Keine neue Regel.
