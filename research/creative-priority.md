@@ -193,3 +193,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Die rote Lampe – kritische Gegenprüfung (09.12.2026)
 [Audit](analyses/radio-revision-audit.md), Commit caf8837a608e3859b328088ebbd38a75a1210fc1. Neun Befunde, B auf 11/16 korrigiert. Nächster Schritt konsolidierte Fassung, danach Quellenprüfung.
+
+## Die rote Lampe – konsolidierte Fassung (09.12.2026)
+[Fassung C](../tests/integrated-hierarchy-radio-consolidated.md), Commit 32ad075153eb00cfea3dd24a79b59d7910c6045f. Neun Auditbefunde bearbeitet, vorläufig 13/16. Nächster Schritt Quellenprüfung Kant/Norman.
