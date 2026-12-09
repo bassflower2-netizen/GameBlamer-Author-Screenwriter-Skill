@@ -199,3 +199,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Humor und soziale Grenzverschiebung (09.12.2026)
 [Schlussprüfung und Originalgegenprobe](analyses/kant-norman-humor-hierarchy.md), Commit 0bf8de88b11ce7bacb7ace3f6712086fe0fde922. Lizenz CC BY bestätigt. Nächster Schritt Meyer 2000, kommunikative Humorfunktionen.
+
+## Kommunikative Humorfunktionen (09.12.2026)
+[Analyse und Originalsequenz](analyses/meyer-humor-functions.md), Commit 29d946846662108300f27e609db68e05da83d72f. Nächster Schritt Volltextzugang und Regelabgleich.
