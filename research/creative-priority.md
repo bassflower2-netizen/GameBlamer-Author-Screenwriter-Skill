@@ -217,3 +217,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Die Antwort von nebenan (09.12.2026)
 [Originaldrehbuch A](../tests/integrated-horror-interpreter-01.md), neun Szenen, Commit 24f23354701553b7648f89379374ed2584b7132e. Informationskette, getrennte Wahrnehmung, Selbstbewertung 12/16. Nächster Schritt vollständige B mit konkreten Kosten und stärkerer Gegenprobe.
+
+## Die Antwort von nebenan – Fassung B (09.12.2026)
+[Überarbeitung](../tests/integrated-horror-interpreter-final.md), neun Szenen, Commit d40fdbc383f6d4ec85e800bf673bca8822739c6c. Konkrete Kosten, verdecktes Wissen, offene Schlusswendung, vorläufig 14/16. Nächster Schritt Gegenprüfung und Quellenlektüre zu Unsicherheit und Angst.
