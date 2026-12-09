@@ -20,9 +20,9 @@ Er streckte die Arme aus. Seit hundertelf Jahren hielt er in der rechten Hand ei
 
 Einmal im Jahr, am Gründungstag, wurden die städtischen Denkmäler für vier Stunden beweglich. Um zwölf erstarrten sie an der Stelle und in der Haltung, die sie dann einnahmen. Dabei kehrten ihr ursprüngliches Gewicht und ihre gewöhnliche Unbeweglichkeit zurück. Im letzten Jahr hatte ein bronzener Hund seine Pfote auf dem Dach einer Mülltonne stehen lassen. Die Mülltonne hatte bis zum nächsten Gründungstag einen sehr persönlichen Eigentümer gehabt.
 
-Mina war für die Rückkehr der drei beweglichen Denkmäler auf ihre Standplätze verantwortlich. Der Hund saß bereits auf seinem niedrigen Steinsockel. Die bronzene Gärtnerin am Brunnen hatte sich für den Vormittag eine Gießkanne ausgeliehen. Der Stadtgründer sollte um zwölf die Eröffnung des neuen Marktplatzes begleiten. Im Programm stand ausdrücklich: vor dem Stadtgründer.
+Mina war für die Rückkehr der drei beweglichen Denkmäler auf ihre Standplätze verantwortlich. Der Hund saß bereits auf seinem niedrigen Steinsockel. Die bronzene Gärtnerin am Brunnen hatte sich für den Vormittag eine Gießkanne vom Blumenstand ausgeliehen. Ihre eigene bronzene Kanne war Teil ihres Sockels. Der Stadtgründer sollte um zwölf die Eröffnung des neuen Marktplatzes begleiten. Im Programm stand ausdrücklich: vor dem Stadtgründer.
 
-„Sie können sich bis elf Uhr fünfzig bewegen“, sagte Mina. „Danach brauche ich Sie auf der tragfähigen Platte.“
+„Sie dürfen sich bis elf Uhr fünfzig Zeit lassen“, sagte Mina. „Danach brauche ich Sie auf der tragfähigen Platte.“
 
 Der Stadtgründer sah an seinem Sockel hinauf.
 
@@ -41,7 +41,7 @@ Er setzte einem kleinen Kind einen Hut auf. Das Kind drehte ihn um.
 
 Das Kind nahm den Hut wieder ab.
 
-Neben Bos Stand stand eine alte steinerne Bank. Sie sollte nach der Veranstaltung abgebaut werden, weil sie in den neuen Laufweg hineinragte. Zwei Absperrfüße markierten schon den Bereich. Bo hatte seinen Karton nicht daraufgestellt; Mina hatte ihm am Morgen gezeigt, wo die Besucher später durchgehen mussten.
+Neben Bos Stand stand eine alte steinerne Bank. Solange die Denkmäler beweglich waren, wogen sie ungefähr so viel wie ein Mensch; die Bank konnte den Stadtgründer jetzt tragen, aber nach zwölf nicht mehr sicher. Sie sollte nach der Veranstaltung abgebaut werden, weil sie in den neuen Laufweg hineinragte. Zwei Absperrfüße markierten schon den Bereich. Bo hatte seinen Karton nicht daraufgestellt; Mina hatte ihm am Morgen gezeigt, wo die Besucher später durchgehen mussten.
 
 Da kam der Stadtgründer um die Ecke. Er nahm einen Papierhut vom Stapel, betrachtete das Bild und drehte ihn dreimal.
 
@@ -87,7 +87,7 @@ Mina blieb stehen.
 ## II – Ein Platz an der Sonne
 
 ### 4. Mina
-Mina ging die Liste durch. Der Brunnen, die Sockel, die neuen Pflanzkübel. Die Bank musste frei bleiben, weil sie ab halb zwölf mit einem kleinen Hebegerät entfernt werden sollte. Die restliche Fläche war für die Zeremonie und danach für Besucher vorgesehen. Der einzige für den schweren Stadtgründer ausgelegte Platz war seine breite Fundamentplatte. Auf dieser stand ein niedriger Sockel mit vier breiten Stufen. Die oberste Stufe war fast so tief wie die Standfläche.
+Mina ging die Liste durch. Der Brunnen, die Sockel, die neuen Pflanzkübel. Die Bank musste frei bleiben, weil sie ab halb zwölf mit einem kleinen Hebegerät entfernt werden sollte. Die restliche Fläche war für die Zeremonie und danach für Besucher vorgesehen; die Bank war nicht für die Last des erstarrten Mannes ausgelegt. Der einzige für den schweren Stadtgründer ausgelegte Platz war seine breite Fundamentplatte. Auf dieser stand ein niedriger Sockel mit vier breiten Stufen. Die oberste Stufe war fast so tief wie die Standfläche.
 
 Sie zeigte ihm die Stufe.
 
@@ -114,7 +114,7 @@ Bo verkaufte sieben Hüte. Drei davon kaufte ein Mann, der sie als Untersetzer b
 
 „Haben Sie noch welche ohne Aufdruck?“
 
-Bo zog einen unfertigen Hut aus dem Karton. Die Druckerei hatte zehn blanke Ersatzbögen beigelegt.
+Bo faltete aus einem unbedruckten Ersatzbogen einen Hut. Die Druckerei hatte zehn blanke Bögen beigelegt.
 
 Tilo setzte den Hut auf den Kopf des Stadtgründers. Der saß mittlerweile wieder auf der Bank. Der Hut rutschte ihm über die Nase. Er hob beide Hände, um ihn festzuhalten, und ließ dabei die Urkunde auf die Bank fallen. Tilo machte ein Bild.
 
@@ -136,12 +136,12 @@ Bo zählte nach. „Zweiundneunzig. Einer ist kaputt.“
 
 Er betrachtete den Hut mit dem langen Arm. Dann nahm er einen Filzstift und schrieb unter die vorhandene Zeile: ABER ERST MAL PAUSE.
 
-Ein Kunde setzte sich den Hut auf, las den Zusatz im Spiegel und kaufte ihn. Bo schrieb den Zusatz auf zwei weitere Hüte. Beim dritten wurde seine Handschrift schon deutlich schlechter.
+Ein Kunde setzte sich den Hut auf, las den Zusatz in Bos kleinem Standspiegel und kaufte ihn. Bo schrieb den Zusatz auf zwei weitere Hüte. Beim dritten wurde seine Handschrift schon deutlich schlechter.
 
 ### 6. Tilo
 Tilo wollte das Foto vom sitzenden Stadtgründer der Redakteurin schicken. Er öffnete die Bilddatei. Auf dem Display sah der Mann so selbstverständlich aus, als habe er seit hundertelf Jahren auf die Bank gehört.
 
-Dann bemerkte er Mina am Bildrand. Sie hatte den Mund geöffnet und hielt einen Finger hoch. Aus dem Foto ließ sich nicht erkennen, ob sie gerade einen wichtigen Einwand machte oder jemanden beschimpfte.
+Dann bemerkte er Mina am Bildrand. Für die Redaktion wäre das ein bequemes Bild einer empörten städtischen Angestellten gewesen. Sie hatte den Mund geöffnet und hielt einen Finger hoch. Aus dem Foto ließ sich nicht erkennen, ob sie gerade einen wichtigen Einwand machte oder jemanden beschimpfte.
 
 Er zeigte ihr das Bild.
 
@@ -157,7 +157,7 @@ Tilo steckte die Kamera weg.
 
 „Dann nach zwölf.“
 
-Der Stadtgründer hatte die Urkunde auf der Bank vergessen. Tilo hob sie auf und reichte sie ihm. Der Mann nahm sie mit der falschen Hand entgegen, sah sie an und steckte sie unter die Achsel.
+Der Stadtgründer stand inzwischen wieder neben der Bank. Er hatte die Urkunde auf der Sitzfläche vergessen. Tilo hob sie auf und reichte sie ihm. Der Mann nahm sie mit der falschen Hand entgegen, sah sie an und steckte sie unter die Achsel.
 
 „Sie sind auch immer am Arbeiten, was?“
 
@@ -170,7 +170,7 @@ Der alte Mann wusste nicht, warum die Menschen so viel über seinen Arm redeten.
 
 Er wollte sitzen. Nicht für vier Stunden, sondern für den Rest des Jahres.
 
-Er ging wieder zur Bank. Mina stand davor und telefonierte. Als sie auflegte, sagte sie, dass der Abbau in zwanzig Minuten beginne.
+Um elf Uhr zehn ging er wieder zur Bank. Mina stand davor und telefonierte. Als sie auflegte, sagte sie, dass der Abbau in zwanzig Minuten beginne.
 
 „Dann sitze ich hier.“
 
@@ -199,7 +199,7 @@ Die Frau betrachtete das Ergebnis.
 
 Sie kaufte ihn.
 
-Bo sah, wie sich vor der Bank eine kleine Menschengruppe bildete. Einer wollte sich neben den Stadtgründer setzen, ein anderer fotografierte mit dem Handy. Mina bat sie, den Laufweg freizuhalten. Der Stadtgründer rückte zur Seite. Noch mehr Leute rückten heran.
+Bo sah, wie sich vor der Bank eine kleine Menschengruppe bildete. Der Bürgermeister probte auf dem abgesperrten Zeremonienplatz seine Ansprache; bei dem Satz über den Weg in die Zukunft streckte er den eigenen Arm aus. Zwei Helfer folgten seinem Finger und trugen den Rednerpultständer in dieselbe Richtung. Er unterbrach die Probe, holte sie zurück und las den Satz noch einmal, diesmal mit beiden Händen am Manuskript. Einer wollte sich neben den Stadtgründer setzen, ein anderer fotografierte mit dem Handy. Mina bat sie, den Laufweg freizuhalten. Der Stadtgründer rückte zur Seite. Noch mehr Leute rückten heran.
 
 Bo griff in seinen Karton. Er nahm die übrigen blanken Bögen, schrieb mit dem Filzstift darauf: BANK BESETZT – HÜTE HIER, und stellte sie sichtbar an seinen Stand. Ein paar Leute kamen herüber. Er zog sein Maßband aus der Tasche, um die kleineren Hüte zu falten. Zwei Kinder halfen ihm, die Bögen festzuhalten.
 
@@ -222,14 +222,14 @@ Von dort sah sie über die Menschen hinweg, aber nicht mehr von oben auf deren K
 
 „Wenn er will.“
 
-Mina blickte zum Brunnen. Die Gärtnerin hatte die Kanne zurückgebracht und stand auf ihrer eigenen Platte. Der bronzene Hund hatte sich inzwischen umgedreht. Sein Schwanz zeigte jetzt zum Rathaus. Mina beschloss, dass ihr das egal war.
+Mina blickte zum Brunnen. Die Gärtnerin hatte die Kanne am Blumenstand abgegeben und stand auf ihrer eigenen Platte, neben ihrer bronzenen Kanne. Der bronzene Hund hatte sich inzwischen umgedreht. Sein Schwanz zeigte jetzt zum Rathaus. Mina beschloss, dass ihr das egal war.
 
 Sie ging zur Bank, setzte sich neben den Stadtgründer und wartete, bis er sie ansah.
 
 „Kommen Sie mit. Nur einmal ausprobieren.“
 
 ### 10. Der Stadtgründer
-Die Stufen waren nicht hoch. Trotzdem stieg er langsam hinauf. Mina blieb unten.
+Die Stufen waren nicht hoch. Trotzdem stieg er langsam hinauf. Auf der zweithöchsten Stufe hielt er an. Sein linker Arm schwang nach vorn, ganz von selbst, in die alte Pose. Er klemmte die Urkunde unter die Achsel und drückte mit der rechten Hand die linke nach unten. Dann stieg er die letzte Stufe hinauf. Mina blieb unten.
 
 Er setzte sich auf die oberste Stufe, den Rücken an den Sockel gelehnt. Die Urkunde legte er quer über seinen Schoß. Seine Stiefel standen auf der nächsttieferen Stufe. Die linke Hand lag offen neben ihm.
 
@@ -243,12 +243,12 @@ Sie hob den Daumen.
 
 Er betrachtete den freien Platz neben sich. Dann klopfte er darauf.
 
-Mina schüttelte den Kopf. „Ich muss die Bank freigeben.“
+Mina schüttelte den Kopf. „Ich muss die Bank freigeben.“ Sie zeigte auf ihren Zettel. „Hier steht vor dem Stadtgründer. Da steht nichts von stehend.“
 
 Er nickte. Diesmal blieb er sitzen.
 
 ### 11. Tilo
-Um elf Uhr fünfundfünfzig war die Bank auf dem Transportwagen. Der Laufweg war frei. Die Leute versammelten sich vor dem Sockel. Tilo ging zum Stadtgründer.
+Um elf Uhr vierzig hatte Mina die leere Bank zur Abholung freigegeben. Um elf Uhr fünfundfünfzig war sie auf dem Transportwagen. Der Laufweg war frei. Die Leute versammelten sich vor dem Sockel. Tilo ging zum Stadtgründer.
 
 „Ein Foto?“
 
@@ -262,16 +262,16 @@ Er ließ den Arm wieder sinken.
 
 Tilo wartete. Auf dem Bild sollte nicht die Stadt so aussehen, als hätte sie ihren Gründer zufällig bei einer Pause erwischt. Er ging einen Schritt zur Seite. Ein Kind im Papierhut blieb neben dem Sockel stehen, sein Vater zog es sanft zurück. Tilo senkte die Kamera, bis die beiden aus dem Bild waren.
 
-Dann fotografierte er den Stadtgründer.
+Dann fotografierte er den Stadtgründer. Er zeigte ihm das Bild auf dem Display. Der Mann tippte auf die Urkunde auf seinem Schoß und nickte. Tilo schickte das Foto noch nicht ab.
 
 Als die Rathausuhr zwölf schlug, bewegte sich die linke Hand des Mannes noch ein letztes Mal. Er legte sie auf die freie Stufe neben sich.
 
-Das Metall wurde still.
+Das Metall wurde still. Tilo nahm dasselbe Bild ein zweites Mal auf, diesmal von der endgültigen Haltung. Die vorläufige Aufnahme ließ er unveröffentlicht; das zweite Bild schickte er mit der Beschreibung der tatsächlichen Sitzposition an die Redaktion.
 
 ### 12. Bo
 Der Bürgermeister hielt seine Rede. Er hatte ursprünglich sagen wollen, dass der Stadtgründer wie immer den Weg in die Zukunft weise. Er schaute auf den sitzenden Mann, räusperte sich und sagte, die Stadt biete Raum zum Verweilen.
 
-Bo setzte sich einen Hut auf. Er hatte vierundsechzig verkauft. Keine hundert. Er schrieb die Zahl in sein kleines Heft und zog die Kosten ab. Zum ersten Mal stand unten ein positiver Betrag. Nicht groß, aber ohne „im Prinzip“.
+Bo setzte sich einen Hut auf. Er hatte vierundsechzig der bedruckten Hüte verkauft. Keine hundert. Die Blankobögen für die Schilder und den einen Probierhut waren im Kartonpreis enthalten. Er schrieb die Zahl in sein kleines Heft und zog die Kosten ab. Zum ersten Mal stand unten ein positiver Betrag. Nicht groß, aber ohne „im Prinzip“.
 
 Mina kam vorbei. Bo reichte ihr einen Hut.
 
@@ -289,7 +289,7 @@ Mina blickte zum Sockel. Die offene Hand lag auf der Stufe.
 
 Ein Kind hob seine eigene Hand und winkte dem Mann zu. Der Mann winkte nicht zurück. Das Kind setzte sich auf die unterste Stufe.
 
-Mina wollte etwas sagen. Sie schaute auf den freien Laufweg. Dann steckte sie ihr Klemmbrett unter den Arm und ging zu Bo.
+Mina hob die Hand, als wolle sie das Kind ansprechen. Sie schaute auf den freien Laufweg, senkte die Hand wieder und steckte ihr Klemmbrett unter den Arm. Dann ging sie zu Bo.
 
 „Was kosten die noch?“
 
