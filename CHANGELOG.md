@@ -541,3 +541,6 @@
 
 ## 2026-12-09 — Distanz und Schwere (0.3.123 unverändert)
 - McGraw et al. 2012: Abstract und Theorie vertieft, vier originale Schreibvarianten und Lektüregrenzen dokumentiert.
+
+## 2026-12-09 — Methodenprüfung Humor (0.3.123 unverändert)
+- McGraw et al. 2012 Haupttextprüfung abgeschlossen; methodische Grenzen und Gegenprobe ergänzt.
