@@ -369,3 +369,7 @@
 
 ## 2026-12-09 — Big Fish: Beziehungswandel und Zeitpunkt der Aussprache (Versionsnummer unverändert)
 - Autorenseitig veröffentlichtes Drehbuch Big Fish, S. 1–6, frühere Sequenzübersicht Seq.1–2 und 22–27 sowie zwei Autorenerläuterungen ausgewertet. C-ENS-02 konkretisiert; Skill, Dialogmodul und drei Exporte für diese Änderung synchronisiert. Vier Szenen in zwei vollständigen Originalfassungen Die zweite Tasse, Selbstbewertung 11/16 und 13/16, keine unabhängige Lesung. Keine Volllektüre, Outline-Bildabruf blockiert. Keine CI-Ausführung, frühere Versionsabweichungen nicht bereinigt.
+
+
+## 2026-12-09 — Frankenweenie: fantastische Figuren und emotionale Folgen (Versionsnummer unverändert)
+- Zwei autorisiert veröffentlichte Drehbuchfassungen in ausgewählten Passagen (2010 S.1–3/22–26; 2012 S.1–4/21–25) verglichen; drei Seitenbilder geprüft. HC-DIST-01 präzisiert, keine neue Regel-ID. Skill, Genremodul und drei Exporte für diese Änderung synchronisiert. Drei Szenen in zwei vollständigen Originalfassungen Endstation, Selbstbewertung 10/16 vs 14/16; zwei Kontinuitätsdetails nachkorrigiert. Quellenregister und Analyse ergänzt. Keine Volllektüre, keine unabhängige Lesung, keine CI-Ausführung. Frühere Versionsabweichungen nicht bereinigt.
