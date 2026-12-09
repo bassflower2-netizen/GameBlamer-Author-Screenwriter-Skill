@@ -232,3 +232,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Der zweite Schlüssel – Fassung C (09.12.2026)
 [Konsolidierung](../tests/integrated-subtext-key-consolidated.md), Commit 10ec129761bdece11b53eea6dd27a9e46ac7a5ab. Acht Szenen, Transportzusage, Kundenstücke, Handschuhe und Arbeitsmotiv korrigiert; Selbstbewertung 14/16, keine unabhängige Prüfung. Nächster Schritt längere Horrorkomödie.
+
+## Der freie Tisch – Fassung A (09.12.2026)
+[Originaldrehbuch](../tests/integrated-horror-comedy-free-table-01.md), zehn Szenen, Commit 7ccb752b7f460f42dc454c44d4025b418f4aea4d. Visuelle Komik, Bewertungsdruck, fortbestehende Bedrohung, Selbstbewertung 12/16. Nächster Schritt vollständige B.
