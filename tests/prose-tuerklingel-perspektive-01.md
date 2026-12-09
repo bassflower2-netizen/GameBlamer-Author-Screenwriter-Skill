@@ -1,5 +1,5 @@
 # Zwei Töne — dieselbe Begegnung, zwei Erzählperspektiven
-09.12.2026 · Zwei vollständige Original-Kurzgeschichten. Tragikomödie, personale dritte Person; gleiche beobachtbare Ereignisse, Dialoge, Entscheidung und Ende, unterschiedliche Wahrnehmungsdetails und Innenperspektiven. Kein kontrollierter Modellvergleich. [Quellenanalyse](../research/analyses/mansfield-perspective-01.md).
+09.12.2026 · Zwei vollständige Original-Kurzgeschichten. Tragikomödie, personale dritte Person; gleiche zentrale Begegnung, Dialoge und Entscheidung; unterschiedliche Wahrnehmungsdetails, Innenperspektiven und perspektivisch zugängliche Schlussmomente. Kein kontrollierter Modellvergleich. [Quellenanalyse](../research/analyses/mansfield-perspective-01.md).
 
 ## A – Tessa
 
@@ -91,7 +91,7 @@ Er nahm ihn. An der Tür blieb er noch einmal stehen.
 
 „Danke.“
 
-Die neue Glocke klingelte einmal. Aydin ging die Straße hinunter. Die alte Glocke schlug in seinem Karton an; Tessa konnte es durch die geschlossene Tür nicht hören.
+Die neue Glocke klingelte einmal. Aydin ging die Straße hinunter. Durch die Scheibe sah sie, wie Aydin mit dem Karton unter dem Arm davonging.
 
 Sie drehte das Schild auf GEÖFFNET. Die Frau mit dem Einkaufskorb kam herein. Hinter ihr stand niemand. Zum ersten Mal an diesem Morgen war das Geräusch genau richtig.
 
@@ -99,11 +99,11 @@ Sie drehte das Schild auf GEÖFFNET. Die Frau mit dem Einkaufskorb kam herein. H
 
 Aydin hatte die neue Glocke gestern Abend dreimal aus der Schachtel genommen. Die alte hatte einen Abstand von vier Zentimetern zwischen den Schrauben. Die neue auch. Er hatte das auf einen Zettel gezeichnet. Vier Zentimeter waren vier Zentimeter; trotzdem hatte er morgens noch einmal nachgemessen.
 
-Seine Schwester hatte am Telefon gefragt, warum er nicht gleich zur Abfahrt komme. Er hatte ihr gesagt, dass er noch eine Kleinigkeit erledigen müsse. Das Wort Kleinigkeit war praktisch. Man konnte es über fast alles legen.
+Seine Schwester hatte am Telefon gefragt, ob er nicht schon heute kommen könne. Er hatte ihr gesagt, dass er noch eine Kleinigkeit erledigen müsse. Das Wort Kleinigkeit war praktisch. Man konnte es über fast alles legen.
 
 Als er die Bäckerei betrat, klingelte es zweimal. Das Geräusch kam ihm so selbstverständlich vor, dass er für einen Augenblick nach der Schürze hinter der Tür greifen wollte. Dort hing keine mehr.
 
-Tessa kniete hinter dem Tresen. Sie schob ein Stück Papier unter einen Kuchenständer. Aydin kannte die Stelle: Der Tresen war links ein wenig abgesackt. Das hatte seine Frau immer mit einem Bierdeckel ausgeglichen. Er hätte es Tessa sagen können. Er sagte es nicht.
+Tessa kniete hinter dem Tresen. Sie faltete ein Stück Papier, das offenbar unter den wackelnden Kuchenständer sollte. Aydin kannte die Stelle: Der Tresen war links ein wenig abgesackt. Das hatte seine Frau immer mit einem Bierdeckel ausgeglichen. Er hätte es Tessa sagen können. Er sagte es nicht.
 
 „Morgen“, sagte er.
 
@@ -165,7 +165,7 @@ Er nahm den Schraubendreher heraus. Sie stellte ihm einen Hocker hin und hielt d
 
 „Probier mal.“
 
-Tessa öffnete die Tür. Nur ein Ton. Aydin hörte unwillkürlich auf den zweiten.
+Tessa schloss die Tür und öffnete sie wieder. Nur ein Ton. Aydin hörte unwillkürlich auf den zweiten.
 
 „Reicht“, sagte sie.
 
@@ -185,7 +185,7 @@ Er nahm ihn. An der Tür blieb er stehen. Er wollte ihr noch sagen, dass die Men
 
 „Danke.“
 
-Die neue Glocke klingelte einmal. Draußen hörte er die alte Glocke in seinem Karton anschlagen. Er blieb stehen, faltete den Zettel mit den vier Zentimetern zusammen und klemmte ihn zwischen Glocke und Kartonwand. Dann ging er weiter. Hinter ihm wurde das Schild auf GEÖFFNET gedreht. Er sah es nicht mehr.
+Die neue Glocke klingelte einmal. Draußen hörte er die alte Glocke in seinem Karton anschlagen. Er blieb stehen, faltete den Zettel mit den vier Zentimetern zusammen und klemmte ihn zwischen Glocke und Kartonwand. Dann ging er weiter. Er drehte sich nicht noch einmal zum Laden um.
 
 ENDE.
 
