@@ -571,3 +571,6 @@
 
 ## 2026-12-09 — Die Auflage A (0.3.123 unverändert)
 - Acht Szenen zur sozialen Humorfunktion mit kritischer Prüfung; erneuter PDF-Zugriff fehlgeschlagen, keine neue Quellenlektüre.
+
+## 2026-12-09 — Die Auflage B (0.3.123 unverändert)
+- Vollständige Gegenfassung mit Ressourcenbilanz, körperlicher Komik und konkreten Beziehungsfolgen; Restschwächen dokumentiert.
