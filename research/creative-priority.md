@@ -157,3 +157,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Handlungskomik-Gegenprobe (09.12.2026)
 [Drei Szenenpaare](../tests/isolated-community-physical-comedy.md), Commit 679630708820ddf707661955762b0684f7abeeaf. Dialog- und Handlungskomik verglichen, keine isolierte experimentelle Variable. Nächster Schritt Regelabgleich und sichtbare Vorbereitung.
+
+## Horrorkomödie mit Handlungskomik (09.12.2026)
+[Bitte nicht bügeln](../tests/integrated-horror-comedy-laundry-01.md), zehn Szenen, Commit 0e7467758773cb97dee39c7a6d953376f1199b58. C-VIS-01/C-SEQ-01 decken die bisherigen Erkenntnisse ab. Nächster Schritt vollständige Revision der dokumentierten Schwächen.
