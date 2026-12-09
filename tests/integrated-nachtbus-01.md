@@ -86,7 +86,7 @@ Rita nimmt sie nicht. Die Kreatur legt sie auf den Sitz und zieht sich in die Ec
 RITA
 Danke.
 
-Sie geht rückwärts zur Fahrertür, ohne den Fremden aus den Augen zu lassen. Drückt die Taste für die hintere Tür. Die Kreatur hebt den Kopf. Auf dem Asphalt draußen schlagen noch ein paar Regentropfen auf.
+Sie geht rückwärts zur Fahrertür, ohne den Fremden aus den Augen zu lassen. Am Fahrerplatz öffnet sie die vordere und die hintere Tür. Die Kreatur hebt den Kopf. Auf dem Asphalt draußen schlagen noch ein paar Regentropfen auf.
 
 Der Fremde steht auf. Zwei Schritte. Dann versiegt der Regen. Er bleibt stehen und dreht den Kopf, als suche er ein Geräusch.
 
@@ -194,7 +194,7 @@ Nein, wir wissen nicht, wo das herkommt.
 
 Er sieht Rita an. Sie schüttelt den Kopf. Er wiederholt es am Telefon.
 
-Die beiden bleiben unter dem Dach und warten auf Hilfe. Hinter der Scheibe liegen die Handschuhe trocken auf dem Sitz.
+Die beiden bleiben unter dem Dach und warten auf Hilfe. Hinter der Scheibe liegen die Handschuhe auf dem Sitz.
 
 ENDE.
 
@@ -203,6 +203,6 @@ ENDE.
 - Handschuhe als früh sichtbare Eigenhandlung: Die Kreatur gibt etwas zurück, ohne dass Rita sie darum bittet. Entfernt man die Geste, bleiben die Regenbeobachtung und Handlung möglich, doch Ritas Vertrauen hat weniger Grundlage. Alternative: reine Horrorversion mit absichtlich unklarer Geste, wenn der Stoff keine Bindung beabsichtigt.
 - Komik: Kemals Wunsch nach einem Beweis kollidiert mit Ritas Bedürfnis nach Abstand. Sein sachlicher Schluss zur Wassermeldung trägt die berufliche Perspektive, ohne die unheimliche Erfahrung zu leugnen. Keine Pflicht, die Pointe auszuspielen. A setzt einen isolierten Witz ein, der den Anlass ignoriert; B zeigt auch, dass ein scherzhaftes Verhalten nicht erforderlich ist.
 - Konsequenz: Die Kreatur hat den Bus verlassen, aber der Bus ist nicht einfach wieder einsatzbereit. Beide informieren zuständige Stellen und warten. Die emotional offene Geste bleibt ohne sichere Deutung. Keine behauptete Erklärung der Weltregel über die beobachtete Regenreaktion hinaus.
-- Kontinuität: Bus bewegt sich in B nicht, hintere Tür bleibt seit erstem Öffnen offen, vordere Tür ist spätestens bei Kemals Ankunft offen (Rita steht zuvor daneben); Handschuhe bleiben seit der Rückgabe auf dem hinteren Sitz. Bodenpfütze und spätere Ausbreitung sind etabliert. Trocken auf dem Sitz heißt nicht, dass die Kreatur nie Wasser abgibt: nur Boden wird ausdrücklich nass. Keine physischen Übergriffe auf die Kreatur; Ausbreitung beim Annähern und Bedrängen kann Angst oder bloße Reaktion sein.
+- Kontinuität: Bus bewegt sich in B nicht, hintere Tür bleibt seit erstem Öffnen offen, vordere Tür wird zusammen mit der hinteren geöffnet; Handschuhe bleiben seit der Rückgabe auf dem hinteren Sitz. Bodenpfütze und spätere Ausbreitung sind etabliert. Die Handschuhe liegen auf dem Sitz; ob sie trocken geblieben sind, bleibt offen. Keine physischen Übergriffe auf die Kreatur; Ausbreitung beim Annähern und Bedrängen kann Angst oder bloße Reaktion sein.
 - Schwäche B: Die Beziehung bleibt eine kurze Begegnung, keine tiefe Bindung. Der Werkstattkollege muss plausibel in der Nähe sein; Zeitspanne ist bewusst unbestimmt. Das Ende ist leise statt stark komisch, für breitere Comedy wäre eine andere Prämisse oder ein stärkerer komischer Nebenstrang nötig. Dialog nicht vorgelesen, keine Laufzeitmessung.
 - Rubrik A/B (redaktionelle Selbstevaluation): Kausalität 1/2, Agency 1/2, Dialog 1/2, Genre 1/1, Tempo 2/1, Originalität 1/2, Kontinuität 1/2, Medienpassung 2/2. 10/16 vs 14/16. Keine unabhängige Wirkungsprüfung. Originalitätswertung nur heuristisch; beide Fassungen sind eigenständig, B differenziert die konkrete Handlung stärker. Keine Pflicht zu längeren Szenen; der kurze Ausgangsentwurf kann für eine bewusst stark geraffte Erzählform geeigneter sein.
