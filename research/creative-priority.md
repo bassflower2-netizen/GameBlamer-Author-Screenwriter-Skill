@@ -112,3 +112,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Das leere Deck – vollständige Gegenfassung (09.12.2026)
 [Fassung B und Vergleich](../tests/integrated-knowledge-ferry-final.md): elf Szenen, frühere Offenlegung, konkrete wirtschaftliche Alternativen, ausgearbeiteter Ausschusskonflikt. Redaktionelle Präferenz B; keine unabhängige Prüfung oder neue Quellenlektüre. Commit 26377f76053a05bc2a5c18243ca6ac5a7632e2a4. Nächster Schritt: gezielte Quellenlektüre zu Informationsverteilung und parallelen Handlungssträngen, genreübergreifende Gegenprobe.
+
+## Horror-Komödie mit Wissensvorsprung (09.12.2026)
+[Bitte nicht abholen](../tests/integrated-horror-comedy-lost-property-01.md): acht Szenen, Alltagskomik, sichtbare Bedrohung, motivierte Flucht und lokale Revision. Commit f7ca03d0a4279383082c9a11c0edfcf11cbe94b3. Keine neue Quelle oder Regel, keine unabhängige Prüfung. Nächster Schritt: vollständige Gegenfassung ohne frühen Zuschauerwissensvorsprung und gezielte Quellenlektüre.
