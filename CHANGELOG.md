@@ -550,3 +550,6 @@
 
 ## 2026-12-09 — Hierarchie und Humor (0.3.123 unverändert)
 - Kant/Norman Z.394–494 vertieft; achtteiliger Originaltest Die rote Lampe mit kritischer Selbstprüfung. Keine neue Regel.
+
+## 2026-12-09 — Die rote Lampe B (0.3.123 unverändert)
+- Vollständige Gegenfassung mit sichtbarer Sponsorentscheidung, vorbereiteten Ressourcen und eigenständiger Grenzsetzung; Restschwächen dokumentiert.
