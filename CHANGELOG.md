@@ -382,3 +382,6 @@
 
 ## 2026-12-09 — Praxisbenchmark Puppets (Version 0.3.118 unverändert)
 - Historischer Vergleich der Erstfassung vom 07.12. und Neufassung vom 08.12.2026 mit Szenenbelegen, Gegenproben, Revisionsfragen und dauerhaftem Vergleichsprotokoll. Historische subjektive Wertung 84/120 vs 101/120, keine kontrollierte Skill-Wirkungsmessung. Die alte Fassung ist bei Bildkomik und thematischer Antagonistenauflösung teils stärker. Forschungsagenda und Benchmark-Index verlinkt; private Drehbuchvolltexte nicht übertragen, keine Film- oder H3-Änderung, keine neue Regel-ID. Keine unabhängige Lesung oder neue Modelltests.
+
+## 2026-12-09 — Muppet-Forschung: körperliche Komik (Version 0.3.118 unverändert)
+- Bailey-Interview, Juhls veröffentlichte Transkriptionsszene aus Fraggle Rock, Termine-Workshopbericht sowie Henson-Interview und Filmarchiv ausgewertet; Umfang und Zugriff dokumentiert. C-VIS-01 präzisiert, Vollexporte und Kompaktfassung synchronisiert, keine neue Regel-ID. Originaltest Die Kleiderprobe in zwei vollständigen Fassungen, Selbstbewertung 11/16 vs 15/16; keine Filmsichtung, Bewegungsprobe oder unabhängige Publikumsprüfung. Keine autorisierte Vollfassung eines Muppet-Filmdrehbuchs verifiziert. Keine Änderung am Filmprojekt oder H3 Director.
