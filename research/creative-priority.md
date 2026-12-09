@@ -211,3 +211,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Die Auflage – Fassung B (09.12.2026)
 [Überarbeitung](../tests/integrated-comedy-community-print-final.md), acht Szenen, Commit 046b60efe1b99c3b5c71d625c63960e687c34a19. Papierbilanz, Fotokonflikt, wortlose Komik, vorläufig 14/16. Nächster Schritt Gegenprüfung, danach Genrewechsel.
+
+## Die Auflage – Gegenprüfung (09.12.2026)
+[Audit und Genretransfer](analyses/community-print-revision-audit.md), Commit 17ca5c5f9f2f6ca4c9f663bc0437c52ef2a23a1f. Acht Befunde, B vorläufig 12/16. Nächster Schritt psychologischer Horror bei Wohnungsübergabe, vollständige Originalsequenz.
