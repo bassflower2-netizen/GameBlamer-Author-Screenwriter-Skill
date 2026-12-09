@@ -365,3 +365,7 @@
 
 ## 2026-12-09 — kreative Vertiefung (Modulrevision, Versionsnummer unverändert)
 - Scriptnotes 667: Kuritzkes/August, ausgewählte Abschnitte zum Vergleich von Challengers-Fassungen, Figurenkontext und sozialer Textur. D-VOICE im Dialogmodul präzisiert, keine neue Regel-ID. Vollständiger Originalvergleich Nachtwäsche, Quellenregister und Analyse ergänzt. Redaktionelle Selbstbewertung, keine unabhängige Lesung; keine Volllektüre von Pulp Fiction. Kern-SKILL und statische Exporte unverändert; Modulrevision dort noch nicht gespiegelt.
+
+
+## 2026-12-09 — Big Fish: Beziehungswandel und Zeitpunkt der Aussprache (Versionsnummer unverändert)
+- Autorenseitig veröffentlichtes Drehbuch Big Fish, S. 1–6, frühere Sequenzübersicht Seq.1–2 und 22–27 sowie zwei Autorenerläuterungen ausgewertet. C-ENS-02 konkretisiert; Skill, Dialogmodul und drei Exporte für diese Änderung synchronisiert. Vier Szenen in zwei vollständigen Originalfassungen Die zweite Tasse, Selbstbewertung 11/16 und 13/16, keine unabhängige Lesung. Keine Volllektüre, Outline-Bildabruf blockiert. Keine CI-Ausführung, frühere Versionsabweichungen nicht bereinigt.
