@@ -586,3 +586,6 @@
 
 ## 2026-12-09 — Die Antwort von nebenan C (0.3.123 unverändert)
 - Neun konsolidierte Szenen mit Zustimmungsmotiv, motivierter Dokumentation und redaktionellem Audit; keine neue Regel oder unabhängige Prüfung.
+
+## 2026-12-09 — Der zweite Schlüssel A/B (0.3.123 unverändert)
+- Acht Szenen je Fassung, Subtext, frühere Vorbereitung, eigenständige Nebenfigur und offene Beziehungsfolgen; SEP direkt geprüft, keine neue Regel.
