@@ -169,3 +169,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Horrorkomödie – konsolidierte Fassung (09.12.2026)
 [Bitte nicht bügeln C](../tests/integrated-horror-comedy-laundry-consolidated.md), Commit ecd2989cd41c9adffb706d790cba966ec6e4b702. Acht Auditbefunde bearbeitet, Restunsicherheit dokumentiert. Nächster Schritt Fachlektüre zu komischer Erwartung und Figurenreaktion.
+
+## Humorpsychologie – Primärlektüre (09.12.2026)
+[Analyse](analyses/benign-violation-primary-reading.md), Commit 255a3c4f77f92dd921b7add21770099ded43abfd. Studien 1–4 und kreative Gegenprobe; HC-DIST-01 ausreichend. Nächster Schritt Studie 5 und Diskussion, anschließend Distanzforschung.
