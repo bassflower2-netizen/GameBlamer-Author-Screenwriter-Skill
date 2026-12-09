@@ -133,3 +133,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Ensemble-Regelabgleich (09.12.2026)
 [Audit und Horror-Transferminiatur](analyses/ensemble-cost-rule-audit.md), Commit 765d7f63b76a1766a3cd193a354bdf5161e8d535. Bestehende Regeln ausreichend; B-Kontinuität auf 1/2 korrigiert, Gesamt 14/16. Nächster Schritt vollständige Horror-Ensemblegeschichte.
+
+## Horror-Ensemble (09.12.2026)
+[Die Rückseite der Stille](../tests/integrated-horror-archive-01.md), neun Szenen, Zustandschronik, Wissensprüfung und lokale Revision. Commit 4b072c65e51eb4f2af4d0a9254f5ff996678d63c. Nächster Schritt vollständige Gegenfassung mit stärkerer gegenseitiger Agency.
