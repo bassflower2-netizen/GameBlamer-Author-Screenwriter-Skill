@@ -391,3 +391,6 @@
 
 ## 2026-12-09 — Antagonistenfinale und thematischer Payoff (Version 0.3.118 unverändert)
 - Baum, The Wonderful Wizard of Oz, Kapitel XV vollständig und XVI Z.50–78, sowie Brian Hensons TheaterMania-Interview vom 11.07.2025 in konkreten Abschnitten gelesen. A-STEV-04 im Dialogmodul, Skill und drei Exporten präzisiert. Zwei vollständige alternative Originalfinalsequenzen Das Wachsarchiv; redaktionelle Selbstbewertung 13/16 und 15/16, keine unabhängige Lesung oder gemessene Wirkung. Quellenregister und Entwicklungsagenda ergänzt. Keine Muppet-Filmsichtung, keine Drehbuchvollfassung, keine Änderung an Puppets oder H3 Director.
+
+## 2026-12-09 — Musical-Subtext und spielbare Handlung (Version 0.3.118 unverändert)
+- Sondheim (Academy of Achievement, 05.07.2005), Williams (EW, 04.12.2022) und Henson/Williams/Goelz (TheWrap, 21.12.2022) in dokumentierten Abschnitten gelesen. M-GON-02 im Musicalmodul, Skill und drei Exporten präzisiert. Zwei vollständige alternative Originalnummern mit Dialograhmen Das zweite Gedeck, qualitative Gegenproben; keine numerische Wirkungsbehauptung, keine Komposition, Gesangsprobe oder Filmsichtung. Quellenregister und Entwicklungsagenda ergänzt. Kein Eingriff in Puppets oder H3 Director.
