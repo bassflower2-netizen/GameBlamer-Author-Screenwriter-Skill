@@ -142,3 +142,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Sozialpsychologie unter Bedrohung (09.12.2026)
 [Drury et al. und Dialoggegenprobe](analyses/drury-emergency-communication.md), Commit 1905b46629bae4467cabac587199a33ad8aee5c9. Nächster Schritt Regelabgleich und vollständige Dialogsequenz.
+
+## Gruppenbeziehungen unter Bedrohung (09.12.2026)
+[Drury-Korrekturprüfung](analyses/drury-emergency-communication.md) nachgetragen (Commit 06ec34644a3b228dece57dd90b7ed942470b4937). [Drei Vergleichssequenzen](../tests/group-relationship-threat-01.md), Commit a40cab19f7d852bbad79b686783027e6d8bb7bbe. Nächster Schritt gezielter Regelabgleich zur situativen Gruppenidentität.
