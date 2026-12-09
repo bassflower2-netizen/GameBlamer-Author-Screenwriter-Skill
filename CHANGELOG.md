@@ -508,3 +508,6 @@
 
 ## 2026-12-09 — Gruppenbeziehungen unter Bedrohung (0.3.122 unverändert)
 - Drury-Korrekturprüfung nachgetragen; drei vollständige kurze Vergleichssequenzen mit Freunden, Fremden und vorbelasteten Beziehungen ergänzt. Keine neue Regel oder Quelle.
+
+## 0.3.123 – 2026-12-09
+- D-SOC-01 um situative Gruppenzugehörigkeit, Hilfe, individuelle Grenzen und veränderlichen Zusammenhalt ergänzt; Skill, Dialogmodul und Exporte synchronisiert. Kreative Transferheuristik, keine neue empirische Prüfung.
