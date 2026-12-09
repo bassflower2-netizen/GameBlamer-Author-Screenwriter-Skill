@@ -115,3 +115,6 @@ Beide dauerhaft als eigenständige Comedy-Forschungsschwerpunkte für Puppenklam
 
 ## Horror-Komödie mit Wissensvorsprung (09.12.2026)
 [Bitte nicht abholen](../tests/integrated-horror-comedy-lost-property-01.md): acht Szenen, Alltagskomik, sichtbare Bedrohung, motivierte Flucht und lokale Revision. Commit f7ca03d0a4279383082c9a11c0edfcf11cbe94b3. Keine neue Quelle oder Regel, keine unabhängige Prüfung. Nächster Schritt: vollständige Gegenfassung ohne frühen Zuschauerwissensvorsprung und gezielte Quellenlektüre.
+
+## Bitte nicht abholen – Gegenfassung (09.12.2026)
+[Fassung B](../tests/integrated-horror-comedy-lost-property-final.md): acht Szenen, wahrnehmungsgebundene Enthüllung, fünf konkrete Kontinuitätskorrekturen und korrigierte A-Bewertung. Commit d4a7524e590cbbcc87ef5bb2bd7fd130ea21a013. Keine neue Quelle oder Regel. Nächster Schritt: Quellenlektüre und isolierter Vergleich der ersten drei Szenen.
