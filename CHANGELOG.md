@@ -598,3 +598,6 @@
 
 ## 2026-12-09 — Der freie Tisch (0.3.123 unverändert)
 - Zehn originale Horrorkomödienszenen mit Kausalitätsprüfung und Gegenproben; keine neue Regel oder Quellenlektüre.
+
+## 2026-12-09 — Der freie Tisch B (0.3.123 unverändert)
+- Vollständige Revision mit vorbereitetem Hutmotiv, sichtbarer Figurenentscheidung und offenem Schluss; keine neue Regel.
