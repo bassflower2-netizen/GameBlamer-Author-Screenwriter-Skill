@@ -16,7 +16,7 @@ Rolf wollte in dieser Stunde seine erste und letzte eigene Musiksendung moderier
 
 „Meine Liste“, sagte er und legte drei Seiten auf den Tisch.
 
-Britta überflog die Titel.
+Britta überflog die Titel. Auf ihrem Bildschirm war die digitale Titelauswahl geöffnet, die Rolf ihr gestern geschickt hatte.
 
 „Das sind hundertzwanzig Minuten Musik.“
 
@@ -30,6 +30,8 @@ Aus dem Archivraum rief Anouk: „Kann mir einer sagen, warum wir eine Kiste mit
 Anouk hatte das Radio als Schülerin entdeckt. Ihre Mutter hatte damals noch die Sendung für die ausländischen Mitbürger moderiert, ein Titel, den Anouk schon mit zwölf für bemerkenswert umständlich gehalten hatte. Inzwischen arbeitete sie im Stadtarchiv. Sie wollte die Mitschnitte retten, bevor jemand aus Versehen mit einem Magneten oder einem Müllsack eine lokale Kulturgeschichte beendete.
 
 Sie hatte eine Liste der Tonträger, auf denen die Freigabe zur Archivierung dokumentiert war. Private Gesprächsaufnahmen und ungeklärte Rechte mussten getrennt bleiben. Ein großer Teil der Arbeit bestand darin, Leuten zu erklären, dass ein Archiv kein Ort war, an dem alles sofort ins Internet gestellt wurde.
+
+Auf der Ablage lag der Betriebsordner. Anouk legte ihn zur Seite; auf dem Deckblatt stand UMBAU MÄRZ – DIREKTWIEDERGABE, TESTPROTOKOLL. Sie hatte damals beim Test die Mitschnitte kontrolliert.
 
 Im Regal fand sie eine Kassette, auf deren Etikett jemand SIEBEN MINUTEN geschrieben hatte. Darunter stand der Name ihrer Mutter. Anouk legte sie neben den Rekorder, statt sie in die Archivkiste zu werfen.
 
@@ -130,7 +132,7 @@ Britta sah sie an. Dann ging sie ins Studio, prüfte am Senderechner die vorgese
 
 „Geht.“
 
-Rolf hielt seine Platten etwas fester. Er hatte Britta die digital verfügbaren Titel am Vortag geschickt; die Platten hatte er für die Live-Sendung als Anschauungsstücke und Erinnerungen mitgebracht.
+Rolf hielt die Platten etwas fester. Die Hüllen mit den Fotos und handgeschriebenen Notizen hatte er für die Livesendung neben sich haben wollen.
 
 „Das ist dann nicht live.“
 
@@ -153,7 +155,7 @@ Rolf sagte nichts. Dann setzte er sich.
 „Das wird sich ändern.“
 
 ## 6. Sieben Minuten
-Anouk schloss die Tür zum Archivraum. Sie hatte die freigegebenen Kartons im Flur gestapelt. Auf dem Rekorder lag noch die Kassette ihrer Mutter. Sie setzte die Kopfhörer auf und drückte auf Wiedergabe.
+Anouk schloss die Tür zum Archivraum. Sie hatte die freigegebenen Kartons mit dem Fahrer des Archivwagens verladen. Auf dem Rekorder lag noch die Kassette ihrer Mutter. Sie setzte die Kopfhörer auf und drückte auf Wiedergabe.
 
 Zunächst hörte sie einen Stuhl scharren. Dann die Stimme ihrer Mutter, näher am Mikrofon als bei den fertigen Sendungen. Sie bat jemanden, die Tassen vom Tisch zu nehmen. Eine zweite Stimme antwortete, man sei doch im Radio, da sehe man die Tassen nicht. Ihre Mutter sagte etwas auf Türkisch und lachte.
 
@@ -184,7 +186,7 @@ Anouk lachte. Rolf hörte auf zu lesen.
 „Das lass ich drin.“
 
 ## 7. Die Stunde
-Kurz vor fünf übertrug Cem die wenigen aufgezeichneten Wortbeiträge an den Senderechner. Rolf hatte seine bereits vorbereitete Musikauswahl gekürzt und zusammen mit Britta zu einer Abspielliste von knapp einer Stunde geordnet. Britta prüfte die Laufzeit einschließlich Schlusskennung, die Lautstärke und die dokumentierten Sendefreigaben. Der Briefmarkenmoderator verabschiedete sich von seinem Anrufer und wünschte allen einen schönen Abend.
+Kurz vor fünf übertrug Cem die wenigen aufgezeichneten Wortbeiträge an den Senderechner. Rolf hatte seine bereits vorbereitete Musikauswahl gekürzt und zusammen mit Britta zu einer Abspielliste von einer Stunde einschließlich Schlusskennung geordnet. Britta prüfte die Laufzeit einschließlich Schlusskennung, die Lautstärke und die dokumentierten Sendefreigaben. Der Briefmarkenmoderator verabschiedete sich von seinem Anrufer und wünschte allen einen schönen Abend.
 
 Um fünf schaltete Britta auf die vorbereitete Wiedergabe. Aus dem Kontrolllautsprecher erklang Rolfs Stimme. Sie prüfte, dass die Sendung tatsächlich weiterlief, bevor das Mischpult vom übrigen Gerät getrennt wurde.
 
@@ -206,12 +208,12 @@ Rolf faltete den Zettel zweimal. „Ich kann auch Platten mitbringen.“
 
 Cem fuhr los. Rolf blieb auf dem Parkplatz stehen. Durch die offene Studiotür konnte er seine eigene Stimme hören.
 
-Er hatte sich vorgestellt, dass dieser Moment anders aussehen würde. Er hätte vor dem Mikrofon gesessen, vielleicht mit einer Tasse, und Britta hätte ihm hinter der Scheibe Zeichen gegeben. Stattdessen stand er vor einem Transporterparkplatz, hielt einen Zettel und hatte das erste Mal seit Stunden beide Hände frei.
+Er hatte sich vorgestellt, dass dieser Moment anders aussehen würde. Er hätte vor dem Mikrofon gesessen, vielleicht mit einer Tasse, und Britta hätte ihm hinter der Scheibe Zeichen gegeben. Stattdessen stand er vor einem Transporterparkplatz, steckte den Zettel ein und hatte das erste Mal seit Stunden beide Hände frei.
 
 Er ging wieder hinein.
 
 ## 8. Sendeschluss
-Anouk hatte ihre blauen Kisten im Archivwagen verladen. Den roten Karton holte Anouk aus dem abschließbaren Schrank. Britta hatte vereinbart, ihn bis zur Klärung an die Geschäftsstelle des Vereins zu bringen. Anouk reichte ihr die versiegelte Kiste und den Schrankschlüssel. Britta stellte die Kiste zu ihrer Tasche an die Tür.
+Der Archivwagen war inzwischen abgefahren. Den roten Karton holte Anouk aus dem abschließbaren Schrank. Britta hatte vereinbart, ihn bis zur Klärung an die Geschäftsstelle des Vereins zu bringen. Anouk reichte ihr die versiegelte Kiste und den Schrankschlüssel. Britta stellte die Kiste zu ihrer Tasche an die Tür.
 
 Sie setzten sich auf die beiden letzten Stühle. Rolf kam mit drei Pappbechern Kaffee.
 
@@ -237,7 +239,7 @@ Sie stand auf.
 
 „Schlüssel.“
 
-Anouk nahm ihre Tasche. Britta hob den roten Karton an. Rolf griff nach dem Blumentopf. Er sah hinein.
+Anouk steckte das Foto wieder ein und nahm ihre Tasche. Rolf sammelte seine Platten ein und schob sie in seine Tragetasche. Britta hob den roten Karton an. Rolf griff nach dem Blumentopf. Er sah hinein.
 
 „Ich hab noch Basilikum auf der Fensterbank.“
 
