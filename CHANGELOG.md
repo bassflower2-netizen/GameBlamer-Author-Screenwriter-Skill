@@ -565,3 +565,6 @@
 
 ## 2026-12-09 — Meyer Humorfunktionen (0.3.123 unverändert)
 - Abstracts und Einleitungsauszug ausgewertet, vierteilige Originalsequenz mit Gegenprüfung; Volltext offen.
+
+## 2026-12-09 — Meyer Primärlektüre (0.3.123 unverändert)
+- PDF-Abschnitte und neueres Kapitelabstract geprüft, Originalgegenprobe ergänzt; keine neue Regel.
