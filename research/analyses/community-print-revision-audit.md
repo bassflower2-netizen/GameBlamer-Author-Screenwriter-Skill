@@ -1,0 +1,17 @@
+# Die Auflage B – Gegenprüfung und Genretransfer
+09.12.2026. Grundlage tests/integrated-comedy-community-print-final.md, Commit 046b60efe1b99c3b5c71d625c63960e687c34a19.
+## Befunde
+1. Papierbilanz 130-2-10-30-1-80=7 stimmt am Ende von Szene 6. Szene 8 entnimmt ein frisches Blatt, danach sechs im Vorrat, sofern es aus demselben Bestand stammt. Kein Widerspruch zur zeitlich begrenzten Angabe in Szene 6, aber Abschlussbilanz ergänzen.
+2. Szene 3: Derya faltet alle zehn, danach faltet Hannes demonstrativ ein Blatt. Präzisieren, dass er eines der zehn wieder öffnet; sonst droht ein elftes Exemplar.
+3. Szene 4: Hannes' gesperrtes Telefon wird später von Derya eingesehen; sichtbare Nachricht und Zugang vorbereiten. Besser: Deryas eigenes Telefon zeigt den Gruppenchat, dessen Mitgliedschaft in Szene 1 etabliert ist.
+4. Hannes ignoriert ausdrückliche Grenze. Sein Motiv bleibt dünn. Alternative: er hält den internen Chat für eine Ausnahme, fragt aber nicht nach. Keine Entschuldigungspflicht; sein Verhalten muss als Entscheidung erkennbar bleiben.
+5. Szene 5: Schablone mit Öffnung ist räumlich schwer vorstellbar; einfache Falzlehre mit Anschlag und zu enger Führung beschreiben. Keine technische Validierung.
+6. Szene 6: Stapel fällt auf Tisch; Kiste muss vorher auf Tisch stehen und nur wenige Zentimeter angehoben werden. Pappe unter Stapel schieben erfordert Anheben; Derya hebt eine Kante, Hannes schiebt Pappe. Die Ersatzkiste und Unterlage-Pointe wirken konstruiert.
+7. Szene 7: 9.32 plus 25 Minuten minus 5 = 9.52, Schlüssel und Befestigung brauchen zusätzliche Zeit. Szene 8 9.55 plausibel, aber knapper als dargestellt. Schlüsselbedarf früher etablieren; Abfahrt explizit 9.34, vier Stopps 20 Minuten, Schlüssel 1 Minute.
+8. Szene 8: Derya bestätigt vier Lieferungen erst mit Listenfoto, Hannes meldet zwei. Bea kann erst danach alle sechs bestätigen. Reihenfolge stimmt. Schlussmotiv Tischbein funktioniert, aber kein zwingend überraschender Gag.
+## Lokale Gegenprobe
+Schluss ohne Dialog: Hannes zieht die gefaltete Zeitung unter dem Tischbein hervor, weil Bea den Tisch verschieben will. Er hält die Zeitung hoch. Bea hebt das Tischbein an. Hannes schiebt stattdessen die leere Falzschablone darunter. Bea stellt den Tisch ab. Hannes will die Zeitung aufschlagen, bemerkt den schiefen Falz, legt sie auf den Tisch und sucht die Schablone. Er blickt unter den Tisch. Schnitt. Voraussetzung: alte Zeitung als Keil, stabile Schablone, Tischbewegung und Hannes' Wunsch zu falten. Nicht automatisch besser als ruhiger Schluss.
+## Bewertung
+B-Kausalität 1 statt 2 (Fotomotiv und Zeitplanung), Kontinuität 1 statt 2 (Blattzählung und Sichtbarkeit). 12/16 statt 14/16; Genre 2 bleibt vorläufig, keine unabhängige Komikwirkungsmessung. A nicht erneut geprüft. Keine neue Regel, keine neue Quellenlektüre. Keine vollständige C; bewusst Genrewechsel statt endloser Revision.
+## Transfer zum psychologischen Horror
+Originalprämisse: Eine Dolmetscherin bei einer Wohnungsübergabe hört in einem leeren Nachbarzimmer eine Antwort auf eine Frage, die sie erst später übersetzt. Drei Beteiligte mit unterschiedlichen Zielen: Übergabe abschließen, Zustand dokumentieren, Verständigung sichern. Bedrohung über überprüfbare Wissensabweichungen statt bloßer Geräuschwiederholung. Alternative nichtübernatürliche Erklärung muss zunächst plausibel sein; keine stereotypen Sprach- oder Kulturreaktionen. Nächster Schritt vollständige Originalsequenz mit Informations- und Entscheidungskette.
