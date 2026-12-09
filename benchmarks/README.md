@@ -14,3 +14,6 @@ Nicht nur schwache absichtlich fehlerhafte Texte als Baseline verwenden. Modello
 Vollfassung und [Kompaktfassung](../exports/lm-studio-compact.txt) als getrennte Versuchsgruppen führen; `condition` bleibt `skill`, `settings` muss Exportpfad, Commit und tatsächliche Promptvariante enthalten. Beide Varianten nicht zusammen laden. Kontextübergabe nur in einer zusätzlichen Mehrschritt-Testreihe prüfen, nicht still in Benchmark 1.0 einführen. Zeichenreduktion allein belegt keine Token- oder Qualitätsverbesserung.
 
 Ergänzend: [Mehrstufiger Langfilm-Benchmark](longform-protocol.md). Nicht mit den Ergebnissen des Einzelaufgaben-Benchmarks vermischen.
+
+## Realer Projektvergleich: Puppets in Elmstreet Theater
+[Historische Fallstudie und Dauerprotokoll](puppets-project-comparison.md). Zwei vollständige Filmfassungen als kreative Referenz, nicht als kontrollierte Skill-Ablation. Getrennt von Einzelaufgaben und Langform-Benchmark auswerten. Bei größeren kreativen Revisionen gezielt auf Erhalt von Humor, Originalität, psychologischem Horror und thematischer Auflösung prüfen.
