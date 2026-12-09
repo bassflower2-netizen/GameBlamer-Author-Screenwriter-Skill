@@ -166,3 +166,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Horrorkomödie – kritische Gegenprüfung (09.12.2026)
 [Audit](analyses/laundry-revision-audit.md), Commit ac86907d9e31a073f80397d09e06d8f42eed3f12. B auf 12/16 korrigiert, Ressourcen- und Motivationslücken dokumentiert. Nächster Schritt konsolidierte Fassung, danach Fachlektüre.
+
+## Horrorkomödie – konsolidierte Fassung (09.12.2026)
+[Bitte nicht bügeln C](../tests/integrated-horror-comedy-laundry-consolidated.md), Commit ecd2989cd41c9adffb706d790cba966ec6e4b702. Acht Auditbefunde bearbeitet, Restunsicherheit dokumentiert. Nächster Schritt Fachlektüre zu komischer Erwartung und Figurenreaktion.
