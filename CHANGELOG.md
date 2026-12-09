@@ -511,3 +511,6 @@
 
 ## 0.3.123 – 2026-12-09
 - D-SOC-01 um situative Gruppenzugehörigkeit, Hilfe, individuelle Grenzen und veränderlichen Zusammenhalt ergänzt; Skill, Dialogmodul und Exporte synchronisiert. Kreative Transferheuristik, keine neue empirische Prüfung.
+
+## 2026-12-09 — Genretransfer D-SOC-01 (0.3.123 unverändert)
+- Zehn Original-Szenen über situativen Gruppenzusammenhalt im tragikomischen Alltagsdrama ergänzt; redaktionelle Prüfung dokumentiert.
