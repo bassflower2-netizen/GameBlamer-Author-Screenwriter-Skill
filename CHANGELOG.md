@@ -538,3 +538,6 @@
 
 ## 2026-12-09 — Distanzexperiment (0.3.123 unverändert)
 - McGraw/Warren 2010 Haupttextlektüre abgeschlossen; Studie 5, Grenzen und kreative Gegenprobe dokumentiert.
+
+## 2026-12-09 — Distanz und Schwere (0.3.123 unverändert)
+- McGraw et al. 2012: Abstract und Theorie vertieft, vier originale Schreibvarianten und Lektüregrenzen dokumentiert.
