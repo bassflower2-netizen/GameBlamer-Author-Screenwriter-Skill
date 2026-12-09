@@ -595,3 +595,6 @@
 
 ## 2026-12-09 — Subtext-Fassung C (0.3.123 unverändert)
 - Konsolidierte acht Szenen nach Gegenprüfung, keine neue Regel oder Quellenlektüre.
+
+## 2026-12-09 — Der freie Tisch (0.3.123 unverändert)
+- Zehn originale Horrorkomödienszenen mit Kausalitätsprüfung und Gegenproben; keine neue Regel oder Quellenlektüre.
