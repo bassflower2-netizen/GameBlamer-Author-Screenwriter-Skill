@@ -151,3 +151,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Gemeinschaft im Alltag (09.12.2026)
 [Bis zur Endhaltestelle](../tests/integrated-community-bus-01.md), zehn Szenen über drei Wochen, D-SOC-01 Genretransfer, Commit dd0887ea615b44ed4163fd70d5d74644dddfb32a. Nächster Schritt vollständige Gegenfassung.
+
+## Gemeinschaft im Alltag – Gegenfassung (09.12.2026)
+[Fassung B](../tests/integrated-community-bus-final.md), zehn Szenen, vorbereiteter Fotokonflikt und wiederkehrende Requisiten. Commit 56e708b1d0ee15a4706f673574897f62616deb31. Nächster Schritt Handlungskomik-Gegenprobe.
