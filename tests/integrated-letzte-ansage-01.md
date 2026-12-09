@@ -32,7 +32,7 @@ Warte hier bei ihm. Ich hole den Rekorder aus dem Büro.
 
 INT. BÜRO – NACHT
 
-Auf dem Tisch steht der Rekorder. Iris nimmt ihn und drückt auf Wiedergabe. Die Schließmelodie erklingt; nach wenigen Takten die Stimme ihrer Mutter. Iris hält inne.
+Auf dem Tisch steht der Rekorder. Iris nimmt ihn und drückt auf Wiedergabe. Die Stimme ihrer Mutter erklingt; danach setzt die Schließmelodie ein. Iris hält inne.
 
 MUTTER (AUFNAHME)
 Iris, nicht vergessen, morgen ist Omas Geburtstag.
@@ -145,12 +145,12 @@ Schlüssel hab ich. Ich brauch nur den Arm frei.
 
 Er hält den Schlüssel hoch. Iris geht ans Mikrofon. Startet den Rekorder.
 
-Die Melodie. Ein leises Räuspern ihrer Mutter.
+Ein leises Räuspern ihrer Mutter.
 
 MUTTER (AUFNAHME)
 Iris, nicht vergessen, morgen ist Omas Geburtstag.
 
-Jans Schatten löst sich ein Stück. Das Band leiert. Der Schatten packt erneut zu.
+Die Schließmelodie setzt ein. Jans Schatten löst sich ein Stück. Das Band leiert. Der Schatten packt erneut zu.
 
 JAN
 Nicht schon wieder.
@@ -212,6 +212,6 @@ Ein zunächst erwogenes physisches Opfer der Aufnahme wurde verworfen, weil es a
 - B kombiniert das Holen der Aufnahme (Ömer erledigt es vor Szenenbeginn) mit dem Rettungsversuch; kein zusätzlicher Ortswechsel, keine zweite Diskussion über die defekte Aufnahme. Ömer übernimmt eine praktische Aufgabe, Jan hält den Fluchtweg offen, Iris liefert die Melodie und entscheidet über den Lockruf. Die Ankunft des Rekorders, der Schlüssel und die Fähigkeit zu summen sind bereits in der Ausgangslage vorbereitet. Der Dialog „Kannst du das?“ ist nach dem hörbaren Bandabbruch und Blick auf Iris verständlich; alternativ „Kannst du die Melodie?“ bei unklarer Spielwirkung.
 - Das Signal löst den Schatten nur solange es ertönt; nach Ende bleibt Jan außerhalb, Iris antwortet nicht auf die Stimme und überschreitet die Schwelle. Das Ende behauptet keine endgültige Bannung. Ömers Anruf macht die Folge für die geplanten Abrissarbeiten sichtbar, aber keine tatsächliche Verschiebung ist bestätigt.
 - Die kurze Erinnerung der Mutter bleibt in beiden Fassungen erhalten. B verlegt das emotionale Innehalten direkt an den Ausgang; es ist jetzt eine konkrete Entscheidung. Der falsche gesummte Ton ist ein kleiner Beziehungsgag nach der Rettung. Gegenprobe: entfernt man ihn, bleibt der Plot intakt; die gemeinsame Vergangenheit klingt weniger beiläufig an. Der Gag ist optional.
-- A hat fünf Szenenüberschriften, B zwei. Das allein ist kein Maß für Qualität. B strafft tatsächliche Wege, erneute Erklärung und Wiederholung; A bietet mehr Zeit für Erinnerung, B mehr unmittelbare Dringlichkeit. Wortzahlen werden separat geprüft, keine gemessene Filmlaufzeit. Der Einstieg setzt ausdrücklich die gemeinsame Ausgangslage voraus, es handelt sich um ein Finale, nicht um einen eigenständigen Kurzfilm.
+- A hat fünf Szenenüberschriften, B zwei. Das allein ist kein Maß für Qualität. B strafft tatsächliche Wege, erneute Erklärung und Wiederholung; A bietet mehr Zeit für Erinnerung, B mehr unmittelbare Dringlichkeit. Wortzählung (Whitespace-Tokens einschließlich Szenenüberschriften und Sprecherbezeichnungen, ohne Analyse): A 430, B 331; rund 23 % kürzer. Keine gemessene Filmlaufzeit. Der Einstieg setzt ausdrücklich die gemeinsame Ausgangslage voraus, es handelt sich um ein Finale, nicht um einen eigenständigen Kurzfilm.
 - Schwäche B: Jans Einsicht in Iris' mögliche Gefahr wird kurz nach der Rettung gezeigt; Ömers frühere Beziehung zu beiden bleibt flach. Die Mechanik des Schließsignals muss im vorausgehenden Film klar etabliert werden; der Test allein belegt das nicht. Die Stimme könnte auch tatsächlich die Mutter sein, bewusst offen. Keine unabhängige Lesung.
 - Rubrik A/B (Selbstbewertung): Kausalität 1/2, Agency 1/2, Dialog 1/2, Genre 1/2, Tempo 1/2, Originalität 1/1, Kontinuität 2/2, Medienpassung 2/2. 10/16 vs 15/16; Punktwerte sind redaktionelle Einschätzungen, keine Messung.
