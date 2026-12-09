@@ -229,3 +229,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Kant/Norman 2019: Schlussabschnitte Z.491–515 und Lizenz Z.869–872 am 09.12.2026 direkt geprüft, CC BY. [Analyse](analyses/kant-norman-humor-hierarchy.md).
 
 - Meyer 2000, DOI 10.1111/j.1468-2885.2000.tb00194.x: Abstracts und öffentlicher Einleitungsauszug gelesen, Volltext offen, keine offene Lizenz festgestellt. [Analyse](analyses/meyer-humor-functions.md).
+
+- Meyer 2000: CiteSeerX-PDF geöffnet, S.311, 316–319, 322–326, 328–329 in dokumentierten Ausschnitten gelesen; Meyer 2024 Kapitelabstract ergänzend geprüft. [Analyse](analyses/meyer-humor-functions.md).
