@@ -517,3 +517,6 @@
 
 ## 2026-12-09 — Tragikomische Gegenfassung (0.3.123 unverändert)
 - Vollständige Fassung B mit früher Figurenetablierung, vorbereiteten Interessenkonflikten und Komikmotiven ergänzt; keine neue Quelle oder Regel.
+
+## 2026-12-09 — Handlungskomik (0.3.123 unverändert)
+- Drei originale Szenenpaare mit Gegenstandsgebrauch, nonverbalem Konflikt und visuellem Payoff ergänzt; Grenzen dokumentiert.
