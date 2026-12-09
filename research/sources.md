@@ -211,3 +211,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - R-BORDWELL-HITCH-2013 / R-BORDWELL-HEIST-2017: David Bordwell, öffentliche englische Webartikel vom 29.11.2013 und 12.10.2017, ausgewählte Abschnitte gelesen 09.12.2026. Geschützte Texte, keine vollständige Buchlektüre. URLs, Zeilen und Grenzen: [Analyse](analyses/bordwell-information-spotlight.md).
 
 - R-DRURY-2019: Drury et al., Frontiers in Public Health 7:141, DOI 10.3389/fpubh.2019.00141, CC BY; Response Phase Z.634–652 gelesen 09.12.2026. Korrekturhinweis nicht geprüft. [Analyse](analyses/drury-emergency-communication.md).
+
+- R-DRURY-2019: Corrigendum DOI 10.3389/fpubh.2019.00181; Nachprüfung in der verlinkten Analyse dokumentiert, keine eigene Datenreanalyse.
