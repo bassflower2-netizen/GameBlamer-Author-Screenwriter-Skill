@@ -233,3 +233,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Meyer 2000: CiteSeerX-PDF geöffnet, S.311, 316–319, 322–326, 328–329 in dokumentierten Ausschnitten gelesen; Meyer 2024 Kapitelabstract ergänzend geprüft. [Analyse](analyses/meyer-humor-functions.md).
 
 - R-AUSTEN-JUV-V-VII: Jane Austen, Love and Freindship, Gutenberg #1212, https://www.gutenberg.org/files/1212/1212-h/1212-h.htm ; Briefe V–VII, Z.98–159, Abruf 10.12.2026. Englischer historischer Originaltext gemeinfrei (†1817), Druckvorlage ungeprüft. [Analyse und Originaltest](analyses/austen-juvenilia-deliberation-comedy.md).
+
+- Michael Lengsfield, UEA, Constructing scenes to tell our story, undatierte öffentliche HTML-Fassung, https://www.futurelearn.com/info/courses/screenwriting/0/steps/10499 , Artikel Z.24–46 vollständig gelesen 10.12.2026, geschützt. [Analyse und Drehbuchrevision](analyses/uea-scene-task-platform.md).
