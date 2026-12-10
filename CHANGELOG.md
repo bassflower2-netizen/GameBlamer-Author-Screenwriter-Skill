@@ -601,3 +601,6 @@
 
 ## 2026-12-09 — Der freie Tisch B (0.3.123 unverändert)
 - Vollständige Revision mit vorbereitetem Hutmotiv, sichtbarer Figurenentscheidung und offenem Schluss; keine neue Regel.
+
+## Forschungsnachtrag zu v0.3.123 — 2026-12-10
+- Austen, Love and Freindship V–VII: Beratungsstillstand und praktische Gegenstimme; Originalsequenz Die Kühlbox mit Vergleich und Gegenprobe. Bestehende Regeln angewendet, keine neue Pflichtregel oder Exportänderung; keine unabhängige Modellmessung. [Analyse](research/analyses/austen-juvenilia-deliberation-comedy.md).
