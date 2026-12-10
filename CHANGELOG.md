@@ -604,3 +604,6 @@
 
 ## Forschungsnachtrag zu v0.3.123 — 2026-12-10
 - Austen, Love and Freindship V–VII: Beratungsstillstand und praktische Gegenstimme; Originalsequenz Die Kühlbox mit Vergleich und Gegenprobe. Bestehende Regeln angewendet, keine neue Pflichtregel oder Exportänderung; keine unabhängige Modellmessung. [Analyse](research/analyses/austen-juvenilia-deliberation-comedy.md).
+
+## 2026-12-10 — Szenenfunktion und Handlungsziel
+- UEA-Fachartikel vollständig gelesen; Originalsequenz Der Bahnsteig in zwei Fassungen mit Rubrik und Gegenprobe. Bestehende Regeln praktisch angewendet, keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/uea-scene-task-platform.md).
