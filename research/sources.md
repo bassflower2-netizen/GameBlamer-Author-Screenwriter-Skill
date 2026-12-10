@@ -231,3 +231,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Meyer 2000, DOI 10.1111/j.1468-2885.2000.tb00194.x: Abstracts und öffentlicher Einleitungsauszug gelesen, Volltext offen, keine offene Lizenz festgestellt. [Analyse](analyses/meyer-humor-functions.md).
 
 - Meyer 2000: CiteSeerX-PDF geöffnet, S.311, 316–319, 322–326, 328–329 in dokumentierten Ausschnitten gelesen; Meyer 2024 Kapitelabstract ergänzend geprüft. [Analyse](analyses/meyer-humor-functions.md).
+
+- R-AUSTEN-JUV-V-VII: Jane Austen, Love and Freindship, Gutenberg #1212, https://www.gutenberg.org/files/1212/1212-h/1212-h.htm ; Briefe V–VII, Z.98–159, Abruf 10.12.2026. Englischer historischer Originaltext gemeinfrei (†1817), Druckvorlage ungeprüft. [Analyse und Originaltest](analyses/austen-juvenilia-deliberation-comedy.md).
