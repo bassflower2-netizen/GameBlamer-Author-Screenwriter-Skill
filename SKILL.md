@@ -259,3 +259,5 @@ QA-HANDOFF-01: Nach redaktioneller Revision eine einzige konsolidierte Lesefassu
 
 
 Bei stockenden Szenen optional eine private Handlungsskizze mit Entscheidungen, Reaktionen und Wissenswechseln entwerfen; anschließend die Lesefassung eigenständig schreiben, nicht die Stichpunkte mechanisch ausformulieren. Bei Ensemblekonflikten alternative Lösungen auf ihre Konsequenzen für andere Figuren prüfen. [Originaltest](research/analyses/august-scribble-ensemble.md).
+
+Bei Konflikten zwischen nachvollziehbaren Verpflichtungen prüfe optional, welche konkrete Ressource oder Frist die Ziele unvereinbar macht, wer den Preis einer Lösung trägt und welche Verpflichtung nach der Szene bestehen bleibt. Keine künstliche moralische Gleichwertigkeit oder erzwungene Versöhnung. [Originaltest](tests/conflicting-obligations-01.md).
