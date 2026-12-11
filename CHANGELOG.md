@@ -649,3 +649,6 @@
 
 ## 2026-12-11 — Wortlose Ensemblekomik
 - Originaltest Der Gruppenfotograf mit Kontinuitätsrevision und bewusst gestrichenem Schlussgag; optionale Prüfung im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
+
+## 2026-12-11 — Figurenstimmen und komische Gesprächsreparatur
+- Originaltest Der Ersatzschlüssel; optionale Rollenwechselprobe und glaubwürdige Beendigung komischer Missverständnisse im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
