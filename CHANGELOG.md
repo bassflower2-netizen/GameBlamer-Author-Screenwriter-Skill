@@ -622,3 +622,6 @@
 
 ## 2026-12-11 — Dramaturgische Umkehr (0.3.123 unverändert)
 - Scriptnotes 561, Abschnitt zu Umkehrungen; Die Probe A/B, drei Szenen je Fassung, Rubrik und Gegenprobe. Bestehende Regeln praktisch vertieft, keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/scriptnotes-561-reversal-audition.md).
+
+## 2026-12-11 — Integration der Sequenzrevision
+- Zentralen Arbeitsablauf (Commit 0c50f73) und Dramaturgiemodul auf äußeren Erfolg versus Beziehungskonsequenz, motivierten Strategiewechsel und Erhalt emotionaler Ursachen bei Verdichtung abgestimmt. Scriptnotes 561, Z.264–298, erneut direkt geprüft; bestehender Originaltest Die Probe als Anwendungsbeispiel verlinkt. Keine neue unabhängige Messung; Exportabgleich noch offen.
