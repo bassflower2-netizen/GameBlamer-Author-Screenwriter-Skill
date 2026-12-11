@@ -646,3 +646,6 @@
 
 ## 2026-12-11 — Horrorkomödie: Requisiten und kausale Pointen
 - HC-PROP-01 und Originaltest Der Festsaal in Comedy-Modul und aktivem Skill integriert. Interne Schreibprobe mit offener Kontinuitätsrevision; keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
+
+## 2026-12-11 — Wortlose Ensemblekomik
+- Originaltest Der Gruppenfotograf mit Kontinuitätsrevision und bewusst gestrichenem Schlussgag; optionale Prüfung im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
