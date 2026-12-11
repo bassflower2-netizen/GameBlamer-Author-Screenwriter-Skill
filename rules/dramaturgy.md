@@ -53,3 +53,6 @@ Bei tragenden Szenen äußeres Ergebnis und Veränderung von Vertrauen, Überzeu
 
 ### Integrierte Langfilm-Mittelteilprobe
 [Der verschwundene Chor](../tests/feature-middle-strategy-cost-04.md): Strategiewechsel anhand von Ausgangsannahme, Ergebnis, veränderten Optionen und Folgeentscheidung prüfen. Vorläufige Erfolge erhalten; Nebenfigureninteressen können die nächste Strategie verändern. Zielzeiten sind keine gemessene Laufzeit. Anwendung vorhandener Langfilmregeln, keine zusätzliche Strukturpflicht.
+
+### Integrierte Antagonisten-Niederlagenprobe
+[Die Abstimmung](../tests/antagonist-credible-defeat-04.md): Bei Niederlagen verbleibende Mittel, deren tatsächliche Grenzen und fortbestehende Prioritäten prüfen. Ein Gegenspieler kann ein Ergebnis akzeptieren, ohne seine Überzeugungen zu ändern. Keine Pflicht zu rationalem oder fairem Verhalten; Anwendung bestehender Antagonistenregeln.
