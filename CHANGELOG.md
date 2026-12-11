@@ -619,3 +619,6 @@
 
 ## 2026-12-11 — Szenenverdichtung (0.3.123 unverändert)
 - Scriptnotes 458, vollständiger Fachabschnitt; Die Abnahme A/B, vier Szenen zu einer zusammengeführt, Dialog-, Funktions- und Kontinuitätsprüfung. Keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/scriptnotes-458-scene-compression.md).
+
+## 2026-12-11 — Dramaturgische Umkehr (0.3.123 unverändert)
+- Scriptnotes 561, Abschnitt zu Umkehrungen; Die Probe A/B, drei Szenen je Fassung, Rubrik und Gegenprobe. Bestehende Regeln praktisch vertieft, keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/scriptnotes-561-reversal-audition.md).
