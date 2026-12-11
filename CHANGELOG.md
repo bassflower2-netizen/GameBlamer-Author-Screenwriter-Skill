@@ -661,3 +661,6 @@
 
 ## 2026-12-11 — Finale und abgestufte Auflösung
 - Originaltest Das letzte Konzert mit offener und geschlossener Endvariante; Prüfung der Auflösung am Erzählversprechen im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
+
+## 2026-12-11 — Kausaler Spielfilmmittelteil
+- Strukturprobe Der Ersatzbus mit neun Sequenzschritten und Weglassproben; optionale Mittelteilrevision im aktiven Skill ergänzt. Kein vollständiges Drehbuch, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
