@@ -658,3 +658,6 @@
 
 ## 2026-12-11 — Figurenentwicklung unter erneuter Belastung
 - Originaltest Die Werkstatt mit fünf Szenen und Gegenproben; optionale Transferprüfung für Figurenentwicklung im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
+
+## 2026-12-11 — Finale und abgestufte Auflösung
+- Originaltest Das letzte Konzert mit offener und geschlossener Endvariante; Prüfung der Auflösung am Erzählversprechen im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
