@@ -640,3 +640,6 @@
 
 ## 2026-12-11 — Mystery-Auflösung und Beweisstärke
 - Originalsequenz Die stehengebliebene Uhr; harmlose Ursachen falscher Fährten und Unterschied zwischen Verdacht und Beweis in SKILL.md integriert. Interne Schreibprobe, keine neue Fachquelle, kein unabhängiger Test; Exportabgleich offen.
+
+## 2026-12-11 — Psychologischer Horror: wirksame Gegenmaßnahmen
+- H-COUNTER-01 mit fünfteiliger Originalsequenz Die Gegensprechanlage im Horror-Modul und aktiven Skill integriert. Interne Schreibprobe; keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
