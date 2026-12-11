@@ -706,3 +706,6 @@
 
 ## 2026-12-11 — Psychologischer Horror und konkurrierende Erklärungen
 - Die Durchsage: vier Szenen mit Erkenntnisschritten, plausibler Gegenmaßnahme, Restunsicherheit und optionalem Humor; im Horrormodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Puppenhorror und absurde Verfahrenskomik
+- Die Brandschutzprobe: vier Szenen mit visueller Routine, Bedrohungsinformation, motiviertem Abbruch und körperlicher Komik; im Comedy-Modul verlinkt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
