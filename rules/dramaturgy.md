@@ -47,3 +47,6 @@ Bei tragenden Szenen äußeres Ergebnis und Veränderung von Vertrauen, Überzeu
 
 ### Integrierte Wendungsprobe
 [Die leere Vitrine](../tests/twist-reinterpretation-03.md): F-TWIST-02 und F-LINK-01 gemeinsam anwenden: vor und nach der Enthüllung Tatsachen, Annahmen und offene Alternativen vergleichen. Eine neue Motivdeutung muss frühere wahre Aussagen nicht entwerten. Folgeentscheidungen an tatsächlicher Belegstärke ausrichten; alternative frühere Offenlegung prüfen. Keine zusätzliche Pflichtregel.
+
+### Integrierte emotionale Finalprobe
+[Der letzte Schlüssel](../tests/finale-emotional-choice-03.md): Äußeren Ausgang, Beziehungsentscheidung und letzte Zuschauerinformation getrennt prüfen. Ein wiederkehrender Gegenstand kann durch eine veränderte Entscheidung neue Bedeutung erhalten, ohne materielle Verluste aufzuheben. Alternative Schlussbilder an der etablierten emotionalen Frage messen. Anwendung vorhandener Final- und Kontinuitätsregeln, keine zusätzliche Pflichtformel.
