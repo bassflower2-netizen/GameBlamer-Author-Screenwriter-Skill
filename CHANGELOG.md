@@ -664,3 +664,6 @@
 
 ## 2026-12-11 — Kausaler Spielfilmmittelteil
 - Strukturprobe Der Ersatzbus mit neun Sequenzschritten und Weglassproben; optionale Mittelteilrevision im aktiven Skill ergänzt. Kein vollständiges Drehbuch, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
+
+## 2026-12-11 — Abhängigkeitsprüfung bei Drehbuchrevision
+- Originaltest Der Umschlag mit vollständiger vierteiliger Vorher-/Nachher-Fassung und Gegenproben; Abhängigkeitsprüfung im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
