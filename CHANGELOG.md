@@ -685,3 +685,6 @@
 
 ## 2026-12-11 — Integrierter Konfliktdialog
 - Der freie Samstag: drei Figuren, begrenzte Zusagen, Aufgabenklärung, Folgeszene und Gegenproben. Bestehende Dialogregeln durch verlinkte Anwendungsprobe vertieft statt neue Pflichtregel anzulegen. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Integrierte Horror-Comedy-Sequenz
+- Die Nachtinventur: fünf Szenen, Figurenhandlungsmacht, veränderte komische Haltung, offene Bedrohung und kritische Gegenproben. Bestehendes Comedy-Modul um Anwendungsprobe ergänzt. Keine neue Fachquelle oder unabhängige Lesung.
