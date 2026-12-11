@@ -50,3 +50,6 @@ HC-PROP-01 (interne Schreibprobe, Ergänzung HC-TONE/HC-DIST): Bei handlungstrag
 
 ### Integrierte Horror-Comedy-Anwendung
 [Die Nachtinventur](../tests/horror-comedy-ensemble-arc-02.md) verbindet HC-DIST-01, HC-REACT-01, C-VIS-01 und D-EMCONT-01. Prüfe, ob eine wiederkehrende komische Haltung durch verändertes Wissen oder eine Beziehungshandlung ihre Funktion verändert; eine ernsthafte Grenze darf ohne Pointe bestehen bleiben. Anwendungsprobe, keine zusätzliche Pflichtregel.
+
+### Integrierte Puppenhorror-Probe
+[Die Brandschutzprobe](../tests/puppet-horror-comedy-procedure-01.md): Eine etablierte komische Routine kann durch neue Bedrohungsinformation ihre Funktion ändern oder glaubwürdig abgebrochen werden. Prüfe, ob Fortsetzung, Variation oder Abbruch zu Figurenwissen, Motivation und Genrelogik passen. Visueller Klamauk darf auch ohne Auflösung der Gefahr funktionieren. Anwendung bestehender Regeln, keine neue Pflichtformel.
