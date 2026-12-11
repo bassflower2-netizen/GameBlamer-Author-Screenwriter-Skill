@@ -712,3 +712,6 @@
 
 ## 2026-12-11 — Visuelle komische Kettenreaktion
 - Der rote Teppich: kausale Requisitenkomik, Revision und Weglassproben im Comedy-Modul verlinkt. Keine neue Fachquelle oder Aufführungsprüfung.
+
+## 2026-12-11 — Absurde Dialogkomik
+- Die Vertretung: zwei Szenen mit wörtlicher Regelauslegung, pragmatischem Kontrast und variierter Schlusspointe; im Comedy-Modul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
