@@ -50,3 +50,6 @@ Bei tragenden Szenen äußeres Ergebnis und Veränderung von Vertrauen, Überzeu
 
 ### Integrierte emotionale Finalprobe
 [Der letzte Schlüssel](../tests/finale-emotional-choice-03.md): Äußeren Ausgang, Beziehungsentscheidung und letzte Zuschauerinformation getrennt prüfen. Ein wiederkehrender Gegenstand kann durch eine veränderte Entscheidung neue Bedeutung erhalten, ohne materielle Verluste aufzuheben. Alternative Schlussbilder an der etablierten emotionalen Frage messen. Anwendung vorhandener Final- und Kontinuitätsregeln, keine zusätzliche Pflichtformel.
+
+### Integrierte Langfilm-Mittelteilprobe
+[Der verschwundene Chor](../tests/feature-middle-strategy-cost-04.md): Strategiewechsel anhand von Ausgangsannahme, Ergebnis, veränderten Optionen und Folgeentscheidung prüfen. Vorläufige Erfolge erhalten; Nebenfigureninteressen können die nächste Strategie verändern. Zielzeiten sind keine gemessene Laufzeit. Anwendung vorhandener Langfilmregeln, keine zusätzliche Strukturpflicht.
