@@ -273,3 +273,5 @@ Bei psychologischem Horror H-COUNTER-01 anwenden, wenn Gegenmaßnahmen die Spann
 Bei Horrorkomödien mit wiederkehrenden Requisiten optional HC-PROP-01 anwenden: komische und praktische Funktion sowie Besitzkontinuität und Dringlichkeit prüfen. [Comedy-Modul](rules/comedy.md).
 
 Bei wortloser Ensemblekomik optional prüfen, ob eine gut gemeinte Reaktion anderer Figuren das sichtbare Ziel der Hauptfigur unbeabsichtigt erschwert. Wiederholung durch veränderte soziale oder räumliche Konsequenz variieren. Einen unvorbereiteten Schlussgag gegebenenfalls streichen, statt die erreichte Auflösung künstlich zu verlängern. [Originaltest](tests/silent-comedy-status-01.md).
+
+Bei Dialogkomik optional eine Rollenwechselprobe durchführen: Würden dieselben Pointen unverändert zu beiden Figuren passen? Falls ja, prüfen, ob Wortwahl, Präzisionsbedürfnis, Zeitdruck oder Gesprächsziel individueller gestaltet werden können. Ein Missverständnis darf durch eine kurze sprachliche Reparatur enden und eine neue Handlung ermöglichen; Figuren nicht allein für weitere Pointen am Verstehen hindern. [Originaltest](tests/comedy-dialogue-repair-01.md).
