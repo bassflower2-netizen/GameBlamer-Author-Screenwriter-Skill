@@ -35,3 +35,6 @@ F-VISBEAT-01 (Transfer aus Bordwell 2015, Scriptnotes 206 und Murch-Interview; e
 
 ### Vertiefung der Sequenzrevision (11.12.2026)
 Bei tragenden Szenen äußeres Ergebnis und Veränderung von Vertrauen, Überzeugung oder Handlungsspielraum getrennt prüfen. Ein äußerer Erfolg kann eine problematische Strategie entlarven; spätere Entscheidungen dürfen diese Erfahrung aufnehmen, ohne sofortige Einsicht zu erzwingen. Bei Verdichtung nicht nur Plotinformation, sondern auch die Erfahrung erhalten, die eine spätere Wahl plausibel macht. Gegenprobe: dieselbe Szene mit identischem äußerem Ergebnis, aber anderer Beziehungskonsequenz entwerfen. Kreative Heuristik, keine universelle Strukturpflicht. [Fachkommentar und Originaltest](../research/analyses/scriptnotes-561-reversal-audition.md).
+
+### Integrierte Setup-Payoff-Anwendung
+[Das letzte Schaufenster](../tests/setup-payoff-convergence-02.md) verbindet S-01, F-LINK-01 und F-LONG-05. Bei konvergierenden Finales Verfügbarkeit, Zugang, Nutzungsmotivation und tatsächliche Wirkung eines vorbereiteten Mittels getrennt prüfen. Ein Ressourcen-Setup ersetzt keine motivierte Figurenentscheidung. Anwendungsprobe, keine zusätzliche Pflichtregel.
