@@ -703,3 +703,6 @@
 
 ## 2026-12-11 — Emotionaler Konflikt und Grenzachtung
 - Der Ersatztermin: drei Dialogszenen, Erklärung versus Erwartung, konkrete Grenze und fortgesetzter Kontakt; im Dialogmodul verlinkt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Psychologischer Horror und konkurrierende Erklärungen
+- Die Durchsage: vier Szenen mit Erkenntnisschritten, plausibler Gegenmaßnahme, Restunsicherheit und optionalem Humor; im Horrormodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
