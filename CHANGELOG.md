@@ -607,3 +607,6 @@
 
 ## 2026-12-10 — Szenenfunktion und Handlungsziel
 - UEA-Fachartikel vollständig gelesen; Originalsequenz Der Bahnsteig in zwei Fassungen mit Rubrik und Gegenprobe. Bestehende Regeln praktisch angewendet, keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/uea-scene-task-platform.md).
+
+## 2026-12-11 — Gedankenübergabe zwischen Szenen
+- John Augusts Artikel zu Übergängen vollständig gelesen; drei originale Szenen in zwei Fassungen, kritische Gegenprobe und verbleibende Kontinuitätsmängel dokumentiert. Keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/august-transition-idea-handoff.md).
