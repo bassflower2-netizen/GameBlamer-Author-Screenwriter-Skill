@@ -676,3 +676,6 @@
 
 ## 2026-12-11 — Szenenübergänge und Ellipsen
 - Originaltest Die Absage und optionale Prüfung übersprungener Informationsübermittlung im aktiven Skill integriert. Interne Schreibprobe; keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
+
+## 2026-12-11 — Adaptive antagonistische Strategie
+- Originaltest Das Bürgerhaus mit fünf Szenen und Gegenproben; optionale Strategieprüfung im aktiven Skill ergänzt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
