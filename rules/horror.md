@@ -38,3 +38,6 @@ H-COUNTER-01 (interne Schreibprobe): Bei schleichender Bedrohung Gegenmaßnahmen
 
 ### Integrierte Normalzustandsprobe
 [Das Fenster](../tests/horror-baseline-variation-04.md): Normalzustand, beobachtete Abweichung, mögliche Erklärung und emotionale Nachwirkung getrennt prüfen. Eine spätere normale Beobachtung erklärt nicht automatisch eine frühere Abweichung. Ruhigen Abschluss ohne zusätzlichen Schock als Alternative prüfen. Anwendung bestehender Horrorregeln, keine zusätzliche Pflichtformel.
+
+### Integrierte Regelentdeckungsprobe
+[Der zweite Vorhang](../tests/horror-rule-discovery-05.md): Autorwissen, Beobachtung, Figurenhypothese und bestätigte Wirkung getrennt führen. Gegenmaßnahmen nicht über ihren belegten Umfang hinaus wirksam behandeln. Ausnahmen auf frühere Szenen und Finale rückprüfen; bewusst unerklärlicher Horror benötigt keine vollständige Erklärung. Anwendung bestehender Welt- und Horrorregeln.
