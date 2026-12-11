@@ -670,3 +670,6 @@
 
 ## 2026-12-11 — Dialogspielanweisungen
 - Augusts Fachartikel vollständig gelesen; Originalszene Schneiderei revidiert und qualitativ in acht Kategorien selbst bewertet. Dialogmodul, Skill, beide Referenzexporte und Quellenregister aktualisiert. Keine unabhängige Wirkungsprüfung; frühere Exportabweichungen nicht vollständig abgeglichen.
+
+## 2026-12-11 — Visueller Subtext
+- Der zweite Teller: selektive Exposition und Weglassprobe in den aktiven Skill integriert; interne Schreibprobe ohne neue Fachquelle oder unabhängige Bewertung.
