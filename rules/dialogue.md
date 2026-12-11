@@ -115,3 +115,6 @@ Bei der Dialogrevision redundante Spielanweisungen streichen; kurze Klammerzusä
 
 ### Integrierte Anwendung
 [Der freie Samstag](../tests/dialogue-integrated-conflict-02.md) verbindet D-FLOOR-01, D-GROUP-01, D-LOYAL-01 und D-UPTAKE-01. Prüfe im Zusammenspiel, welche Äußerung eine konkrete Handlungsoption verändert und ob eine spätere Handlung die Vereinbarung bestätigt. Keine zusätzliche Pflichtregel.
+
+### Integrierte Figurenstimmenprobe
+[Drei Gespräche – dieselbe Figur](../tests/dialogue-voice-register-02.md) vertieft D-VOICE und D-NAT-01: stabile Prioritäten einer Figur bei wechselnden Adressaten, Wissensgrenzen und Beziehungskosten prüfen. Sprechervertauschung auf Gesprächsverlauf und Zuständigkeit anwenden, nicht auf obligatorisch einzigartige Einzelzeilen. Keine zusätzliche Pflichtregel.
