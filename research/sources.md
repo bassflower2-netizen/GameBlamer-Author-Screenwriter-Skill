@@ -243,3 +243,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - John August/Liz Hannah, Scriptnotes 704, Places, Everyone (16.09.2025), https://johnaugust.com/2025/places-everyone , öffentliches Originaltranskript, Z.310–340 und 354–373 gelesen 11.12.2026, geschützt. [Analyse und Originalrevision](analyses/hannah-scene-geography-ferry.md).
 
 - John August/Craig Mazin, Scriptnotes 458: Collapsing Scenes (2020), https://johnaugust.com/2020/scriptnotes-458-collapsing-scenes-transcript , öffentliches Originaltranskript, Z.173–218 gelesen 11.12.2026, geschützt. [Analyse und Originalrevision](analyses/scriptnotes-458-scene-compression.md).
+
+- John August/Craig Mazin, Scriptnotes 561: Why Now? (2022), https://johnaugust.com/2022/scriptnotes-episode-562-why-now-transcript , öffentliches Originaltranskript, Z.264–298 gelesen 11.12.2026, geschützt. [Analyse und Originalrevision](analyses/scriptnotes-561-reversal-audition.md).
