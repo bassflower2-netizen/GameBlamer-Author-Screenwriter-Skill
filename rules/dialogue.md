@@ -118,3 +118,6 @@ Bei der Dialogrevision redundante Spielanweisungen streichen; kurze Klammerzusä
 
 ### Integrierte Figurenstimmenprobe
 [Drei Gespräche – dieselbe Figur](../tests/dialogue-voice-register-02.md) vertieft D-VOICE und D-NAT-01: stabile Prioritäten einer Figur bei wechselnden Adressaten, Wissensgrenzen und Beziehungskosten prüfen. Sprechervertauschung auf Gesprächsverlauf und Zuständigkeit anwenden, nicht auf obligatorisch einzigartige Einzelzeilen. Keine zusätzliche Pflichtregel.
+
+### Integrierte Konfliktprobe
+[Der Ersatztermin](../tests/dialogue-conflict-boundary-03.md): Bei Streitdialogen Sachverhalt, unerfüllte Erwartung, angebotene Erklärung und tatsächliche Antwort darauf unterscheiden. Eine konkrete Grenze kann bestehen bleiben, obwohl Kontakt oder Kooperation wieder möglich sind. Bestehende Regeln zu Anschlussreaktion und emotionaler Kontinuität gemeinsam anwenden; keine Pflicht zu indirekter Rede oder Versöhnung.
