@@ -673,3 +673,6 @@
 
 ## 2026-12-11 — Visueller Subtext
 - Der zweite Teller: selektive Exposition und Weglassprobe in den aktiven Skill integriert; interne Schreibprobe ohne neue Fachquelle oder unabhängige Bewertung.
+
+## 2026-12-11 — Szenenübergänge und Ellipsen
+- Originaltest Die Absage und optionale Prüfung übersprungener Informationsübermittlung im aktiven Skill integriert. Interne Schreibprobe; keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
