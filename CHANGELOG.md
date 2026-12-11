@@ -643,3 +643,6 @@
 
 ## 2026-12-11 — Psychologischer Horror: wirksame Gegenmaßnahmen
 - H-COUNTER-01 mit fünfteiliger Originalsequenz Die Gegensprechanlage im Horror-Modul und aktiven Skill integriert. Interne Schreibprobe; keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
+
+## 2026-12-11 — Horrorkomödie: Requisiten und kausale Pointen
+- HC-PROP-01 und Originaltest Der Festsaal in Comedy-Modul und aktivem Skill integriert. Interne Schreibprobe mit offener Kontinuitätsrevision; keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
