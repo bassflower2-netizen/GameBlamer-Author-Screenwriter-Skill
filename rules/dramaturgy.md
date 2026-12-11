@@ -38,3 +38,6 @@ Bei tragenden Szenen äußeres Ergebnis und Veränderung von Vertrauen, Überzeu
 
 ### Integrierte Setup-Payoff-Anwendung
 [Das letzte Schaufenster](../tests/setup-payoff-convergence-02.md) verbindet S-01, F-LINK-01 und F-LONG-05. Bei konvergierenden Finales Verfügbarkeit, Zugang, Nutzungsmotivation und tatsächliche Wirkung eines vorbereiteten Mittels getrennt prüfen. Ein Ressourcen-Setup ersetzt keine motivierte Figurenentscheidung. Anwendungsprobe, keine zusätzliche Pflichtregel.
+
+### Integrierte Expositionsprobe
+[Die erste Runde](../tests/opening-exposition-action-01.md): Bei Filmeröffnungen notwendige Orientierung für die nächste Entscheidung, erschließbare Information und bewusst spätere Offenlegung unterscheiden. Mehrdeutige sichtbare Hinweise nicht als eindeutig etablierte Tatsachen behandeln. Anwendungsprobe, keine Pflicht zu wortloser Exposition.
