@@ -35,3 +35,6 @@ H-COUNTER-01 (interne Schreibprobe): Bei schleichender Bedrohung Gegenmaßnahmen
 
 ### Integrierte Probe: konkurrierende Erklärungen
 [Die Durchsage](../tests/horror-competing-explanations-02.md): Bei schleichendem Horror unterscheiden, welche Erklärung ein beobachteter Befund tatsächlich schwächt und welche Alternativen offen bleiben. Eine vernünftige Gegenmaßnahme darf lokale Sicherheit herstellen, ohne die Ursache zu klären. Anwendungsprobe bestehender Wissens- und Gegenmaßnahmenregeln, keine zusätzliche Pflichtformel.
+
+### Integrierte Normalzustandsprobe
+[Das Fenster](../tests/horror-baseline-variation-04.md): Normalzustand, beobachtete Abweichung, mögliche Erklärung und emotionale Nachwirkung getrennt prüfen. Eine spätere normale Beobachtung erklärt nicht automatisch eine frühere Abweichung. Ruhigen Abschluss ohne zusätzlichen Schock als Alternative prüfen. Anwendung bestehender Horrorregeln, keine zusätzliche Pflichtformel.
