@@ -667,3 +667,6 @@
 
 ## 2026-12-11 — Abhängigkeitsprüfung bei Drehbuchrevision
 - Originaltest Der Umschlag mit vollständiger vierteiliger Vorher-/Nachher-Fassung und Gegenproben; Abhängigkeitsprüfung im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
+
+## 2026-12-11 — Dialogspielanweisungen
+- Augusts Fachartikel vollständig gelesen; Originalszene Schneiderei revidiert und qualitativ in acht Kategorien selbst bewertet. Dialogmodul, Skill, beide Referenzexporte und Quellenregister aktualisiert. Keine unabhängige Wirkungsprüfung; frühere Exportabweichungen nicht vollständig abgeglichen.
