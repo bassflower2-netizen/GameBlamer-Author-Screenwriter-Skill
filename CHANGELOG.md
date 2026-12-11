@@ -682,3 +682,6 @@
 
 ## 2026-12-11 — Suspense und lokale Entlastung
 - Originaltest Das Gewächshaus mit vier Szenen und Weglassproben; optionale Spannungsrevision im aktiven Skill ergänzt. Keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
+
+## 2026-12-11 — Integrierter Konfliktdialog
+- Der freie Samstag: drei Figuren, begrenzte Zusagen, Aufgabenklärung, Folgeszene und Gegenproben. Bestehende Dialogregeln durch verlinkte Anwendungsprobe vertieft statt neue Pflichtregel anzulegen. Keine neue Fachquelle oder unabhängige Lesung.
