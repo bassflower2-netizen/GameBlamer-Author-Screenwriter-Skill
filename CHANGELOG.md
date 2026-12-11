@@ -616,3 +616,6 @@
 
 ## 2026-12-11 — Dramaturgische Raumgeografie
 - Scriptnotes 704, Raumgeografie und Revision; Die Fähre A/B mit vier Szenen in der Revision, Zugangs-, Requisiten- und Dialogprüfung. Bestehende Regeln vertieft, keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/hannah-scene-geography-ferry.md).
+
+## 2026-12-11 — Szenenverdichtung (0.3.123 unverändert)
+- Scriptnotes 458, vollständiger Fachabschnitt; Die Abnahme A/B, vier Szenen zu einer zusammengeführt, Dialog-, Funktions- und Kontinuitätsprüfung. Keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/scriptnotes-458-scene-compression.md).
