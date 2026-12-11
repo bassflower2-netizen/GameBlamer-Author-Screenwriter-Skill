@@ -697,3 +697,6 @@
 
 ## 2026-12-11 — Filmexposition
 - Die erste Runde: vier Szenen, handlungsbezogene Orientierung und Gegenproben; im Dramaturgie-Modul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Figurenstimme und situatives Register
+- Vier Dialogszenen mit Adressatenwechsel, Wissensgrenzen und Gegenproben; im Dialogmodul verlinkt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
