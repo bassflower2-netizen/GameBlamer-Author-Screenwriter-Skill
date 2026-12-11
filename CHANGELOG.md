@@ -631,3 +631,6 @@
 
 ## 2026-12-11 — Konfligierende Verpflichtungen
 - Originaltest Klavierverkauf mit drei Szenen in der Revision; konkrete Ressourcen, Fristen, Kostenverteilung und offene Folge in SKILL.md integriert. Interne Vertiefung bestehender Regeln, keine neue Quellenanalyse oder unabhängige Bewertung. Exportabgleich offen.
+
+## 2026-12-11 — Emotionale Nachwirkung und Wiedergutmachung
+- Drei Szenen in zwei Originalfassungen; Entschuldigung, Reparatur und Vertrauen getrennt, Kern-Skill ergänzt. Interne Vertiefung bestehender Regeln, keine neue Quelle oder unabhängige Leserprobe; Exportabgleich offen.
