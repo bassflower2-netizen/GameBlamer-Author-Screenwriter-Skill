@@ -613,3 +613,6 @@
 
 ## 2026-12-11 — Emotionale Triebkraft in der Szenenrevision
 - Augusts The six-hour scene vollständig gelesen; Die Unterschrift A/B mit drei Szenen in der konsolidierten Revision, Dialog- und Kontinuitätsprüfung, Grenzen der Selbstevaluation. Bestehende Regeln vertieft; keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/august-six-hour-scene-revision.md).
+
+## 2026-12-11 — Dramaturgische Raumgeografie
+- Scriptnotes 704, Raumgeografie und Revision; Die Fähre A/B mit vier Szenen in der Revision, Zugangs-, Requisiten- und Dialogprüfung. Bestehende Regeln vertieft, keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/hannah-scene-geography-ferry.md).
