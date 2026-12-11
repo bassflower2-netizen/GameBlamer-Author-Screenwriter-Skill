@@ -700,3 +700,6 @@
 
 ## 2026-12-11 — Figurenstimme und situatives Register
 - Vier Dialogszenen mit Adressatenwechsel, Wissensgrenzen und Gegenproben; im Dialogmodul verlinkt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Emotionaler Konflikt und Grenzachtung
+- Der Ersatztermin: drei Dialogszenen, Erklärung versus Erwartung, konkrete Grenze und fortgesetzter Kontakt; im Dialogmodul verlinkt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
