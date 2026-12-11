@@ -637,3 +637,6 @@
 
 ## 2026-12-11 — Wissensverteilung und Spannung
 - Originaltest Archiv mit plausibler Fehlannahme und Reaktion auf neue Hinweise; Kern-Skill um optionale Perspektivprüfung ergänzt. Interne Schreibprobe, keine neue Quelle, unabhängige Bewertung oder Exportabgleich.
+
+## 2026-12-11 — Mystery-Auflösung und Beweisstärke
+- Originalsequenz Die stehengebliebene Uhr; harmlose Ursachen falscher Fährten und Unterschied zwischen Verdacht und Beweis in SKILL.md integriert. Interne Schreibprobe, keine neue Fachquelle, kein unabhängiger Test; Exportabgleich offen.
