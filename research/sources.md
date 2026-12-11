@@ -237,3 +237,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - Michael Lengsfield, UEA, Constructing scenes to tell our story, undatierte öffentliche HTML-Fassung, https://www.futurelearn.com/info/courses/screenwriting/0/steps/10499 , Artikel Z.24–46 vollständig gelesen 10.12.2026, geschützt. [Analyse und Drehbuchrevision](analyses/uea-scene-task-platform.md).
 
 - John August, Two transitions in a row (18.08.2020), https://johnaugust.com/2020/two-transitions-in-a-row , öffentliche HTML-Originalfassung, Z.12–80 vollständig gelesen 11.12.2026, Rechtehinweis Z.83, geschützt. [Analyse und Originalrevision](analyses/august-transition-idea-handoff.md).
+
+- John August, The six-hour scene (28.04.2008), https://johnaugust.com/2008/the-six-hour-scene , öffentliche HTML-Originalfassung, Z.12–48 vollständig gelesen 11.12.2026, Rechtehinweis Z.51, geschützt. [Analyse und Originalrevision](analyses/august-six-hour-scene-revision.md).
