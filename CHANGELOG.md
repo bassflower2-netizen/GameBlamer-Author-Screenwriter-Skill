@@ -742,3 +742,6 @@
 
 ## 2026-12-11 — Glaubwürdige Antagonisten-Niederlage
 - Die Abstimmung: vier Szenen mit vorbereiteter Entscheidungsinstanz, berechtigtem Einwand und tatsächlichem Preis; im Dramaturgie-Modul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Psychologischer Horror und Normalzustand
+- Das Fenster: fünf Szenen mit etabliertem Normalzustand, mehrdeutiger Abweichung und glaubwürdiger Reaktion; im Horrormodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
