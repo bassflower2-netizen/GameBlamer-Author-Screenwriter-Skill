@@ -121,3 +121,6 @@ Bei der Dialogrevision redundante Spielanweisungen streichen; kurze Klammerzusä
 
 ### Integrierte Konfliktprobe
 [Der Ersatztermin](../tests/dialogue-conflict-boundary-03.md): Bei Streitdialogen Sachverhalt, unerfüllte Erwartung, angebotene Erklärung und tatsächliche Antwort darauf unterscheiden. Eine konkrete Grenze kann bestehen bleiben, obwohl Kontakt oder Kooperation wieder möglich sind. Bestehende Regeln zu Anschlussreaktion und emotionaler Kontinuität gemeinsam anwenden; keine Pflicht zu indirekter Rede oder Versöhnung.
+
+### Integrierte Spannungsdialogprobe
+[Die Quittung](../tests/dialogue-suspense-leverage-03.md): Anlass der Nachfrage, tatsächlichen Informationsgewinn und daraus folgende Entscheidung getrennt prüfen. Ausweichen ist kein Schuldbeweis; eine neue Information kann das Gesprächsziel von Kontrolle zu Schutz verändern. Direkte Offenlegung als Alternative zulassen. Anwendung bestehender Regeln, keine neue Pflichtformel.
