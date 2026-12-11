@@ -112,3 +112,6 @@ D-FLOOR-01 (Transfer aus Stivers et al. 2009, Clark/Fox Tree 2002 und Bryant/Fox
 
 ### Spielanweisungen im Lesedrehbuch
 Bei der Dialogrevision redundante Spielanweisungen streichen; kurze Klammerzusätze nur dort erwägen, wo eine sonst plausible andere Lesart die beabsichtigte Bedeutung oder den Rhythmus entscheidend verändert. Handlung mit eigener räumlicher oder kausaler Funktion als Handlung beschreiben. Keine feste Quote und keine Pflicht zur eindeutigen Interpretation. [Analyse](../research/analyses/august-parentheticals-dialogue.md).
+
+### Integrierte Anwendung
+[Der freie Samstag](../tests/dialogue-integrated-conflict-02.md) verbindet D-FLOOR-01, D-GROUP-01, D-LOYAL-01 und D-UPTAKE-01. Prüfe im Zusammenspiel, welche Äußerung eine konkrete Handlungsoption verändert und ob eine spätere Handlung die Vereinbarung bestätigt. Keine zusätzliche Pflichtregel.
