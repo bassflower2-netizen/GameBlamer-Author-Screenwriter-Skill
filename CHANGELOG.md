@@ -610,3 +610,6 @@
 
 ## 2026-12-11 — Gedankenübergabe zwischen Szenen
 - John Augusts Artikel zu Übergängen vollständig gelesen; drei originale Szenen in zwei Fassungen, kritische Gegenprobe und verbleibende Kontinuitätsmängel dokumentiert. Keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/august-transition-idea-handoff.md).
+
+## 2026-12-11 — Emotionale Triebkraft in der Szenenrevision
+- Augusts The six-hour scene vollständig gelesen; Die Unterschrift A/B mit drei Szenen in der konsolidierten Revision, Dialog- und Kontinuitätsprüfung, Grenzen der Selbstevaluation. Bestehende Regeln vertieft; keine neue Pflichtregel oder Exportänderung. [Analyse](research/analyses/august-six-hour-scene-revision.md).
