@@ -715,3 +715,6 @@
 
 ## 2026-12-11 — Absurde Dialogkomik
 - Die Vertretung: zwei Szenen mit wörtlicher Regelauslegung, pragmatischem Kontrast und variierter Schlusspointe; im Comedy-Modul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Spannungsdialog und wechselndes Gesprächsziel
+- Die Quittung: zwei Szenen mit Routineprüfung, Informationsgewinn, Neubewertung und Gegenprobe; im Dialogmodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
