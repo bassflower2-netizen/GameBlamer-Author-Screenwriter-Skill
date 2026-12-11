@@ -739,3 +739,6 @@
 
 ## 2026-12-11 — Ensemble und wechselnde Allianzen
 - Der Ersatzraum: fünf ausgeschriebene Szenen, motivierte Positionswechsel und Gegenprobe; im Dialogmodul verlinkt. Eigene Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Glaubwürdige Antagonisten-Niederlage
+- Die Abstimmung: vier Szenen mit vorbereiteter Entscheidungsinstanz, berechtigtem Einwand und tatsächlichem Preis; im Dramaturgie-Modul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
