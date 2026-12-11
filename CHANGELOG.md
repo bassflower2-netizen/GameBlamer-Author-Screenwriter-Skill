@@ -688,3 +688,6 @@
 
 ## 2026-12-11 — Integrierte Horror-Comedy-Sequenz
 - Die Nachtinventur: fünf Szenen, Figurenhandlungsmacht, veränderte komische Haltung, offene Bedrohung und kritische Gegenproben. Bestehendes Comedy-Modul um Anwendungsprobe ergänzt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Musical-Dramaturgie
+- Der leere Platz: Songentscheidung, Ensembleperspektiven, Konsequenz und Reprise als integrierte Strukturprobe im Genre-Modul verlinkt. Keine neue Fachquelle oder unabhängige Aufführungsprobe.
