@@ -271,3 +271,5 @@ Bei der Mystery-Revision eine falsche Fährte nicht nur widerlegen, sondern bei 
 Bei psychologischem Horror H-COUNTER-01 anwenden, wenn Gegenmaßnahmen die Spannungsentwicklung tragen: lokale Erfolge erhalten, verbleibende Unsicherheit und neue Abweichungen getrennt prüfen. Siehe [Horror-Modul](rules/horror.md) und [Originaltest](tests/horror-countermeasure-01.md).
 
 Bei Horrorkomödien mit wiederkehrenden Requisiten optional HC-PROP-01 anwenden: komische und praktische Funktion sowie Besitzkontinuität und Dringlichkeit prüfen. [Comedy-Modul](rules/comedy.md).
+
+Bei wortloser Ensemblekomik optional prüfen, ob eine gut gemeinte Reaktion anderer Figuren das sichtbare Ziel der Hauptfigur unbeabsichtigt erschwert. Wiederholung durch veränderte soziale oder räumliche Konsequenz variieren. Einen unvorbereiteten Schlussgag gegebenenfalls streichen, statt die erreichte Auflösung künstlich zu verlängern. [Originaltest](tests/silent-comedy-status-01.md).
