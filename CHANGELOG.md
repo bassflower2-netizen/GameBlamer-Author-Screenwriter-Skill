@@ -691,3 +691,6 @@
 
 ## 2026-12-11 — Musical-Dramaturgie
 - Der leere Platz: Songentscheidung, Ensembleperspektiven, Konsequenz und Reprise als integrierte Strukturprobe im Genre-Modul verlinkt. Keine neue Fachquelle oder unabhängige Aufführungsprobe.
+
+## 2026-12-11 — Konvergierende Setups und Payoffs
+- Das letzte Schaufenster: acht Sequenzen, vier Abhängigkeitsketten, kritische Revision und Weglassproben; im Dramaturgie-Modul verlinkt. Interner Strukturentwurf ohne neue Fachquelle oder unabhängige Bewertung.
