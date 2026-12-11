@@ -679,3 +679,6 @@
 
 ## 2026-12-11 — Adaptive antagonistische Strategie
 - Originaltest Das Bürgerhaus mit fünf Szenen und Gegenproben; optionale Strategieprüfung im aktiven Skill ergänzt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
+
+## 2026-12-11 — Suspense und lokale Entlastung
+- Originaltest Das Gewächshaus mit vier Szenen und Weglassproben; optionale Spannungsrevision im aktiven Skill ergänzt. Keine neue Fachquelle, unabhängige Bewertung oder Exportprüfung.
