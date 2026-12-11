@@ -53,3 +53,6 @@ HC-PROP-01 (interne Schreibprobe, Ergänzung HC-TONE/HC-DIST): Bei handlungstrag
 
 ### Integrierte Puppenhorror-Probe
 [Die Brandschutzprobe](../tests/puppet-horror-comedy-procedure-01.md): Eine etablierte komische Routine kann durch neue Bedrohungsinformation ihre Funktion ändern oder glaubwürdig abgebrochen werden. Prüfe, ob Fortsetzung, Variation oder Abbruch zu Figurenwissen, Motivation und Genrelogik passen. Visueller Klamauk darf auch ohne Auflösung der Gefahr funktionieren. Anwendung bestehender Regeln, keine neue Pflichtformel.
+
+### Integrierte visuelle Kettenreaktion
+[Der rote Teppich](../tests/comedy-causal-chain-03.md): Bei längeren physischen Gagfolgen prüfen, ob der Eingriff einer Figur einen sichtbaren Zustand verändert und dadurch die nächste Aufgabe motiviert. Variation, Ruhe und erfolgreiche Lösungen zulassen; Requisitenzustand und Zuschauerwissen erhalten. Anwendung vorhandener Regeln, keine neue Pflichtformel.
