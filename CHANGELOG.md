@@ -709,3 +709,6 @@
 
 ## 2026-12-11 — Puppenhorror und absurde Verfahrenskomik
 - Die Brandschutzprobe: vier Szenen mit visueller Routine, Bedrohungsinformation, motiviertem Abbruch und körperlicher Komik; im Comedy-Modul verlinkt. Interne Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Visuelle komische Kettenreaktion
+- Der rote Teppich: kausale Requisitenkomik, Revision und Weglassproben im Comedy-Modul verlinkt. Keine neue Fachquelle oder Aufführungsprüfung.
