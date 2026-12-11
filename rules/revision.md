@@ -35,3 +35,6 @@ Kreative Priorit채t (Nutzerentscheidung, 08.12.2026): Die Qualit채t der eigenst�
 
 ### Integrierte Kurzfilmrevision
 [Die letzte Vorstellung](../tests/integrated-short-film-04.md): Genrewechsel, Sicherheitsentscheidungen, Figurenwissen, Requisiten und emotionalen Abschluss gemeinsam an einer Lesefassung pr체fen. Erkannte Korrekturen direkt in die Szenen 체bernehmen und ihre Folgen bis zum Ende verfolgen. Keine Pflicht, alle Genretechniken in jeder Szene zu verwenden.
+
+### Integrierte Ruhephasenprobe
+[Der freie Stuhl](../tests/quiet-scene-consequence-04.md): Weglassprobe getrennt auf Handlung, Beziehung, emotionale Verarbeitung und Rhythmus anwenden. Bei K체rzungen freiwillige Entscheidungen und Informationswege erhalten. Atmosph채rische Ruhe nicht allein wegen geringer Plotinformation streichen. Anwendung bestehender Regeln, keine zus채tzliche Pflichtformel.
