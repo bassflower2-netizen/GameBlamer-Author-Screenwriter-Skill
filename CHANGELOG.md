@@ -733,3 +733,6 @@
 
 ## 2026-12-11 — Langfilm-Mittelteil und Strategiewechsel
 - Der verschwundene Chor: neun Sequenzentwürfe und ausgeschriebener Wendepunkt, revidierte Kausalkette; im Dramaturgie-Modul verlinkt. Keine neue Fachquelle oder unabhängige Bewertung.
+
+## 2026-12-11 — Ruhephase und Szenenrevision
+- Der freie Stuhl: A/B-Probe mit drei ausgeschriebenen Szenen, eingearbeiteter Kontinuitätskorrektur und Weglassprobe; im Revisionsmodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
