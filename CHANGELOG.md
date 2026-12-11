@@ -736,3 +736,6 @@
 
 ## 2026-12-11 — Ruhephase und Szenenrevision
 - Der freie Stuhl: A/B-Probe mit drei ausgeschriebenen Szenen, eingearbeiteter Kontinuitätskorrektur und Weglassprobe; im Revisionsmodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Ensemble und wechselnde Allianzen
+- Der Ersatzraum: fünf ausgeschriebene Szenen, motivierte Positionswechsel und Gegenprobe; im Dialogmodul verlinkt. Eigene Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
