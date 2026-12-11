@@ -745,3 +745,6 @@
 
 ## 2026-12-11 — Psychologischer Horror und Normalzustand
 - Das Fenster: fünf Szenen mit etabliertem Normalzustand, mehrdeutiger Abweichung und glaubwürdiger Reaktion; im Horrormodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Übernatürliche Regelentdeckung
+- Der zweite Vorhang: vier Szenen mit Regelregister, Hypothesen und Gegenprobe; im Horrormodul verlinkt. Eigene Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
