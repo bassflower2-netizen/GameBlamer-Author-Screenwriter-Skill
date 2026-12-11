@@ -730,3 +730,6 @@
 
 ## 2026-12-11 — Integrierte Kurzfilmrevision
 - Die letzte Vorstellung: acht Szenen einer Horror-Komödie mit eingearbeiteter Revision; im Revisionsmodul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Langfilm-Mittelteil und Strategiewechsel
+- Der verschwundene Chor: neun Sequenzentwürfe und ausgeschriebener Wendepunkt, revidierte Kausalkette; im Dramaturgie-Modul verlinkt. Keine neue Fachquelle oder unabhängige Bewertung.
