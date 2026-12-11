@@ -56,3 +56,6 @@ HC-PROP-01 (interne Schreibprobe, Ergänzung HC-TONE/HC-DIST): Bei handlungstrag
 
 ### Integrierte visuelle Kettenreaktion
 [Der rote Teppich](../tests/comedy-causal-chain-03.md): Bei längeren physischen Gagfolgen prüfen, ob der Eingriff einer Figur einen sichtbaren Zustand verändert und dadurch die nächste Aufgabe motiviert. Variation, Ruhe und erfolgreiche Lösungen zulassen; Requisitenzustand und Zuschauerwissen erhalten. Anwendung vorhandener Regeln, keine neue Pflichtformel.
+
+### Integrierte absurde Dialogprobe
+[Die Vertretung](../tests/comedy-dialogue-literal-03.md): Wörtliche Bedeutung, pragmatische Absicht und absichtliche oder unabsichtliche Umdeutung unterscheiden. Komische Anschlussreaktion und Handlungskonsequenz prüfen; eine spätere Pointe kann eine andere etablierte Regel variieren. Anwendung bestehender Dialog- und Comedyregeln, keine zusätzliche Pflichtformel.
