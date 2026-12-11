@@ -269,3 +269,5 @@ Bei Spannung und Missverständnissen optional drei Informationsstände untersche
 Bei der Mystery-Revision eine falsche Fährte nicht nur widerlegen, sondern bei Bedarf ihre tatsächliche harmlose Ursache zeigen. Unterscheide Hinweise, die eine Nachfrage motivieren, von Beweisen, die eine Schlussfolgerung rechtfertigen. Atmosphärische Details brauchen nicht zwingend einen Payoff. Ergänzung zu F-TWIST-02. [Originaltest](tests/mystery-payoff-clock-01.md).
 
 Bei psychologischem Horror H-COUNTER-01 anwenden, wenn Gegenmaßnahmen die Spannungsentwicklung tragen: lokale Erfolge erhalten, verbleibende Unsicherheit und neue Abweichungen getrennt prüfen. Siehe [Horror-Modul](rules/horror.md) und [Originaltest](tests/horror-countermeasure-01.md).
+
+Bei Horrorkomödien mit wiederkehrenden Requisiten optional HC-PROP-01 anwenden: komische und praktische Funktion sowie Besitzkontinuität und Dringlichkeit prüfen. [Comedy-Modul](rules/comedy.md).
