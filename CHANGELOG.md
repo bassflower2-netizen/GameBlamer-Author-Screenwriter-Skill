@@ -628,3 +628,6 @@
 
 ## 2026-12-11 — Szenenskizze und Ensemblekonflikt
 - Schritt 9 bei August vertieft, Originaltest Der Lieferwagen A/B, optionale Entwurfstechnik in SKILL.md integriert. Redaktionelle Selbstevaluation; Exportabgleich offen.
+
+## 2026-12-11 — Konfligierende Verpflichtungen
+- Originaltest Klavierverkauf mit drei Szenen in der Revision; konkrete Ressourcen, Fristen, Kostenverteilung und offene Folge in SKILL.md integriert. Interne Vertiefung bestehender Regeln, keine neue Quellenanalyse oder unabhängige Bewertung. Exportabgleich offen.
