@@ -124,3 +124,6 @@ Bei der Dialogrevision redundante Spielanweisungen streichen; kurze Klammerzusä
 
 ### Integrierte Spannungsdialogprobe
 [Die Quittung](../tests/dialogue-suspense-leverage-03.md): Anlass der Nachfrage, tatsächlichen Informationsgewinn und daraus folgende Entscheidung getrennt prüfen. Ausweichen ist kein Schuldbeweis; eine neue Information kann das Gesprächsziel von Kontrolle zu Schutz verändern. Direkte Offenlegung als Alternative zulassen. Anwendung bestehender Regeln, keine neue Pflichtformel.
+
+### Integrierte Ensemble-Allianzprobe
+[Der Ersatzraum](../tests/ensemble-alliance-revision-04.md): Zustimmung und Widerspruch auf konkrete Streitfragen beziehen; bei Positionswechsel Anlass, Wissen, verbleibende Eigeninteressen und Konsequenz prüfen. Sachlicher Widerspruch bedeutet nicht automatisch persönliche Gegnerschaft. Anwendung vorhandener Gruppen- und Loyalitätsregeln, keine zusätzliche Pflichtformel.
