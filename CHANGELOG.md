@@ -634,3 +634,6 @@
 
 ## 2026-12-11 — Emotionale Nachwirkung und Wiedergutmachung
 - Drei Szenen in zwei Originalfassungen; Entschuldigung, Reparatur und Vertrauen getrennt, Kern-Skill ergänzt. Interne Vertiefung bestehender Regeln, keine neue Quelle oder unabhängige Leserprobe; Exportabgleich offen.
+
+## 2026-12-11 — Wissensverteilung und Spannung
+- Originaltest Archiv mit plausibler Fehlannahme und Reaktion auf neue Hinweise; Kern-Skill um optionale Perspektivprüfung ergänzt. Interne Schreibprobe, keine neue Quelle, unabhängige Bewertung oder Exportabgleich.
