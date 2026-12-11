@@ -41,3 +41,6 @@ Bei tragenden Szenen äußeres Ergebnis und Veränderung von Vertrauen, Überzeu
 
 ### Integrierte Expositionsprobe
 [Die erste Runde](../tests/opening-exposition-action-01.md): Bei Filmeröffnungen notwendige Orientierung für die nächste Entscheidung, erschließbare Information und bewusst spätere Offenlegung unterscheiden. Mehrdeutige sichtbare Hinweise nicht als eindeutig etablierte Tatsachen behandeln. Anwendungsprobe, keine Pflicht zu wortloser Exposition.
+
+### Integrierte Parallelhandlungsprobe
+[Die Generalprobe](../tests/parallel-action-information-02.md): Chronologie, Darstellungsreihenfolge und Informationsübertragung getrennt prüfen. Ein Schnitt allein verändert kein Figurenwissen. Alternative Schnittfolgen auf Überraschung, Erwartungsspannung und Orientierung vergleichen; keine Pflicht zu Gleichzeitigkeit oder gleich langen Strängen. Anwendung bestehender Kontinuitäts- und Langfilmregeln.
