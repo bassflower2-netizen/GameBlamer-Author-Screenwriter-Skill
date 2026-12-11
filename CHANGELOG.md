@@ -652,3 +652,6 @@
 
 ## 2026-12-11 — Figurenstimmen und komische Gesprächsreparatur
 - Originaltest Der Ersatzschlüssel; optionale Rollenwechselprobe und glaubwürdige Beendigung komischer Missverständnisse im aktiven Skill ergänzt. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
+
+## 2026-12-11 — Ensembleentscheidungen und getrennte Konsequenzen
+- Originaltest Die letzte Fähre mit sechs Szenen; optionale Prüfung gemeinsamer versus individueller Entscheidungen in SKILL.md integriert. Interne Schreibprobe, keine neue Fachquelle oder unabhängige Bewertung; Exportabgleich offen.
