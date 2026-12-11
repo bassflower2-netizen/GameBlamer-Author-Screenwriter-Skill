@@ -44,3 +44,6 @@ Bei tragenden Szenen äußeres Ergebnis und Veränderung von Vertrauen, Überzeu
 
 ### Integrierte Parallelhandlungsprobe
 [Die Generalprobe](../tests/parallel-action-information-02.md): Chronologie, Darstellungsreihenfolge und Informationsübertragung getrennt prüfen. Ein Schnitt allein verändert kein Figurenwissen. Alternative Schnittfolgen auf Überraschung, Erwartungsspannung und Orientierung vergleichen; keine Pflicht zu Gleichzeitigkeit oder gleich langen Strängen. Anwendung bestehender Kontinuitäts- und Langfilmregeln.
+
+### Integrierte Wendungsprobe
+[Die leere Vitrine](../tests/twist-reinterpretation-03.md): F-TWIST-02 und F-LINK-01 gemeinsam anwenden: vor und nach der Enthüllung Tatsachen, Annahmen und offene Alternativen vergleichen. Eine neue Motivdeutung muss frühere wahre Aussagen nicht entwerten. Folgeentscheidungen an tatsächlicher Belegstärke ausrichten; alternative frühere Offenlegung prüfen. Keine zusätzliche Pflichtregel.
