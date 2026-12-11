@@ -293,3 +293,5 @@ Bei visueller Exposition emotionale Mehrdeutigkeit von unbeabsichtigter sachlich
 Bei Szenenübergängen optional zwischen überspringbarer Informationsübermittlung und dramaturgisch relevanter Erstreaktion unterscheiden. Eine Ellipse darf Routine auslassen, muss aber den späteren Wissensstand und die emotionale Folge plausibel halten. Vergleiche einen Schnitt vor und nach der Informationsübergabe. [Originaltest](tests/transition-ellipsis-consequence-01.md).
 
 Bei strategisch handelnden Antagonisten optional Ziel, verfügbares Wissen, Mittel und Reaktion auf die letzte Entscheidung des Protagonisten prüfen. Veränderte Einwände müssen aus veränderten Bedingungen oder einer etablierten Motivation folgen; keine Pflicht zu moralischer Gleichwertigkeit, rationalem Verhalten oder Versöhnung. [Originaltest](tests/antagonist-adaptive-strategy-01.md).
+
+Bei Suspense-Revisionen optional prüfen, ob eine Entlastung tatsächlich eine konkrete Teilfrage beantwortet, während ein separat etablierter Hinweis offen bleibt. Figurenreaktionen an ihren eigenen Wissensstand binden; echte Entlastung ebenfalls zulassen. [Originaltest](tests/suspense-relief-residual-risk-01.md).
