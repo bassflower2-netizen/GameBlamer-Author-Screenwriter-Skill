@@ -694,3 +694,6 @@
 
 ## 2026-12-11 — Konvergierende Setups und Payoffs
 - Das letzte Schaufenster: acht Sequenzen, vier Abhängigkeitsketten, kritische Revision und Weglassproben; im Dramaturgie-Modul verlinkt. Interner Strukturentwurf ohne neue Fachquelle oder unabhängige Bewertung.
+
+## 2026-12-11 — Filmexposition
+- Die erste Runde: vier Szenen, handlungsbezogene Orientierung und Gegenproben; im Dramaturgie-Modul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
