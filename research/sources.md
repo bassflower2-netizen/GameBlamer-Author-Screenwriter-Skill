@@ -247,3 +247,5 @@ William Archer, Play-Making: A Manual of Craftsmanship (1912), Gutenberg #10865,
 - John August/Craig Mazin, Scriptnotes 561: Why Now? (2022), https://johnaugust.com/2022/scriptnotes-episode-562-why-now-transcript , öffentliches Originaltranskript, Z.264–298 gelesen 11.12.2026, geschützt. [Analyse und Originalrevision](analyses/scriptnotes-561-reversal-audition.md).
 
 - John August, How to write a scene (2007): ergänzend Schritt 9, Z.54–80, und Schritt 10, Z.81–86, am 11.12.2026 direkt gelesen; Rechtehinweis Z.91. [Vertiefung](analyses/august-scribble-ensemble.md).
+
+- John August, Using parentheticals (10.09.2003), https://johnaugust.com/2003/using-parentheticals ; Z.12–46 vollständig gelesen 11.12.2026, Rechtehinweis Z.51, öffentlich zugänglich, geschützt. [Analyse und Originalrevision](analyses/august-parentheticals-dialogue.md).
