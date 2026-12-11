@@ -721,3 +721,6 @@
 
 ## 2026-12-11 — Parallelhandlung und Informationsübertragung
 - Die Generalprobe: sechs Szenen, Chronologie- und Wissensregister sowie alternative Schnittfolge; im Dramaturgie-Modul verlinkt. Keine neue Fachquelle oder unabhängige Lesung.
+
+## 2026-12-11 — Wendung durch Neubewertung
+- Die leere Vitrine: vier Szenen, alternative Offenlegung und Gegenproben; im Dramaturgie-Modul verlinkt. Eigene Schreibprobe ohne neue Fachquelle oder unabhängige Lesung.
