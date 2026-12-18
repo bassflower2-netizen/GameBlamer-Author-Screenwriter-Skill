@@ -238,3 +238,6 @@ D-SOC-01 anhand der [Drury-Analyse](analyses/drury-emergency-communication.md) u
 
 ## Der freie Tisch – Fassung B (09.12.2026)
 [Revision](../tests/integrated-horror-comedy-free-table-final.md), Commit 4d94e046856ad2ff22eff9ae50ad545549543ddc. Zehn Szenen, Hutmotiv und Schlussbild, Selbstbewertung 14/16. Nächster Schritt Gegenprüfung.
+
+## Faire Wendung – Informationsverteilung (09.12.2026)
+[Originalsequenz](../tests/twist-fair-play-03.md), sieben Szenen, Wendungswahrheit vorab formuliert und an derselben Wendungsszene als Überraschungs- wie Spannungsversion durchgespielt. Vier Gegenproben: Hinweissentfernen, Zufalls-/Koinzidenzprüfung, Gimmickry-Prüfung der Weltregeln, Negativkontrolle Erklärnotiz. F-TWIST-02 und D-UPTAKE-01 ohne neue Regel-ID angewendet; Quelle ist die bestehende [Analyse](analyses/scriptnotes-bordwell-fair-reveal.md), kein Transkript erneut abgerufen. Redaktionelle Selbstprüfung, keine Modellmessung. Nächster Schritt: Variante A vollständig ausschreiben und beide Fassungen bewerten.

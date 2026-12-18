@@ -51,5 +51,8 @@ Zehn Ergänzungen thematisch integriert; manuelle Zuordnung in [Test](tests/comp
 ### Kompaktexport 0.3.91
 [Abdeckungsprüfung](tests/compact-consolidation-03.md); keine semantische Gleichwertigkeit oder Tokenmessung behauptet.
 
+## Faire Wendung (nach 0.3.123)
+[Faire Wendung: A/B-Probe](tests/twist-fair-play-03.md), sieben Szenen, dokumentierte Wendungswahrheit und zwei Informationsverteilungen an derselben Szene. Vier Gegenproben (Hinweissentfernen, Zufallsprüfung, Gimmickry-Prüfung der Weltregeln, gestrichene Erklärnotiz). F-TWIST-02 und D-UPTAKE-01 nur angewendet, keine neue explizite Regel-ID, daher unveränderte Regel-ID-Parität der Volltexte. Variante A nicht als vollständige Fassung geschrieben; Bewertung redaktionell, kein Modelllauf, keine Spielzeitmessung.
+
 ## V0.3.122
 Vorheriger GitHub-Workflow 48221783447 zu 24798f4 erfolgreich. [Integrierter kreativer Vergleich](tests/integrated-papiermuseum-review.md) mit vollständiger A/B-Fassung; keine automatisierte semantische Prüfung und keine externe Wirkungsmessung. Versionskopf und explizite Regel-ID-Parität der Volltexte geprüft; neue CI separat bestätigen.
